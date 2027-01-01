@@ -1,0 +1,19 @@
+# The working folder of LightRAG 1.5.8 with its usual file storage. Links aren't mapped: their files don't say which end is
+# which in a column, and only things are checked for now.
+[things]
+file = "kv_store_entity_chunks.json"
+id = "key"
+name = "key"
+texts = "chunk_ids"
+
+[texts]
+file = "kv_store_text_chunks.json"
+id = "key"
+source = "full_doc_id"
+text = "content"
+
+[documents]
+file = "kv_store_full_docs.json"
+id = "key"
+name = "file_path"
+text = "content"

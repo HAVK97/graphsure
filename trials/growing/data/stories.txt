@@ -1,0 +1,34 @@
+mine-virginia-1|Coal miners trapped in West Virginia mine
+mine-virginia-2|13 coal miners trapped in West Virginia mine
+mine-virginia-3|12 coal miners are found dead, 1 in critical condition, in West Virginia mine
+mine-aracoma|Mine collapses in West Virginia; 2 reported dead
+mine-utah-1|Six miners trapped in Utah mine after possible earthquake
+mine-utah-2|Utah mine vice president: miners may not be found
+mine-utah-3|Three killed in Utah coal mine rescue
+mine-utah-4|Utah mine co-owner: this will be the last chance for the missing miners
+bridge-minneapolis-1|Highway bridge in Minneapolis, Minnesota, collapses
+bridge-minneapolis-2|Death toll up to six in Minneapolis bridge collapse
+bridge-minneapolis-3|Last missing body from Minnesota bridge collapse found
+bridge-borneo-1|Borneo bridge collapse kills at least three as vehicles fall
+bridge-borneo-2|Borneo bridge collapse: death toll reaches four, many remain missing
+bridge-borneo-3|Death toll from Borneo bridge collapse reaches eleven
+strike-nyc-1|NYC transit strike looming
+strike-nyc-2|NYC's transit workers approve strike authorization
+strike-nyc-3|NYC transit deadline past, no strike or talks
+strike-nyc-4|NYC Transit on strike
+strike-toronto-1|Toronto transit workers strike illegally
+strike-toronto-2|Toronto transit union threatens strike for Monday
+strike-toronto-3|Toronto prepares for Monday transit strike
+strike-toronto-4|Strike shuts down Toronto's transit system
+hurricane-dennis-1|Dozens left dead in Caribbean as Hurricane Dennis moves toward U.S.
+hurricane-dennis-2|Hurricane Dennis heads for Gulf Coast, leaves trail of destruction in its wake
+hurricane-dennis-3|Hurricane Dennis makes landfall on Gulf Coast near Pensacola
+hurricane-emily-1|Hurricane Emily hits Grenada
+hurricane-emily-2|Hurricane Emily is second strike for Jamaica
+hurricane-katrina-1|Hurricane Katrina strikes Florida, kills seven
+hurricane-wilma-1|Hurricane Wilma still a Category 5 threat
+ferry-egypt-1|Egyptian passenger ferry sinks in Red Sea
+ferry-egypt-2|Five of six accused over Egyptian ferry fire that killed over 1,000 are acquitted
+ferry-philippines-1|Over 700 feared dead after ferry hit by typhoon
+ferry-philippines-2|Philippines ferry disaster: ship owner sues over toxic cargo; recovery deadline set & more
+ferry-zamboanga|Nine people die after Philippine ferry sinks

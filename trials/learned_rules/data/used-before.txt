@@ -1,0 +1,139 @@
+race-bahrain2007.md https://en.wikinews.org/wiki/Felipe_Massa_wins_2007_Bahrain_Grand_Prix
+race-bahrain2008.md https://en.wikinews.org/wiki/Felipe_Massa_wins_2008_Bahrain_Grand_Prix
+race-bahrain2009.md https://en.wikinews.org/wiki/Jenson_Button_wins_2009_Bahrain_Grand_Prix
+race-bahrain2014.md https://en.wikinews.org/wiki/Hamilton_wins_'incredible'_Bahrain_race,_F1's_900th_Grand_Prix
+race-monaco2006.md https://en.wikinews.org/wiki/Fernando_Alonso_wins_2006_Monaco_Grand_Prix
+race-monaco2007.md https://en.wikinews.org/wiki/Fernando_Alonso_wins_2007_Monaco_Grand_Prix
+race-monaco2009.md https://en.wikinews.org/wiki/Jenson_Button_wins_2009_Monaco_Grand_Prix
+baghdad-19dead.md https://en.wikinews.org/wiki/19_killed_in_Baghdad_blast
+baghdad-30dead.md https://en.wikinews.org/wiki/30_dead_in_Baghdad_bomb_blasts,_hundreds_of_people_injured
+baghdad-several.md https://en.wikinews.org/wiki/Baghdad_bombing_kills_several_people,_scores_injured
+baghdad-central.md https://en.wikinews.org/wiki/Bomb_explosions_kill_several_people_in_central_Baghdad
+baghdad-over100.md https://en.wikinews.org/wiki/Bombings_kill_over_100_in_Baghdad
+baghdad-offices.md https://en.wikinews.org/wiki/Car_bombings_near_Iraq_government_offices_kill_at_least_130
+falcon-cancelled.md https://en.wikinews.org/wiki/Spacex_cancels_Falcon_1_launch_until_2006
+falcon-flight1.md https://en.wikinews.org/wiki/Mishap_destroys_SpaceX_Falcon_1_after_maiden_launch
+falcon-flight2.md https://en.wikinews.org/wiki/SpaceX_Falcon_I_rocket_fails_to_orbit_test_satellite
+falcon-flight3.md https://en.wikinews.org/wiki/Falcon_1_rocket_fails_during_third_launch_attempt
+falcon-flight4.md https://en.wikinews.org/wiki/SpaceX_rocket_successfully_orbits_on_fourth_attempt
+falcon-nine.md https://en.wikinews.org/wiki/SpaceX_launches_first_Falcon_9_rocket
+quake-77.md https://en.wikinews.org/wiki/Magnitude_7.7_earthquake_strikes_off_Indonesia_coast
+quake-strong.md https://en.wikinews.org/wiki/Strong_earthquake_strikes_Indonesia
+quake-87.md https://en.wikinews.org/wiki/Magnitude_8.7_earthquake_hits_Northern_Sumatra,_Indonesia
+quake-sept12.md https://en.wikinews.org/wiki/Massive_earthquake_strikes_Indonesia_on_September_12
+quake-norisk.md https://en.wikinews.org/wiki/Massive_earthquake_hits_Indonesia,_no_tsunami_risk
+quake-75.md https://en.wikinews.org/wiki/Massive_7.5_earthquake_strikes_Indonesia
+quake-thousands.md https://en.wikinews.org/wiki/Earthquake_kills_thousands_in_Indonesia
+quake-japan.md https://en.wikinews.org/wiki/Large_earthquakes_reported_in_Indonesia_and_Japan
+plane-100.md https://en.wikinews.org/wiki/Airplane_crash_in_Indonesia_kills_100
+plane-27.md https://en.wikinews.org/wiki/27_believed_dead_in_Indonesian_plane_crash
+plane-airasia-missing.md https://en.wikinews.org/wiki/AirAsia_jet_vanishes_over_Indonesia,_162_missing
+plane-airasia-found.md https://en.wikinews.org/wiki/AirAsia_disaster:_Bodies,_wreckage_found
+plane-garuda.md https://en.wikinews.org/wiki/Air_safety_group_says_airport_was_operating_illegally_without_license_when_Garuda_Indonesia_Flight_200_crashed
+plane-adamair.md https://en.wikinews.org/wiki/Adam_Air_may_be_shut_down_after_string_of_accidents
+campus-illinois.md https://en.wikinews.org/wiki/Six_dead_in_campus_shooting_at_Northern_Illinois_University
+campus-virginia-first.md https://en.wikinews.org/wiki/33_dead,_15_injured_in_Virginia_Tech_shootings
+campus-virginia-shooter.md https://en.wikinews.org/wiki/Virginia_Tech_shooter_identified,_witness_reports_emerge
+campus-michigan.md https://en.wikinews.org/wiki/Two_dead_in_Michigan_college_shooting
+campus-oregon.md https://en.wikinews.org/wiki/Several_dead_in_Oregon_college_shootings
+scallop-2024dec.md https://www.gov.uk/government/publications/king-scallop-implementation-group-meeting-minutes/18-december-2024-king-scallop-implementation-group-ksig-meeting-minutes
+scallop-2025feb.md https://www.gov.uk/government/publications/king-scallop-implementation-group-meeting-minutes/12-february-2025-king-scallop-implementation-group-ksig-meeting-minutes
+scallop-2025aug.md https://www.gov.uk/government/publications/king-scallop-implementation-group-meeting-minutes/12-august-2025-king-scallop-implementation-group-ksig-meeting-minutes
+scallop-2026may.md https://www.gov.uk/government/publications/king-scallop-implementation-group-meeting-minutes/15-may-2026-king-scallop-implementation-group-ksig-meeting-minutes
+scallop-2026jul.md https://www.gov.uk/government/publications/king-scallop-implementation-group-meeting-minutes/3-july-2026-king-scallop-implementation-group-ksig-meeting-minutes
+consumer-10february2026.md https://www.gov.uk/government/publications/cma-consumer-forum-meeting-notes-10-february-2026/consumer-forum-meeting-notes-10-february-2026
+consumer-2june2026.md https://www.gov.uk/government/publications/cma-consumer-forum-meeting-notes-2-june-2026/consumer-forum-meeting-notes-2-june-2026
+consumer-15october2026.md https://www.gov.uk/government/publications/cma-consumer-forum-meeting-notes-15-october-2026/consumer-forum-meeting-notes-15-october-2026
+forum-seaports-2018feb.pdf https://assets.publishing.service.gov.uk/media/5afc2873e5274a25e78bbee7/Seaports-Forum-Minutes-Feb-2018.pdf
+forum-seaports-2018sep.pdf https://assets.publishing.service.gov.uk/media/5bc04957e5274a36357d5118/20180919-Seaports_Forum.pdf
+forum-seaports-2019feb.pdf https://assets.publishing.service.gov.uk/media/5ced323bed915d62c7415f03/Seaports_stakeholder_forum_meeting_notes_February_2019.pdf
+forum-aviation-2018sep.pdf https://assets.publishing.service.gov.uk/media/5bc04aa140f0b6386354ac52/20180919-Aviation_forum.pdf
+forum-aviation-2019feb.pdf https://assets.publishing.service.gov.uk/media/5ced2f75ed915d62bc69027d/Aviation_stakeholder_forum_meeting_notes_February_2019.pdf
+fishing-northeast-2021nov.pdf https://assets.publishing.service.gov.uk/media/62dfdc9de90e0766ad5a6f33/RFG_Meeting_Notes_North_East_4b_16.11.21.pdf
+fishing-south-2022may.pdf https://assets.publishing.service.gov.uk/media/62dfe1208fa8f5649a4010d8/5_RFG_Meeting_Notes_South_7d_31.05.22.pdf
+fishing-south-2024jan.pdf https://assets.publishing.service.gov.uk/media/65fc5f1165ca2f00117da82d/RFG_Meeting_Notes_South_7d_18.01.2024.pdf
+fishing-southwest-2022mar.pdf https://assets.publishing.service.gov.uk/media/62dfe6ec8fa8f5649f91261a/4_RFG_Meeting_Notes_SW_7efg_03.03.22.pdf
+fishing-southwest-2023dec.pdf https://assets.publishing.service.gov.uk/media/65b22c00160765000d18f896/RFG_Minutes_SW_7efg_21.12.2023.pdf
+fishing-southeast-2022aug.pdf https://assets.publishing.service.gov.uk/media/6332f8d6d3bf7f56719ffe05/RFG_Meeting_Notes_South_East_4c_23.08.22.pdf
+fishing-northwest-2024sep.pdf https://assets.publishing.service.gov.uk/media/68109115dbea49d6a3305f50/NW_RFG_Meeting_Notes_September_2024.pdf
+mine-virginia-1|Coal miners trapped in West Virginia mine
+mine-virginia-2|13 coal miners trapped in West Virginia mine
+mine-virginia-3|12 coal miners are found dead, 1 in critical condition, in West Virginia mine
+mine-aracoma|Mine collapses in West Virginia; 2 reported dead
+mine-utah-1|Six miners trapped in Utah mine after possible earthquake
+mine-utah-2|Utah mine vice president: miners may not be found
+mine-utah-3|Three killed in Utah coal mine rescue
+mine-utah-4|Utah mine co-owner: this will be the last chance for the missing miners
+bridge-minneapolis-1|Highway bridge in Minneapolis, Minnesota, collapses
+bridge-minneapolis-2|Death toll up to six in Minneapolis bridge collapse
+bridge-minneapolis-3|Last missing body from Minnesota bridge collapse found
+bridge-borneo-1|Borneo bridge collapse kills at least three as vehicles fall
+bridge-borneo-2|Borneo bridge collapse: death toll reaches four, many remain missing
+bridge-borneo-3|Death toll from Borneo bridge collapse reaches eleven
+strike-nyc-1|NYC transit strike looming
+strike-nyc-2|NYC's transit workers approve strike authorization
+strike-nyc-3|NYC transit deadline past, no strike or talks
+strike-nyc-4|NYC Transit on strike
+strike-toronto-1|Toronto transit workers strike illegally
+strike-toronto-2|Toronto transit union threatens strike for Monday
+strike-toronto-3|Toronto prepares for Monday transit strike
+strike-toronto-4|Strike shuts down Toronto's transit system
+hurricane-dennis-1|Dozens left dead in Caribbean as Hurricane Dennis moves toward U.S.
+hurricane-dennis-2|Hurricane Dennis heads for Gulf Coast, leaves trail of destruction in its wake
+hurricane-dennis-3|Hurricane Dennis makes landfall on Gulf Coast near Pensacola
+hurricane-emily-1|Hurricane Emily hits Grenada
+hurricane-emily-2|Hurricane Emily is second strike for Jamaica
+hurricane-katrina-1|Hurricane Katrina strikes Florida, kills seven
+hurricane-wilma-1|Hurricane Wilma still a Category 5 threat
+ferry-egypt-1|Egyptian passenger ferry sinks in Red Sea
+ferry-egypt-2|Five of six accused over Egyptian ferry fire that killed over 1,000 are acquitted
+ferry-philippines-1|Over 700 feared dead after ferry hit by typhoon
+ferry-philippines-2|Philippines ferry disaster: ship owner sues over toxic cargo; recovery deadline set & more
+ferry-zamboanga|Nine people die after Philippine ferry sinks
+morrisons-cdr-phase1.pdf https://assets.publishing.service.gov.uk/media/623b16c1d3bf7f6abbdd2bce/CDR_Morrisons_-_Decision_Summary_.pdf
+morrisons-cdr-news-phase1.md https://www.gov.uk/government/news/morrisons-purchase-raises-competition-concerns-over-fuel
+morrisons-cdr-news-remedies.md https://www.gov.uk/government/news/petrol-station-proposals-provisionally-clear-way-for-morrisons-deal
+morrisons-mccolls-phase1.pdf https://assets.publishing.service.gov.uk/media/6318931bd3bf7f77d604b5b2/Morrisons_McColls_-_p1_decision_Summary.pdf
+morrisons-mccolls-news-phase1.md https://www.gov.uk/government/news/morrisons-mccoll-s-merger-only-raises-concerns-in-a-small-number-of-local-areas
+morrisons-mccolls-news-remedies.md https://www.gov.uk/government/news/morrisons-proposals-provisionally-clear-way-for-mccoll-s-deal
+pennon-bournemouth-news-issues.md https://www.gov.uk/government/news/cma-publishes-water-merger-issues-statement
+pennon-bournemouth-news-provisional.md https://www.gov.uk/government/news/cma-provisionally-clears-water-merger
+pennon-bournemouth-news-final.md https://www.gov.uk/government/news/cma-clears-water-merger
+pennon-bristol-phase1.pdf https://assets.publishing.service.gov.uk/media/61c200208fa8f54c17327a6a/Pennon_Bristol_Decision_-_Executive_Summary.pdf
+pennon-bristol-undertakings.pdf https://assets.publishing.service.gov.uk/media/620a45178fa8f54916f45e01/140222_Pennon_Bristol_-_Decision_that_undertakings_might_be_accepted.pdf
+pennon-ses-phase1.pdf https://assets.publishing.service.gov.uk/media/66347bd24d8bb7378fb6c1b5/___Summary_of_phase_1_decision__.pdf
+pennon-ses-undertakings.pdf https://assets.publishing.service.gov.uk/media/664c4be1993111924d9d3881/Decision_that_undertakings_might_be_accepted.pdf
+pennon-ses-news-remedies.md https://www.gov.uk/government/news/solutions-offered-to-address-impact-of-deal-on-water-regulation
+asda-sainsburys-news-provisional.md https://www.gov.uk/government/news/sainsburys-asda-merger-could-push-up-prices-and-reduce-quality
+asda-sainsburys-final.pdf https://assets.publishing.service.gov.uk/media/5cc1434ee5274a467a8dd482/Executive_summary.pdf
+asda-sainsburys-news-final.md https://www.gov.uk/government/news/cma-blocks-merger-between-sainsburys-and-asda
+asda-bellis-phase1.pdf https://assets.publishing.service.gov.uk/media/607d955ae90e0729f30f5edd/Bellis.Asda_Phase_1_Summary_Decision___.pdf
+asda-bellis-news-phase1.md https://www.gov.uk/government/news/bellis-purchase-of-asda-raises-some-competition-concerns
+asda-arthur-phase1.pdf https://assets.publishing.service.gov.uk/media/64102fdb8fa8f55609b141aa/20230314_-_Asda_Arthur__Co-op__-_Decision_Summary.pdf
+asda-arthur-news-phase1.md https://www.gov.uk/government/news/supermarket-petrol-station-merger-could-increase-prices-for-motorists-and-shoppers
+jd-first-provisional.pdf https://assets.publishing.service.gov.uk/media/5e41c4d4e5274a08ebc07cda/Summary_of_PFs_1.pdf
+jd-first-final.pdf https://assets.publishing.service.gov.uk/media/5eb185f0d3bf7f6534faf114/Summary_of_final_report.pdf
+jd-first-news-final.md https://www.gov.uk/government/news/cma-blocks-sports-fashion-merger
+jd-second-provisional.pdf https://assets.publishing.service.gov.uk/media/612f5a1b8fa8f5032ba47f06/JD_Sports_FA_Summary_FINAL.pdf
+jd-second-final.pdf https://assets.publishing.service.gov.uk/media/6182ac988fa8f52978e14cc8/JD_Sports_Footasylum_Summary.pdf
+jd-second-news-final.md https://www.gov.uk/government/news/cma-requires-jd-sports-to-sell-footasylum
+giphy-first-phase1.pdf https://assets.publishing.service.gov.uk/media/605b60758fa8f545d10b3bf6/Facebook_GIPHY_-_Summary_of_P1_Decision_-_25032021_---.pdf
+giphy-first-provisional.pdf https://assets.publishing.service.gov.uk/media/6114d39ce90e0705481fbfb8/Facebook_GIPHY_-_Summary_of_Provisional_Findings.pdf
+giphy-first-final.pdf https://assets.publishing.service.gov.uk/media/61a4bfa2e90e07044a559d57/Facebook_GIPHY_-_Summary_of_Final_Report.pdf
+giphy-first-news-final.md https://www.gov.uk/government/news/cma-directs-facebook-to-sell-giphy
+giphy-second-final.pdf https://assets.publishing.service.gov.uk/media/634e6ce58fa8f53465d13a35/Facebook_GIPHY_-_Remittal_Summary_.pdf
+giphy-second-news-final.md https://www.gov.uk/government/news/cma-orders-meta-to-sell-giphy
+giphy-fine1-news.md https://www.gov.uk/government/news/cma-fines-facebook-over-enforcement-order-breach
+giphy-fine2-news.md https://www.gov.uk/government/news/cma-fines-meta-a-second-time-for-breaching-enforcement-order
+giphy-fine2-summary.pdf https://assets.publishing.service.gov.uk/media/61fbc837d3bf7f78e7e15ab1/Meta_Penalty_Decision_-_Non-confidential_Summary.pdf
+microsoft-openai-phase1.pdf https://assets.publishing.service.gov.uk/media/67c841d6d0fba2f1334cf276/1._MS.OAI_-_Summary.pdf
+microsoft-inflection-phase1.pdf https://assets.publishing.service.gov.uk/media/66d82eaf7a73423428aa2efe/Summary_of_phase_1_decision.pdf
+microsoft-mistral-decision.pdf https://assets.publishing.service.gov.uk/media/664c6cfd993111924d9d389f/Full_text_decision.pdf
+mobile-apple-decision.pdf https://assets.publishing.service.gov.uk/media/68f8c05f190c6607448bb74a/SMS_decision_notice__Apple_.pdf
+mobile-apple-representations.pdf https://assets.publishing.service.gov.uk/media/68f8ae7cec6267c615ed8f63/Summary_of_oral_representations__Apple_.pdf
+mobile-google-decision.pdf https://assets.publishing.service.gov.uk/media/68f8b71e190c6607448bb73b/SMS_decision_notice__Google_.pdf
+mobile-google-representations.pdf https://assets.publishing.service.gov.uk/media/68f8b8b56a52e8a2726dc280/Summary_of_oral_representations__Google_.pdf
+spital-2022-report.md https://www.gov.uk/raib-reports/report-06-slash-2023-train-overspeeding-at-spital-junction
+spital-2022-news.md https://www.gov.uk/government/news/overspeeding-incident-at-peterborough-station
+spital-2023-report.md https://www.gov.uk/raib-reports/report-10-slash-2024-overspeed-at-spital-junction-peterborough
+spital-2023-advice.md https://www.gov.uk/government/publications/urgent-safety-advice-022023-overspeeding-through-spital-junction

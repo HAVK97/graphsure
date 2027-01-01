@@ -1,0 +1,21 @@
+tool = "files"
+folder = "export"
+
+[things]
+file = "things.csv"
+id = "id"
+name = "name"
+type = "type"
+source = "document"
+text = "passage"
+
+[links]
+file = "links.csv"
+id = "id"
+thing = "from"
+link = "how"
+other = "to"
+source = "document"
+
+[check]
+documents = "documents"

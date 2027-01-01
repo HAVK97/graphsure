@@ -1,0 +1,134 @@
+diff --git a/build.py b/build.py
+index d976407..6756526 100644
+--- a/build.py
++++ b/build.py
+@@ -6,6 +6,7 @@ import sys
+ from pathlib import Path
+ 
+ from openai import OpenAI
++from graph_trust import Thing, build_checker
+ 
+ 
+ MODEL = "gpt-6-luna"
+@@ -104,8 +105,8 @@ def add_entity(db, name, kind="", description=""):
+ 
+ 
+ def main():
+-    if len(sys.argv) != 3:
+-        raise SystemExit("Usage: python build.py DOCS_FOLDER graph.db")
++    if len(sys.argv) not in (3, 4):
++        raise SystemExit("Usage: python build.py DOCS_FOLDER graph.db [graph.db.trust.db]")
+ 
+     folder = Path(sys.argv[1])
+     if not folder.is_dir():
+@@ -113,10 +114,26 @@ def main():
+     if not os.environ.get("OPENAI_API_KEY"):
+         raise SystemExit("OPENAI_API_KEY is not set")
+ 
++    graph_path = Path(sys.argv[2])
++    memory_path = Path(sys.argv[3]) if len(sys.argv) == 4 else Path(f"{graph_path}.trust.db")
++    checker = build_checker(memory_path)
+     client = OpenAI()
+-    db = sqlite3.connect(sys.argv[2])
++    db = sqlite3.connect(graph_path)
+     init_db(db)
+ 
++    # A fresh trust memory cannot tell what an older graph's names already mean.
++    if not checker.memory.mentions():
++        has_graph = db.execute(
++            "SELECT EXISTS(SELECT 1 FROM documents) OR EXISTS(SELECT 1 FROM entities)"
++        ).fetchone()[0]
++        if has_graph:
++            checker.close()
++            db.close()
++            raise SystemExit(
++                "This graph already has data, but its graph-trust memory is empty. "
++                "Build into a new graph.db, or check the finished graph first."
++            )
++
+     for path in sorted(folder.rglob("*.txt")):
+         path = path.resolve()
+         text = path.read_text(encoding="utf-8", errors="replace")
+@@ -127,15 +144,22 @@ def main():
+         if row and row[0] == digest:
+             continue
+ 
++        found = {}
++        relationships = []
+         for part in chunks(text):
+             data = extract(client, part)
+-            ids = {}
+             for entity in data.get("entities", []):
+                 if isinstance(entity, dict) and entity.get("name"):
+                     name = str(entity["name"]).strip()
+-                    ids[normalize(name)] = add_entity(
+-                        db, name, entity.get("type", ""), entity.get("description", "")
+-                    )
++                    key = normalize(name)
++                    if key:
++                        item = found.setdefault(key, {
++                            "name": name, "type": "", "description": "", "passage": part,
++                        })
++                        item["type"] = item["type"] or str(entity.get("type", "")).strip()
++                        description = str(entity.get("description", "")).strip()
++                        if len(description) > len(item["description"]):
++                            item["description"] = description
+ 
+             for rel in data.get("relationships", []):
+                 if not isinstance(rel, dict):
+@@ -145,13 +169,37 @@ def main():
+                 relation = str(rel.get("relation", "")).strip()
+                 if not source or not target or not relation:
+                     continue
+-                source_id = ids.get(normalize(source)) or add_entity(db, source)
+-                target_id = ids.get(normalize(target)) or add_entity(db, target)
+-                db.execute(
+-                    """INSERT OR IGNORE INTO relationships(source_id, relation, target_id)
+-                       VALUES (?, ?, ?)""",
+-                    (source_id, relation, target_id),
+-                )
++
++                for endpoint in (source, target):
++                    key = normalize(endpoint)
++                    if key and key not in found:
++                        found[key] = {
++                            "name": endpoint, "type": "", "description": "", "passage": part,
++                        }
++                relationships.append((source, relation, target))
++
++        things = [
++            Thing(item["name"], str(path), item["passage"], item["type"] or "thing")
++            for item in found.values()
++        ]
++        report = checker.check([], {str(path): text}, things, complete=True, names=False)
++        save_names = {
++            key: report.names[item["name"], str(path)]
++            for key, item in found.items()
++        }
++        ids = {
++            key: add_entity(db, save_names[key], item["type"], item["description"])
++            for key, item in found.items()
++        }
++
++        for source, relation, target in relationships:
++            source_id = ids[normalize(source)]
++            target_id = ids[normalize(target)]
++            db.execute(
++                """INSERT OR IGNORE INTO relationships(source_id, relation, target_id)
++                   VALUES (?, ?, ?)""",
++                (source_id, relation, target_id),
++            )
+ 
+         db.execute(
+             """INSERT INTO documents(path, sha256) VALUES (?, ?)
+@@ -161,7 +209,8 @@ def main():
+         db.commit()
+ 
+     db.close()
++    checker.close()
+ 
+ 
+ if __name__ == "__main__":
+-    main()
+\ No newline at end of file
++    main()

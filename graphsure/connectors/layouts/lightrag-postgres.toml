@@ -1,0 +1,27 @@
+# LightRAG 1.5.8 with its key-value storage in Postgres. If one database holds several workspaces, copy these sections into
+# your mapping file and add WHERE e.workspace = '...' to each.
+[things]
+from = "lightrag_entity_chunks e"
+id = "e.id"
+name = "e.id"
+texts = "e.chunk_ids"
+
+[links]
+from = "lightrag_relation_chunks r"
+id = "r.id"
+thing = "split_part(r.id, '<SEP>', 1)"
+link = "'related to'"
+other = "split_part(r.id, '<SEP>', 2)"
+texts = "r.chunk_ids"
+
+[texts]
+from = "lightrag_doc_chunks c"
+id = "c.id"
+source = "c.full_doc_id"
+text = "c.content"
+
+[documents]
+from = "lightrag_doc_full d"
+id = "d.id"
+name = "d.doc_name"
+text = "d.content"

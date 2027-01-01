@@ -1,0 +1,112 @@
+{
+ "Event/flooding": {
+  "cyclone-4216.txt": 0,
+  "flood-1223.txt": 1,
+  "flood-3638.txt": 2,
+  "flood-4092.txt": 3,
+  "flood-4248.txt": 4
+ },
+ "Event/heavy rains": {
+  "flood-2663.txt": 0,
+  "flood-3638.txt": 1
+ },
+ "Event/preliminary final": {
+  "final-4010.txt": 0,
+  "final-4752.txt": 1
+ },
+ "Event/strike": {
+  "strike-1517.txt": 0,
+  "strike-1762.txt": 1
+ },
+ "Event/the evacuation": {
+  "explosion-1085.txt": 0,
+  "explosion-3705.txt": 1
+ },
+ "Event/the fire": {
+  "fire-2351.txt": 0,
+  "fire-2365.txt": 1
+ },
+ "Organisation/Australian Bureau of Meteorology": "same",
+ "Organisation/Australian Defence Force": "same",
+ "Organisation/Authorities": {
+  "bushfire-2538.txt": 0,
+  "flood-4092.txt": 1
+ },
+ "Organisation/Avon and Somerset Constabulary": "same",
+ "Organisation/BBC": "same",
+ "Organisation/Bank of England": "same",
+ "Organisation/Bureau of Meteorology": "same",
+ "Organisation/Caloundra": {
+  "final-1448.txt": 0,
+  "final-2105.txt": 1
+ },
+ "Organisation/European Union": "same",
+ "Organisation/Fire and Emergency Services Authority of Western Australia (FESA)": "same",
+ "Organisation/Leongatha": "same",
+ "Organisation/Maffra": "same",
+ "Organisation/Moe": "same",
+ "Organisation/Noosa": "same",
+ "Organisation/Scottish National Party (SNP)": "same",
+ "Organisation/Scottish Parliament": "same",
+ "Organisation/State Emergency Service (SES)": "same",
+ "Organisation/Traralgon": "same",
+ "Organisation/UK government": "same",
+ "Organisation/Unite": "same",
+ "Organisation/Victoria Police": "same",
+ "Organisation/Victorian Country Football League": "same",
+ "Organisation/Warragul": "same",
+ "Organisation/local council": {
+  "flood-3638.txt": 0,
+  "referendum-4170.txt": 1
+ },
+ "Organisation/police": {
+  "explosion-2280.txt": 0,
+  "fire-1073.txt": 1
+ },
+ "Person/Alex Salmond": "same",
+ "Person/Alistair Darling": "same",
+ "Person/David Cameron": "same",
+ "Person/Gordon Brown": "same",
+ "Person/Kevin Rudd": "same",
+ "Person/Kieran Walshe": "same",
+ "Person/Local residents": {
+  "explosion-3257.txt": 0,
+  "flood-4248.txt": 1
+ },
+ "Person/firefighters": {
+  "bushfire-2538.txt": 0,
+  "fire-2365.txt": 1
+ },
+ "Person/residents": {
+  "cyclone-4176.txt": 0,
+  "flood-2663.txt": 1,
+  "flood-4092.txt": 2,
+  "flood-4248.txt": 3
+ },
+ "Place/Australia": "same",
+ "Place/Brisbane": "same",
+ "Place/Bristol": "same",
+ "Place/Dampier": "same",
+ "Place/Darwin": "same",
+ "Place/England": "same",
+ "Place/House of Commons": "same",
+ "Place/Karratha": "same",
+ "Place/Kinglake": "same",
+ "Place/Mardie": "same",
+ "Place/Melbourne": "same",
+ "Place/Middlesbrough": "same",
+ "Place/New South Wales": "same",
+ "Place/Pannawonica": "same",
+ "Place/Perth": "same",
+ "Place/Port Hedland": "same",
+ "Place/Queensland": "same",
+ "Place/Scotland": "same",
+ "Place/Sunshine Beach": "same",
+ "Place/United Kingdom": "same",
+ "Place/Victoria": "same",
+ "Place/Wales": "same",
+ "Place/Western Australia": "same",
+ "Place/the United Kingdom": "same",
+ "Thing/Scottish independence": "same",
+ "Thing/fuel duty": "same"
+}

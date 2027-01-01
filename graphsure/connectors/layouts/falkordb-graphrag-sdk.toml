@@ -1,0 +1,20 @@
+# Graphs made by FalkorDB's own graphrag-sdk.
+[things]
+match = "(thing:__Entity__)-[:MENTIONED_IN]->(chunk:Chunk)<-[:PART_OF]-(doc:Document)"
+name = "thing.name"
+source = "doc.path"
+text = "chunk.text"
+order = "doc.path, chunk.index"
+
+[links]
+match = "(thing:__Entity__)-[link]->(other:__Entity__)"
+link = "coalesce(link.rel_type, type(link))"
+thing = "thing.name"
+other = "other.name"
+texts = "link.source_chunk_ids"
+
+[texts]
+match = "(chunk:Chunk)<-[:PART_OF]-(doc:Document)"
+id = "chunk.id"
+source = "doc.path"
+text = "chunk.text"

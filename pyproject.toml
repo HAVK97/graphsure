@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphsure"
+version = "0.1.0"
+description = "Checks a knowledge graph against the documents it came from, so AI knows which parts it can trust."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["tomli>=2; python_version < '3.11'"]
+
+[project.optional-dependencies]
+lightrag = ["lightrag-hku>=1.5.8"]
+postgres = ["psycopg[binary]>=3.2"]
+neo4j = ["neo4j>=5.20"]
+falkordb = ["falkordb>=1.1"]
+mysql = ["pymysql>=1.1"]
+parquet = ["pyarrow>=15"]
+documents = ["pypdf>=5"]
+graphrag = ["graphrag>=3.3"]
+graphiti = ["graphiti-core>=1.0"]
+neo4j-graphrag = ["neo4j-graphrag>=1.24"]
+test = ["pytest>=8", "pypdf>=5", "reportlab>=4"]
+
+[project.scripts]
+graphsure = "graphsure.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["graphsure*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.html", "*.toml", "*.md", "*.csv", "*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

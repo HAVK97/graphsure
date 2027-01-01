@@ -1,0 +1,28 @@
+{
+ "bridge": {
+  "Bridge Collapse": {"bridge-borneo-1": "borneo", "bridge-borneo-2": "borneo", "bridge-borneo-3": "borneo", "bridge-minneapolis-1": "minneapolis"},
+  "Death Toll": {"bridge-borneo-2": "borneo", "bridge-minneapolis-2": "minneapolis"},
+  "Injuries": {"bridge-borneo-2": "borneo", "bridge-minneapolis-1": "minneapolis"}
+ },
+ "ferry": {
+  "Distress Call": {"ferry-egypt-1": "egypt", "ferry-zamboanga": "zamboanga"},
+  "Ferry Sinking": {"ferry-egypt-1": "egypt", "ferry-zamboanga": "zamboanga"},
+  "Life Rafts": {"ferry-egypt-2": "egypt", "ferry-philippines-1": "philippines"}
+ },
+ "hurricane": {
+  "Flooding": {"hurricane-dennis-2": "haiti", "hurricane-emily-1": "grenada"},
+  "Tropical Storm": "unclear"
+ },
+ "mine": {
+  "Coal Miners": {"mine-aracoma": "aracoma", "mine-virginia-1": "sago", "mine-virginia-2": "sago", "mine-virginia-3": "sago"},
+  "Mine Collapse": {"mine-aracoma": "aracoma", "mine-utah-1": "utah"},
+  "Miners": {"mine-utah-1": "utah", "mine-virginia-1": "sago"},
+  "Rescue Efforts": {"mine-utah-3": "utah", "mine-utah-4": "utah", "mine-virginia-1": "sago"},
+  "Rescuers": {"mine-utah-1": "utah", "mine-utah-2": "utah", "mine-virginia-2": "sago"}
+ },
+ "strike": {
+  "Strike": {"strike-nyc-4": "nyc", "strike-toronto-2": "toronto"},
+  "Strike Action": {"strike-nyc-3": "nyc", "strike-toronto-4": "toronto"},
+  "Transit Strike": {"strike-nyc-3": "nyc", "strike-toronto-3": "toronto"}
+ }
+}

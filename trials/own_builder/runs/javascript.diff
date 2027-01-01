@@ -1,0 +1,126 @@
+diff --git a/build.mjs b/build.mjs
+index 19be245..5ba914b 100644
+--- a/build.mjs
++++ b/build.mjs
+@@ -2,6 +2,8 @@
+ import { readdir, readFile, writeFile } from "node:fs/promises";
+ import path from "node:path";
+ import { createHash } from "node:crypto";
++import { spawnSync } from "node:child_process";
++import { existsSync } from "node:fs";
+ 
+ const [folderArg, outputArg] = process.argv.slice(2);
+ if (!folderArg || !outputArg) {
+@@ -18,6 +20,9 @@ const norm = (s) => String(s ?? "").trim().toLocaleLowerCase().replace(/\s+/g, "
+ const asText = (v) => typeof v === "string" ? v.trim() : "";
+ const outputPath = path.resolve(outputArg);
+ const folder = path.resolve(folderArg);
++const memoryPath = `${outputPath}.trust.db`;
++const localGraphTrustBin = path.resolve(".graph-trust/bin/graph-trust");
++const graphTrustBin = process.env.GRAPH_TRUST_BIN || (existsSync(localGraphTrustBin) ? localGraphTrustBin : "graph-trust");
+ 
+ let graph = { nodes: [], edges: [], processedFiles: {} };
+ try {
+@@ -80,6 +85,66 @@ Use concise names, include only supported facts, and make relationship endpoints
+   }
+ }
+ 
++function checkedNames(file, content, result) {
++  const entities = Array.isArray(result.entities) ? result.entities : [];
++  const events = Array.isArray(result.events) ? result.events : [];
++  const relationships = Array.isArray(result.relationships) ? result.relationships : [];
++  const things = [];
++  const seen = new Set();
++
++  function include(item, kind) {
++    const name = asText(item?.name);
++    if (!name) return;
++    const key = norm(name);
++    if (seen.has(key)) return;
++    seen.add(key);
++    // Use the original document as evidence, not the extractor's description.
++    things.push({ name, document: file, type: asText(item?.type) || kind, text: content });
++  }
++
++  for (const item of entities) include(item, "entity");
++  for (const item of events) include(item, "event");
++  for (const relationship of relationships) {
++    for (const endpoint of [relationship?.source, relationship?.target]) {
++      include({ name: typeof endpoint === "string" ? endpoint : endpoint?.name }, "entity");
++    }
++  }
++
++  const input = JSON.stringify({ documents: { [file]: content }, things });
++  const checked = spawnSync(graphTrustBin, ["names", "--memory", memoryPath, "--json"], {
++    input,
++    encoding: "utf8",
++    maxBuffer: 10 * 1024 * 1024,
++  });
++  if (checked.error || checked.status !== 0) {
++    const detail = checked.error?.message || checked.stderr?.trim() || `exit code ${checked.status}`;
++    throw new Error(`graph-trust could not check ${file}; the graph was not saved. ${detail}`);
++  }
++
++  let response;
++  try {
++    response = JSON.parse(checked.stdout);
++  } catch {
++    throw new Error(`graph-trust returned invalid JSON for ${file}; the graph was not saved.`);
++  }
++  if (!Array.isArray(response.names)) {
++    throw new Error(`graph-trust returned no names for ${file}; the graph was not saved.`);
++  }
++
++  const renamed = new Map();
++  for (const row of response.names) {
++    if (row.document === file && typeof row.name === "string" && typeof row.save_as === "string") {
++      renamed.set(norm(row.name), row.save_as);
++    }
++  }
++  for (const thing of things) {
++    if (!renamed.has(norm(thing.name))) {
++      throw new Error(`graph-trust omitted ${JSON.stringify(thing.name)} from ${file}; the graph was not saved.`);
++    }
++  }
++  return renamed;
++}
++
+ const results = new Array(jobs.length);
+ let nextJob = 0;
+ async function worker() {
+@@ -141,14 +206,23 @@ function resolveEndpoint(value, file) {
+ }
+ 
+ for (let i = 0; i < jobs.length; i++) {
+-  const { name, digest } = jobs[i];
++  const { name, content, digest } = jobs[i];
+   const result = results[i] ?? {};
+-  for (const item of Array.isArray(result.entities) ? result.entities : []) addNode(item, "entity", name);
+-  for (const item of Array.isArray(result.events) ? result.events : []) addNode(item, "event", name);
++  const renamed = checkedNames(name, content, result);
++  const saveName = (value) => {
++    const original = typeof value === "string" ? value.trim() : asText(value?.name);
++    return renamed.get(norm(original)) || original;
++  };
++  for (const item of Array.isArray(result.entities) ? result.entities : []) {
++    addNode({ ...item, name: saveName(item?.name) }, "entity", name);
++  }
++  for (const item of Array.isArray(result.events) ? result.events : []) {
++    addNode({ ...item, name: saveName(item?.name) }, "event", name);
++  }
+ 
+   for (const relation of Array.isArray(result.relationships) ? result.relationships : []) {
+-    const source = resolveEndpoint(relation.source, name);
+-    const target = resolveEndpoint(relation.target, name);
++    const source = resolveEndpoint(saveName(relation.source), name);
++    const target = resolveEndpoint(saveName(relation.target), name);
+     const type = asText(relation.type) || "related_to";
+     if (!source || !target) continue;
+     const key = `${source.id}|${norm(type)}|${target.id}`;
+@@ -174,4 +248,4 @@ for (let i = 0; i < jobs.length; i++) {
+ }
+ 
+ await writeFile(outputPath, `${JSON.stringify(graph, null, 2)}\n`, "utf8");
+-console.log(`Graph saved to ${outputPath} (${graph.nodes.length} nodes, ${graph.edges.length} edges).`);
+\ No newline at end of file
++console.log(`Graph saved to ${outputPath} (${graph.nodes.length} nodes, ${graph.edges.length} edges).`);

@@ -1,0 +1,5069 @@
+[
+ {
+  "id": 0,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "massive-earthquake-hits-indonesia-no-tsunami-risk.txt"
+  ],
+  "question": "What was the magnitude of the earthquake off Sumatra near Banda Aceh that prompted an Indian Ocean tsunami watch?",
+  "answer": "8.6"
+ },
+ {
+  "id": 1,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "massive-earthquake-hits-indonesia-no-tsunami-risk.txt"
+  ],
+  "question": "How strong was the earthquake that followed the 8.6-magnitude quake off Sumatra?",
+  "answer": "8.2 magnitude"
+ },
+ {
+  "id": 2,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "earthquake-kills-thousands-in-indonesia.txt"
+  ],
+  "question": "How many people were killed in the earthquake near Yogyakarta, Indonesia?",
+  "answer": "At least 5,427"
+ },
+ {
+  "id": 3,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "earthquake-kills-thousands-in-indonesia.txt"
+  ],
+  "question": "What was the magnitude of the earthquake that struck Yogyakarta and Central Java?",
+  "answer": "6.3"
+ },
+ {
+  "id": 4,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt"
+  ],
+  "question": "What magnitude was the earthquake near Mansfield, Victoria, according to Geoscience Australia's revised estimate?",
+  "answer": "5.9"
+ },
+ {
+  "id": 5,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt"
+  ],
+  "question": "What was the magnitude of the aftershock that occurred about 15 minutes after the Mansfield earthquake?",
+  "answer": "4.0"
+ },
+ {
+  "id": 6,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt"
+  ],
+  "question": "How many people were reported killed by the 2007 Solomon Islands earthquake and tsunami?",
+  "answer": "At least 15"
+ },
+ {
+  "id": 7,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt"
+  ],
+  "question": "Where was the epicentre of the April 1, 2007 Solomon Islands earthquake?",
+  "answer": "About 45 km south-southeast of Gizo"
+ },
+ {
+  "id": 8,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "two-strong-earthquakes-jolt-japan.txt"
+  ],
+  "question": "How many people were killed by the two strong earthquakes off Honshu, Japan?",
+  "answer": "8"
+ },
+ {
+  "id": 9,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "two-strong-earthquakes-jolt-japan.txt"
+  ],
+  "question": "Which nuclear power plant had a fire and a radioactive water leak after the Honshu earthquakes?",
+  "answer": "Kashiwazaki Nuclear Power Plant"
+ },
+ {
+  "id": 10,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "heavy-earthquake-hits-sumatra-indonesia.txt"
+  ],
+  "question": "What was the earthquake near northern Sumatra originally measured at?",
+  "answer": "Magnitude 7.6"
+ },
+ {
+  "id": 11,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "heavy-earthquake-hits-sumatra-indonesia.txt"
+  ],
+  "question": "How far southwest of Medan was the northern Sumatra earthquake?",
+  "answer": "230 kilometres"
+ },
+ {
+  "id": 12,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt"
+  ],
+  "question": "What was the magnitude of the earthquake northwest of Luganville, Vanuatu, after the USGS downgraded it?",
+  "answer": "7.2"
+ },
+ {
+  "id": 13,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt"
+  ],
+  "question": "How long after it was issued was the tsunami warning for Vanuatu, the Solomon Islands and New Caledonia canceled?",
+  "answer": "One hour"
+ },
+ {
+  "id": 14,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt"
+  ],
+  "question": "How many people were reported killed in the February 22 Christchurch earthquake?",
+  "answer": "At least 75"
+ },
+ {
+  "id": 15,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt"
+  ],
+  "question": "What was the magnitude of the February 22 earthquake near Christchurch, New Zealand?",
+  "answer": "6.3"
+ },
+ {
+  "id": 16,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt"
+  ],
+  "question": "What was the likely magnitude of the earthquake that struck Vanuatu late Saturday?",
+  "answer": "7.0"
+ },
+ {
+  "id": 17,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt"
+  ],
+  "question": "What happened to the tsunami warning issued after the Vanuatu earthquake?",
+  "answer": "It was quickly lifted."
+ },
+ {
+  "id": 18,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "over-700-killed-after-earthquake-in-indonesia.txt"
+  ],
+  "question": "What was the official death toll from the earthquake off Sumatra as of 13:00 UTC?",
+  "answer": "770"
+ },
+ {
+  "id": 19,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "over-700-killed-after-earthquake-in-indonesia.txt"
+  ],
+  "question": "What was the magnitude of the earthquake that struck off Sumatra on Wednesday?",
+  "answer": "7.6"
+ },
+ {
+  "id": 20,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "four-teenagers-killed-in-car-crash-in-birmingham-england.txt"
+  ],
+  "question": "How many teenagers were killed in the car crash in Moseley, Birmingham?",
+  "answer": "Four"
+ },
+ {
+  "id": 21,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "four-teenagers-killed-in-car-crash-in-birmingham-england.txt"
+  ],
+  "question": "What did the car carrying four teenagers crash into on Salisbury Road in Birmingham?",
+  "answer": "A wall"
+ },
+ {
+  "id": 22,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "car-crash-on-a37-near-bristol-two-dead.txt"
+  ],
+  "question": "How many people died in the A37 crash near Shepton Mallet?",
+  "answer": "Two"
+ },
+ {
+  "id": 23,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "car-crash-on-a37-near-bristol-two-dead.txt"
+  ],
+  "question": "What did the car hit in the A37 crash near Shepton Mallet?",
+  "answer": "A tree"
+ },
+ {
+  "id": 24,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "two-dead-after-car-crash-in-inverness-scotland.txt"
+  ],
+  "question": "How many people died in the car crash on Islandbank Road in Inverness?",
+  "answer": "Two"
+ },
+ {
+  "id": 25,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "two-dead-after-car-crash-in-inverness-scotland.txt"
+  ],
+  "question": "What type of car was involved in the fatal crash on Islandbank Road in Inverness?",
+  "answer": "A black Škoda Fabia vRS"
+ },
+ {
+  "id": 26,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "two-die-in-two-car-crash-near-connel-scotland.txt"
+  ],
+  "question": "How many people were killed in the two-car crash near Connel, Scotland?",
+  "answer": "Two"
+ },
+ {
+  "id": 27,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "two-die-in-two-car-crash-near-connel-scotland.txt"
+  ],
+  "question": "Which road was the site of the fatal crash near Connel?",
+  "answer": "The A85"
+ },
+ {
+  "id": 28,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "man-found-dead-after-car-crash-in-shetland.txt"
+  ],
+  "question": "Who was found dead after a car crash in Shetland?",
+  "answer": "James Leask"
+ },
+ {
+  "id": 29,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "man-found-dead-after-car-crash-in-shetland.txt"
+  ],
+  "question": "What caused James Leask to lose control of his car in Shetland?",
+  "answer": "Icy road conditions"
+ },
+ {
+  "id": 30,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "five-year-old-girl-dies-after-car-crashes-into-river-in-worc.txt"
+  ],
+  "question": "Who was the five-year-old girl who died after a car crashed into the River Avon in Evesham?",
+  "answer": "Gabrielle Grady"
+ },
+ {
+  "id": 31,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "five-year-old-girl-dies-after-car-crashes-into-river-in-worc.txt"
+  ],
+  "question": "How long did it take divers to free Gabrielle Grady from the car in the River Avon?",
+  "answer": "12 minutes"
+ },
+ {
+  "id": 32,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "eight-children-taken-to-hospital-after-being-hit-by-car-in-s.txt"
+  ],
+  "question": "How many children were taken to hospital after a car struck a school group in Worlingham, Suffolk?",
+  "answer": "Eight"
+ },
+ {
+  "id": 33,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "eight-children-taken-to-hospital-after-being-hit-by-car-in-s.txt"
+  ],
+  "question": "What was the driver suspected of trying to avoid when the car struck schoolchildren in Worlingham?",
+  "answer": "Parked cars"
+ },
+ {
+  "id": 34,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "former-head-of-comedy-for-the-bbc-geoffrey-perkins-dies-in-a.txt"
+  ],
+  "question": "How did former BBC comedy chief Geoffrey Perkins die?",
+  "answer": "He was struck by a flatbed lorry after apparently collapsing into its path."
+ },
+ {
+  "id": 35,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "former-head-of-comedy-for-the-bbc-geoffrey-perkins-dies-in-a.txt"
+  ],
+  "question": "Where did Geoffrey Perkins' fatal road accident take place?",
+  "answer": "Marylebone High Street, London."
+ },
+ {
+  "id": 36,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-kenya-vs-sri-lanka.txt"
+  ],
+  "question": "By how many runs did Sri Lanka beat Kenya in the 2007 Twenty20 World Championship?",
+  "answer": "172 runs"
+ },
+ {
+  "id": 37,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-kenya-vs-sri-lanka.txt"
+  ],
+  "question": "Who was named man of the match in Sri Lanka's 2007 Twenty20 World Championship match against Kenya?",
+  "answer": "Sanath Jayasuriya"
+ },
+ {
+  "id": 38,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-england-vs-zimbabwe.txt"
+  ],
+  "question": "By how many runs did England beat Zimbabwe in the 2007 Twenty20 World Championship?",
+  "answer": "50 runs"
+ },
+ {
+  "id": 39,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-england-vs-zimbabwe.txt"
+  ],
+  "question": "Who was named Man of the Match in England's 2007 Twenty20 World Championship match against Zimbabwe?",
+  "answer": "Kevin Pietersen"
+ },
+ {
+  "id": 40,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-kenya-vs-new-zealand.txt"
+  ],
+  "question": "What was Kenya's total against New Zealand at the 2007 Twenty20 World Championship?",
+  "answer": "73 all out"
+ },
+ {
+  "id": 41,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-kenya-vs-new-zealand.txt"
+  ],
+  "question": "Who was named man of the match in the 2007 Twenty20 World Championship match between Kenya and New Zealand?",
+  "answer": "Mark Gillespie"
+ },
+ {
+  "id": 42,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-west-indies-vs-south-africa.txt"
+  ],
+  "question": "Who won the opening match of the 2007 Twenty20 World Championship between South Africa and the West Indies?",
+  "answer": "South Africa"
+ },
+ {
+  "id": 43,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-west-indies-vs-south-africa.txt"
+  ],
+  "question": "How many runs did Chris Gayle score against South Africa in the opening match of the 2007 Twenty20 World Championship?",
+  "answer": "117 runs"
+ },
+ {
+  "id": 44,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-south-africa-vs-bangladesh.txt"
+  ],
+  "question": "Who won the South Africa vs Bangladesh match at the 2007 ICC World Twenty20, and by how many wickets?",
+  "answer": "South Africa won by seven wickets."
+ },
+ {
+  "id": 45,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-south-africa-vs-bangladesh.txt"
+  ],
+  "question": "Who was named Man of the Match in South Africa's 2007 World Twenty20 match against Bangladesh?",
+  "answer": "Morne Morkel"
+ },
+ {
+  "id": 46,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-west-indies-vs-bangladesh.txt"
+  ],
+  "question": "Who won the 2007 Twenty20 World Championship match between Bangladesh and West Indies?",
+  "answer": "Bangladesh"
+ },
+ {
+  "id": 47,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-west-indies-vs-bangladesh.txt"
+  ],
+  "question": "Who was named man of the match in Bangladesh's 2007 Twenty20 World Championship match against West Indies?",
+  "answer": "Mohammad Ashraful"
+ },
+ {
+  "id": 48,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-england-vs-australia.txt"
+  ],
+  "question": "Who won the 2007 Twenty20 World Championship match between England and Australia in Cape Town?",
+  "answer": "Australia"
+ },
+ {
+  "id": 49,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-england-vs-australia.txt"
+  ],
+  "question": "Who was named man of the match in the 2007 Twenty20 World Championship match between England and Australia?",
+  "answer": "Nathan Bracken"
+ },
+ {
+  "id": 50,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-india-vs-pakistan.txt"
+  ],
+  "question": "Who won the 2007 Twenty20 World Championship group match between India and Pakistan in Durban?",
+  "answer": "India"
+ },
+ {
+  "id": 51,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-india-vs-pakistan.txt"
+  ],
+  "question": "How was the tied India-Pakistan match at the 2007 Twenty20 World Championship decided?",
+  "answer": "India won the bowl-out 3–0."
+ },
+ {
+  "id": 52,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "lewis-hamilton-wins-2008-british-grand-prix.txt"
+  ],
+  "question": "Who won the 2008 British Grand Prix at Silverstone?",
+  "answer": "Lewis Hamilton"
+ },
+ {
+  "id": 53,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "lewis-hamilton-wins-2008-british-grand-prix.txt"
+  ],
+  "question": "Who finished second in the 2008 British Grand Prix?",
+  "answer": "Nick Heidfeld"
+ },
+ {
+  "id": 54,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "jenson-button-wins-2010-australian-grand-prix.txt"
+  ],
+  "question": "Who won the 2010 Australian Grand Prix?",
+  "answer": "Jenson Button"
+ },
+ {
+  "id": 55,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "jenson-button-wins-2010-australian-grand-prix.txt"
+  ],
+  "question": "Why did Sebastian Vettel lose the lead in the 2010 Australian Grand Prix?",
+  "answer": "Brake failure"
+ },
+ {
+  "id": 56,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "mark-webber-wins-2009-german-formula-one-grand-prix.txt"
+  ],
+  "question": "Who won the 2009 German Formula One Grand Prix?",
+  "answer": "Mark Webber"
+ },
+ {
+  "id": 57,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "mark-webber-wins-2009-german-formula-one-grand-prix.txt"
+  ],
+  "question": "How many races had Mark Webber competed in before his maiden Formula One win at the 2009 German Grand Prix?",
+  "answer": "130 races"
+ },
+ {
+  "id": 58,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "fisichella-wins-australian-formula-1-grand-prix.txt"
+  ],
+  "question": "Who won the 2005 Australian Formula 1 Grand Prix?",
+  "answer": "Giancarlo Fisichella"
+ },
+ {
+  "id": 59,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "fisichella-wins-australian-formula-1-grand-prix.txt"
+  ],
+  "question": "Why did Michael Schumacher retire from the 2005 Australian Grand Prix?",
+  "answer": "A collision with Nick Heidfeld"
+ },
+ {
+  "id": 60,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "jenson-button-wins-2009-australian-grand-prix-brawn-teammate.txt"
+  ],
+  "question": "Who won the 2009 Australian Grand Prix?",
+  "answer": "Jenson Button"
+ },
+ {
+  "id": 61,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "jenson-button-wins-2009-australian-grand-prix-brawn-teammate.txt"
+  ],
+  "question": "Who finished second in the 2009 Australian Grand Prix?",
+  "answer": "Rubens Barrichello"
+ },
+ {
+  "id": 62,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "mark-webber-wins-2012-british-grand-prix.txt"
+  ],
+  "question": "Who won the 2012 British Grand Prix at Silverstone?",
+  "answer": "Mark Webber"
+ },
+ {
+  "id": 63,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "mark-webber-wins-2012-british-grand-prix.txt"
+  ],
+  "question": "On which lap did Mark Webber overtake Fernando Alonso in the 2012 British Grand Prix?",
+  "answer": "Lap 48"
+ },
+ {
+  "id": 64,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "jenson-button-wins-2009-spanish-grand-prix.txt"
+  ],
+  "question": "Who won the 2009 Spanish Grand Prix?",
+  "answer": "Jenson Button"
+ },
+ {
+  "id": 65,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "jenson-button-wins-2009-spanish-grand-prix.txt"
+  ],
+  "question": "Who finished second in the 2009 Spanish Grand Prix?",
+  "answer": "Rubens Barrichello"
+ },
+ {
+  "id": 66,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "lewis-hamilton-wins-2008-australian-grand-prix.txt"
+  ],
+  "question": "Who won the 2008 Australian Grand Prix?",
+  "answer": "Lewis Hamilton"
+ },
+ {
+  "id": 67,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "lewis-hamilton-wins-2008-australian-grand-prix.txt"
+  ],
+  "question": "Why was Rubens Barrichello disqualified from the 2008 Australian Grand Prix?",
+  "answer": "He left the pit lane under red lights."
+ },
+ {
+  "id": 68,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "kimi-r-ikk-nen-wins-2007-australian-grand-prix.txt"
+  ],
+  "question": "Who won the 2007 Australian Grand Prix?",
+  "answer": "Kimi Räikkönen"
+ },
+ {
+  "id": 69,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "kimi-r-ikk-nen-wins-2007-australian-grand-prix.txt"
+  ],
+  "question": "Which driver finished third on his Formula 1 debut at the 2007 Australian Grand Prix?",
+  "answer": "Lewis Hamilton"
+ },
+ {
+  "id": 70,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "kimi-r-ikk-nen-wins-2007-british-grand-prix.txt"
+  ],
+  "question": "Who won the 2007 British Grand Prix?",
+  "answer": "Kimi Räikkönen"
+ },
+ {
+  "id": 71,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "kimi-r-ikk-nen-wins-2007-british-grand-prix.txt"
+  ],
+  "question": "Where did Lewis Hamilton finish in the 2007 British Grand Prix?",
+  "answer": "Third"
+ },
+ {
+  "id": 72,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-public-sector-workers-strike-over-pension-rights.txt"
+  ],
+  "question": "Why did UK local government workers strike over their pensions?",
+  "answer": "They opposed changes that would force them to work until 65 to retire."
+ },
+ {
+  "id": 73,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-public-sector-workers-strike-over-pension-rights.txt"
+  ],
+  "question": "How many unions took part in the UK local government workers' pension strike?",
+  "answer": "11"
+ },
+ {
+  "id": 74,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "british-airways-strike-grounds-flights-at-heathrow.txt"
+  ],
+  "question": "What caused the British Airways ground crew strike at Heathrow?",
+  "answer": "Gate Gourmet's dismissal of 200 full-time staff"
+ },
+ {
+  "id": 75,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "british-airways-strike-grounds-flights-at-heathrow.txt"
+  ],
+  "question": "How many flights were expected to be cancelled by Friday evening because of the Heathrow strike?",
+  "answer": "Around 550"
+ },
+ {
+  "id": 76,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "prison-officers-strike-ends-in-england-and-wales.txt"
+  ],
+  "question": "What caused the prison officers' strike in England and Wales on 29 August?",
+  "answer": "A dispute over pay rates"
+ },
+ {
+  "id": 77,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "prison-officers-strike-ends-in-england-and-wales.txt"
+  ],
+  "question": "Which union called off the prison officers' strike in England and Wales?",
+  "answer": "The Prison Officers' Association (POA)"
+ },
+ {
+  "id": 78,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "major-rallies-escalate-teacher-strike-in-bc.txt"
+  ],
+  "question": "What condition did Premier Gordon Campbell set for negotiations during the B.C. teachers' strike?",
+  "answer": "Teachers must return to the classroom."
+ },
+ {
+  "id": 79,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "major-rallies-escalate-teacher-strike-in-bc.txt"
+  ],
+  "question": "Who was appointed special prosecutor to assess possible criminal contempt charges against the B.C. teachers' union and its leaders?",
+  "answer": "Len Doust"
+ },
+ {
+  "id": 80,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt"
+  ],
+  "question": "Why did BBC staff go on a one-day strike over job cuts and privatisation?",
+  "answer": "They opposed planned job cuts and partial privatisation."
+ },
+ {
+  "id": 81,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt"
+  ],
+  "question": "How many jobs did the BBC plan to cut ahead of the staff strike?",
+  "answer": "3,780"
+ },
+ {
+  "id": 82,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "900-oil-refinery-workers-fired-after-strike-at-lindsey.txt"
+  ],
+  "question": "How many contract workers were fired after the strike at Lindsey Oil Refinery?",
+  "answer": "900"
+ },
+ {
+  "id": 83,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "900-oil-refinery-workers-fired-after-strike-at-lindsey.txt"
+  ],
+  "question": "What prompted the wildcat strike at Lindsey Oil Refinery?",
+  "answer": "The redundancy of 51 workers"
+ },
+ {
+  "id": 84,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-royal-mail-workers-vote-in-favour-of-strike-action.txt"
+  ],
+  "question": "How many Royal Mail workers voted in favour of the nationwide postal strike?",
+  "answer": "61,623"
+ },
+ {
+  "id": 85,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-royal-mail-workers-vote-in-favour-of-strike-action.txt"
+  ],
+  "question": "Who was the Communication Workers' Union general secretary when Royal Mail workers voted for a nationwide strike?",
+  "answer": "Dave Ward"
+ },
+ {
+  "id": 86,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-border-officers-go-on-olympic-strike.txt"
+  ],
+  "question": "When did UK border officers plan to strike before the 2012 London Olympics?",
+  "answer": "July 26, 2012"
+ },
+ {
+  "id": 87,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-border-officers-go-on-olympic-strike.txt"
+  ],
+  "question": "Why did PCS members vote to strike before the 2012 London Olympics?",
+  "answer": "To protest Home Office job losses, pay and working conditions"
+ },
+ {
+  "id": 88,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-beer-soft-drinks-delivery-drivers-vote-to-strike.txt"
+  ],
+  "question": "Why did Kuehne and Nagel Drinks Logistics workers vote to strike in the UK?",
+  "answer": "A proposed restructuring that would move operations to three super-hubs"
+ },
+ {
+  "id": 89,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-beer-soft-drinks-delivery-drivers-vote-to-strike.txt"
+  ],
+  "question": "What percentage of voting Kuehne and Nagel Drinks Logistics workers supported strike action?",
+  "answer": "85%"
+ },
+ {
+  "id": 90,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "teenager-sentenced-to-four-years-for-manslaughter.txt"
+  ],
+  "question": "What sentence did Ngatai Reweti receive for the manslaughter of Christopher Currie on Auckland's Southern Motorway?",
+  "answer": "Four years in jail"
+ },
+ {
+  "id": 91,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "teenager-sentenced-to-four-years-for-manslaughter.txt"
+  ],
+  "question": "What did Ngatai Reweti throw from the Princes Street overbridge that killed Christopher Currie?",
+  "answer": "An eight-kilogram chunk of concrete"
+ },
+ {
+  "id": 92,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "man-jailed-for-manslaughter-of-wife-in-hampshire-england.txt"
+  ],
+  "question": "How long was Alisdair Sinclair jailed for the manslaughter of his wife Sally in Hampshire?",
+  "answer": "Nine years"
+ },
+ {
+  "id": 93,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "man-jailed-for-manslaughter-of-wife-in-hampshire-england.txt"
+  ],
+  "question": "Where was Sally Sinclair killed in August 2008?",
+  "answer": "Her home in Amport, Hampshire"
+ },
+ {
+  "id": 94,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "former-teacher-jailed-for-murdering-father-in-london-england.txt"
+  ],
+  "question": "What sentence did Robert Walsh receive for murdering his father in Earlsfield?",
+  "answer": "An indefinite prison sentence"
+ },
+ {
+  "id": 95,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "former-teacher-jailed-for-murdering-father-in-london-england.txt"
+  ],
+  "question": "What did Robert Walsh use to stab his father Joseph in Earlsfield?",
+  "answer": "A potato knife"
+ },
+ {
+  "id": 96,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "uk-serial-killer-joanne-dennehy-jailed-for-life.txt"
+  ],
+  "question": "What sentence did serial killer Joanne Dennehy receive for murdering three men?",
+  "answer": "Life without parole"
+ },
+ {
+  "id": 97,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "uk-serial-killer-joanne-dennehy-jailed-for-life.txt"
+  ],
+  "question": "Where did Joanne Dennehy stab two dog walkers after the Peterborough murders?",
+  "answer": "Hereford"
+ },
+ {
+  "id": 98,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "man-jailed-for-murder-of-children-in-manchester-england.txt"
+  ],
+  "question": "What minimum prison sentence did Petros Williams receive for murdering his two children in Manchester?",
+  "answer": "28 years"
+ },
+ {
+  "id": 99,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "man-jailed-for-murder-of-children-in-manchester-england.txt"
+  ],
+  "question": "How did Petros Williams kill Yolanda and Theo Molemohi?",
+  "answer": "He strangled them."
+ },
+ {
+  "id": 100,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt"
+  ],
+  "question": "Who was jailed for murdering South Yorkshire doctor Colin Shawcross?",
+  "answer": "Andrew Hill"
+ },
+ {
+  "id": 101,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt"
+  ],
+  "question": "What minimum prison term did Andrew Hill receive for murdering Colin Shawcross?",
+  "answer": "17 years"
+ },
+ {
+  "id": 102,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt"
+  ],
+  "question": "Who was sentenced to life imprisonment for the murder of Liam Aitchison?",
+  "answer": "Jonathan MacKinnon and Stefan Millar"
+ },
+ {
+  "id": 103,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt"
+  ],
+  "question": "How long must Liam Aitchison's murderers serve before they can apply for parole?",
+  "answer": "At least 18 years"
+ },
+ {
+  "id": 104,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "new-zealand-man-sentenced-to-life-in-prison-for-murder.txt"
+  ],
+  "question": "What minimum prison term did James Junior Lawrie receive for murdering Bhagubhai Vaghela?",
+  "answer": "16 years"
+ },
+ {
+  "id": 105,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "new-zealand-man-sentenced-to-life-in-prison-for-murder.txt"
+  ],
+  "question": "Why did James Junior Lawrie shoot Uptown Mini Mart owner Bhagubhai Vaghela?",
+  "answer": "Vaghela activated the alarm and Lawrie panicked."
+ },
+ {
+  "id": 106,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "former-australian-athlete-jailed-for-eighteen-years-for-murd.txt"
+  ],
+  "question": "How long was Keli Lane sentenced to prison for murdering her baby daughter Tegan?",
+  "answer": "Eighteen years"
+ },
+ {
+  "id": 107,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "former-australian-athlete-jailed-for-eighteen-years-for-murd.txt"
+  ],
+  "question": "What was Keli Lane's non-parole period for the murder of her daughter Tegan?",
+  "answer": "Thirteen years and five months"
+ },
+ {
+  "id": 108,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "ferry-crashes-into-smaller-boats-in-west-vancouver-after-los.txt"
+  ],
+  "question": "What caused the Queen of Oak Bay ferry to drift into a marina in Horseshoe Bay?",
+  "answer": "It lost power."
+ },
+ {
+  "id": 109,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "ferry-crashes-into-smaller-boats-in-west-vancouver-after-los.txt"
+  ],
+  "question": "How many vehicles were aboard the Queen of Oak Bay when it crashed in Horseshoe Bay?",
+  "answer": "189"
+ },
+ {
+  "id": 110,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt"
+  ],
+  "question": "Where did the MV Pasha Bulker run aground in Newcastle, Australia?",
+  "answer": "On a reef off Nobby's Beach"
+ },
+ {
+  "id": 111,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt"
+  ],
+  "question": "What was the confirmed death toll from the Newcastle storm when the salvage crew boarded the MV Pasha Bulker?",
+  "answer": "Five"
+ },
+ {
+  "id": 112,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "bc-queen-of-the-north-ferry-sinks.txt"
+  ],
+  "question": "Where did the MV Queen of the North hit a rock before sinking?",
+  "answer": "Near Gil Island in Wright Sound, British Columbia"
+ },
+ {
+  "id": 113,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "bc-queen-of-the-north-ferry-sinks.txt"
+  ],
+  "question": "How many people aboard the Queen of the North were unaccounted for after it sank?",
+  "answer": "2"
+ },
+ {
+  "id": 114,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "ferry-mv-suilven-sinks-in-suva-fiji.txt"
+  ],
+  "question": "Where did the MV Suilven sink in Fiji?",
+  "answer": "Suva Harbour"
+ },
+ {
+  "id": 115,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "ferry-mv-suilven-sinks-in-suva-fiji.txt"
+  ],
+  "question": "How many people were aboard the MV Suilven when it sank in Suva Harbour?",
+  "answer": "Around thirty"
+ },
+ {
+  "id": 116,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "efforts-to-salvage-indonesian-naval-vessel-grounded-off-quee.txt"
+  ],
+  "question": "What delayed the salvage of the Indonesian naval vessel Arung Samudera off Queensland?",
+  "answer": "Poor weather conditions"
+ },
+ {
+  "id": 117,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "efforts-to-salvage-indonesian-naval-vessel-grounded-off-quee.txt"
+  ],
+  "question": "Where did the Arung Samudera run aground on August 23?",
+  "answer": "Inskip Point, near Rainbow Beach, Queensland"
+ },
+ {
+  "id": 118,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "chinese-ship-leaking-oil-near-great-barrier-reef.txt"
+  ],
+  "question": "What was the name of the Chinese ship that ran aground near the Great Barrier Reef?",
+  "answer": "Shen Neng 1"
+ },
+ {
+  "id": 119,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "chinese-ship-leaking-oil-near-great-barrier-reef.txt"
+  ],
+  "question": "How much oil was the Shen Neng 1 carrying when it ran aground near the Great Barrier Reef?",
+  "answer": "950 tonnes"
+ },
+ {
+  "id": 120,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt"
+  ],
+  "question": "How many people died when the MV Princess Ashika sank off Tonga in 2009?",
+  "answer": "74"
+ },
+ {
+  "id": 121,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt"
+  ],
+  "question": "What were the four men convicted of over the sinking of the MV Princess Ashika?",
+  "answer": "Manslaughter by negligence"
+ },
+ {
+  "id": 122,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "cargo-ship-arctic-sea-may-be-found.txt"
+  ],
+  "question": "Where was a ship matching the missing MV Arctic Sea's description spotted?",
+  "answer": "About 400 nautical miles north of São Vicente, Cape Verde"
+ },
+ {
+  "id": 123,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "cargo-ship-arctic-sea-may-be-found.txt"
+  ],
+  "question": "What cargo was the MV Arctic Sea carrying when it disappeared?",
+  "answer": "Timber"
+ },
+ {
+  "id": 124,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "plane-makes-emergency-water-landing-in-darwin-harbour.txt"
+  ],
+  "question": "Why did the Piper Chieftain make an emergency water landing in Darwin Harbour?",
+  "answer": "The pilot experienced engine trouble."
+ },
+ {
+  "id": 125,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "plane-makes-emergency-water-landing-in-darwin-harbour.txt"
+  ],
+  "question": "Where was the plane that ditched in Darwin Harbour headed?",
+  "answer": "Maningrida"
+ },
+ {
+  "id": 126,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "light-aircraft-makes-emergency-landing-in-major-industrial-e.txt"
+  ],
+  "question": "Where did the light aircraft make an emergency landing near Cardiff?",
+  "answer": "Treforest Industrial Estate"
+ },
+ {
+  "id": 127,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "light-aircraft-makes-emergency-landing-in-major-industrial-e.txt"
+  ],
+  "question": "What injuries did the two occupants sustain in the Treforest Industrial Estate plane crash?",
+  "answer": "Non-life-threatening injuries"
+ },
+ {
+  "id": 128,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "kenya-airways-jet-with-at-least-114-on-board-crashes.txt"
+  ],
+  "question": "How many passengers were on Kenya Airways Flight 507 when it went missing in Cameroon?",
+  "answer": "106"
+ },
+ {
+  "id": 129,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "kenya-airways-jet-with-at-least-114-on-board-crashes.txt"
+  ],
+  "question": "What was delaying the search for Kenya Airways Flight 507 in Cameroon?",
+  "answer": "Bad weather and heavy rains"
+ },
+ {
+  "id": 130,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "u-s-fighter-jet-crashes-in-libya.txt"
+  ],
+  "question": "What caused the U.S. F-15E fighter jet to crash near Benghazi during Operation Odyssey Dawn?",
+  "answer": "A suspected mechanical failure"
+ },
+ {
+  "id": 131,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "u-s-fighter-jet-crashes-in-libya.txt"
+  ],
+  "question": "What happened to the crew of the U.S. fighter jet that crashed near Benghazi?",
+  "answer": "Both ejected safely and suffered minor injuries"
+ },
+ {
+  "id": 132,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt"
+  ],
+  "question": "How many pilots were killed in the U.S. F-15 crash in Ghazni, Afghanistan?",
+  "answer": "Two"
+ },
+ {
+  "id": 133,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt"
+  ],
+  "question": "What type of aircraft crashed on takeoff at Kandahar Airfield, injuring two pilots?",
+  "answer": "An RAF Tornado GR4"
+ },
+ {
+  "id": 134,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "polish-president-lech-kaczy-ski-dies-as-his-plane-crashes-in.txt"
+  ],
+  "question": "How many people were killed in the plane crash that killed Polish President Lech Kaczyński?",
+  "answer": "96"
+ },
+ {
+  "id": 135,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "polish-president-lech-kaczy-ski-dies-as-his-plane-crashes-in.txt"
+  ],
+  "question": "Where did the plane carrying Polish President Lech Kaczyński crash?",
+  "answer": "Near Smolensk airport in western Russia"
+ },
+ {
+  "id": 136,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "british-airport-closed-after-small-jet-transporting-transpla.txt"
+  ],
+  "question": "What organ was aboard the jet that crashed at Birmingham Airport?",
+  "answer": "A liver"
+ },
+ {
+  "id": 137,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "british-airport-closed-after-small-jet-transporting-transpla.txt"
+  ],
+  "question": "How many people were injured when the organ transport jet crashed at Birmingham Airport?",
+  "answer": "Two"
+ },
+ {
+  "id": 138,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "tornado-jet-crashes-in-scotland.txt"
+  ],
+  "question": "Where did the RAF Tornado jet crash in Scotland?",
+  "answer": "In the ocean off Scotland's east coast"
+ },
+ {
+  "id": 139,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "tornado-jet-crashes-in-scotland.txt"
+  ],
+  "question": "Which hospital were the crew of the Tornado jet flown to after the crash off Scotland?",
+  "answer": "Ninewells Hospital in Dundee"
+ },
+ {
+  "id": 140,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt"
+  ],
+  "question": "Which Red Arrows pilot was killed after the 2011 Bournemouth air display?",
+  "answer": "Flight Lieutenant Jon \"Eggman\" Egging"
+ },
+ {
+  "id": 141,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt"
+  ],
+  "question": "Where did Jon Egging's aircraft crash after the 2011 Bournemouth air display?",
+  "answer": "On the banks of the River Stour, near Throop village"
+ },
+ {
+  "id": 142,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "search-for-brazilian-plane-with-four-uk-passengers-called-of.txt"
+  ],
+  "question": "How long did the search for the missing plane carrying four British businessmen in Brazil last?",
+  "answer": "Seven days"
+ },
+ {
+  "id": 143,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "search-for-brazilian-plane-with-four-uk-passengers-called-of.txt"
+  ],
+  "question": "Where was the missing Cessna 310 carrying four British businessmen in Brazil intending to land?",
+  "answer": "Ilheus airport"
+ },
+ {
+  "id": 144,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "british-man-fully-recovers-from-hiv.txt"
+  ],
+  "question": "Who was the British man reported to have recovered from HIV without drug treatment?",
+  "answer": "Andrew Stimpson"
+ },
+ {
+  "id": 145,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "british-man-fully-recovers-from-hiv.txt"
+  ],
+  "question": "When was Andrew Stimpson found to be HIV negative after his 2002 diagnosis?",
+  "answer": "October 2003"
+ },
+ {
+  "id": 146,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "paypal-receives-banking-licence.txt"
+  ],
+  "question": "Where did PayPal receive a banking licence?",
+  "answer": "Luxembourg"
+ },
+ {
+  "id": 147,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "paypal-receives-banking-licence.txt"
+  ],
+  "question": "What percentage of PayPal's revenues came from payments via eBay?",
+  "answer": "60%"
+ },
+ {
+  "id": 148,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "6-1-6-2-3-6-and-6-3-djokovic-beats-federer-and-advances-to-a.txt"
+  ],
+  "question": "Who won the 2016 Australian Open semifinal between Novak Djokovic and Roger Federer?",
+  "answer": "Novak Djokovic"
+ },
+ {
+  "id": 149,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "6-1-6-2-3-6-and-6-3-djokovic-beats-federer-and-advances-to-a.txt"
+  ],
+  "question": "What was the score of the third set in Djokovic and Federer's 2016 Australian Open semifinal?",
+  "answer": "Federer won 6–3"
+ },
+ {
+  "id": 150,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "new-zealand-exam-insulter-revealed.txt"
+  ],
+  "question": "Who wrote insulting remarks on Cashmere High School students' returned NCEA exam papers?",
+  "answer": "A temporary New Zealand Post worker and former Cashmere High School student"
+ },
+ {
+  "id": 151,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "new-zealand-exam-insulter-revealed.txt"
+  ],
+  "question": "Why did the former New Zealand Post worker write rude remarks on the NCEA exam papers?",
+  "answer": "He meant them as a joke on students he knew"
+ },
+ {
+  "id": 152,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "british-foreign-secretary-president-mugabe-persists-in-his-a.txt"
+  ],
+  "question": "What did British Foreign Secretary David Miliband accuse Robert Mugabe of trying to do in Zimbabwe's election?",
+  "answer": "Steal the election"
+ },
+ {
+  "id": 153,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "british-foreign-secretary-president-mugabe-persists-in-his-a.txt"
+  ],
+  "question": "According to the MDC's unofficial tally, what percentage of the vote did Morgan Tsvangirai receive?",
+  "answer": "67%"
+ },
+ {
+  "id": 154,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "queensland-braces-for-category-5-cyclone.txt"
+  ],
+  "question": "When was Cyclone Larry expected to cross the Queensland coast?",
+  "answer": "Between 7 a.m. and 9 a.m. AEST on Monday"
+ },
+ {
+  "id": 155,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "queensland-braces-for-category-5-cyclone.txt"
+  ],
+  "question": "How strong were the extreme wind gusts forecast for Cyclone Larry?",
+  "answer": "Up to 280 km/h"
+ },
+ {
+  "id": 156,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "severe-storm-hits-united-kingdom-in-the-early-morning.txt"
+  ],
+  "question": "How many people died in the flooding in Carlisle, Cumbria, during the severe storm?",
+  "answer": "Three"
+ },
+ {
+  "id": 157,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "severe-storm-hits-united-kingdom-in-the-early-morning.txt"
+  ],
+  "question": "How strong were the highest recorded gusts during the severe storm in northern England and Wales?",
+  "answer": "128 mph"
+ },
+ {
+  "id": 158,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "major-snow-disruption-in-britain-wikinews-reports-from-affec.txt"
+  ],
+  "question": "Which two London airports closed their runways during the major pre-Christmas snow disruption?",
+  "answer": "Heathrow and Gatwick"
+ },
+ {
+  "id": 159,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "major-snow-disruption-in-britain-wikinews-reports-from-affec.txt"
+  ],
+  "question": "How much snow covered the roads in Flackwell Heath during the disruption?",
+  "answer": "Six inches"
+ },
+ {
+  "id": 160,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "record-amount-of-fires-during-new-zealand-guy-fawkes.txt"
+  ],
+  "question": "How many minor fires were reported in New Zealand between October 27 and November 5 during the 2006 Guy Fawkes season?",
+  "answer": "1,729"
+ },
+ {
+  "id": 161,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "record-amount-of-fires-during-new-zealand-guy-fawkes.txt"
+  ],
+  "question": "What ban did New Zealand Fire Service chief Mike Hall call for after the 2006 Guy Fawkes fires?",
+  "answer": "A retail ban on fireworks"
+ },
+ {
+  "id": 162,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "wikipedia-features-encyclop-dia-britannica-on-its-main-page.txt"
+  ],
+  "question": "Why had Encyclopædia Britannica criticized Wikipedia before being featured on its main page?",
+  "answer": "Its openness and accuracy"
+ },
+ {
+  "id": 163,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "wikipedia-features-encyclop-dia-britannica-on-its-main-page.txt"
+  ],
+  "question": "How many errors did Nature's study find in the selected Wikipedia science articles?",
+  "answer": "162"
+ },
+ {
+  "id": 164,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "australia-victorian-government-to-trial-driverless-vehicles.txt"
+  ],
+  "question": "Which roads were selected for Victoria's driverless vehicle trial?",
+  "answer": "CityLink and the Tullamarine Freeway"
+ },
+ {
+  "id": 165,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "australia-victorian-government-to-trial-driverless-vehicles.txt"
+  ],
+  "question": "How long was Victoria's driverless vehicle trial planned to last?",
+  "answer": "Two years"
+ },
+ {
+  "id": 166,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "passengers-evacuated-at-prague-airport-after-drawing-of-bomb.txt"
+  ],
+  "question": "Why were passengers evacuated from a Jet2 flight from Manchester at Prague airport?",
+  "answer": "A drawing of a bomb was found in the plane's toilet."
+ },
+ {
+  "id": 167,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "passengers-evacuated-at-prague-airport-after-drawing-of-bomb.txt"
+  ],
+  "question": "How many people were evacuated from the Jet2 flight at Prague airport?",
+  "answer": "183"
+ },
+ {
+  "id": 168,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "australia-qualifies-for-fifa-world-cup-2006.txt"
+  ],
+  "question": "Which team did Australia defeat to qualify for the 2006 FIFA World Cup?",
+  "answer": "Uruguay"
+ },
+ {
+  "id": 169,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "australia-qualifies-for-fifa-world-cup-2006.txt"
+  ],
+  "question": "Who managed Australia when they qualified for the 2006 FIFA World Cup?",
+  "answer": "Guus Hiddink"
+ },
+ {
+  "id": 170,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "hundreds-of-monks-arrested-in-monastery-raids-continue-prote.txt"
+  ],
+  "question": "How many monks were arrested in the nighttime monastery raids in Myanmar?",
+  "answer": "At least 200"
+ },
+ {
+  "id": 171,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "hundreds-of-monks-arrested-in-monastery-raids-continue-prote.txt"
+  ],
+  "question": "Which countries dismissed calls for UN Security Council sanctions over the crackdown on protesters in Myanmar?",
+  "answer": "China and Russia"
+ },
+ {
+  "id": 172,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "obituaries-january-28-february-3-2008.txt"
+  ],
+  "question": "What was the cause of death of former Indonesian President Suharto in 2008?",
+  "answer": "Multiple-organ failure"
+ },
+ {
+  "id": 173,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "obituaries-january-28-february-3-2008.txt"
+  ],
+  "question": "Which cartoonist who created Gordo died in Carmel, California, in February 2008?",
+  "answer": "Gus Arriola"
+ },
+ {
+  "id": 174,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "uk-media-apparently-conflict-with-scots-law-in-mikaeel-kular.txt"
+  ],
+  "question": "Where was the body believed to be Mikaeel Kular found?",
+  "answer": "Fife"
+ },
+ {
+  "id": 175,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "uk-media-apparently-conflict-with-scots-law-in-mikaeel-kular.txt"
+  ],
+  "question": "Why can publishing a photograph of an accused person be considered contempt of court in Scotland?",
+  "answer": "Dock identification is an important part of Scottish court procedure."
+ },
+ {
+  "id": 176,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "destroyed-kelso-high-school-to-be-rebuilt.txt"
+  ],
+  "question": "Where will Kelso High School be rebuilt after the 2005 fire?",
+  "answer": "On its former site"
+ },
+ {
+  "id": 177,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "destroyed-kelso-high-school-to-be-rebuilt.txt"
+  ],
+  "question": "When was Kelso High School destroyed by fire?",
+  "answer": "August 18, 2005"
+ },
+ {
+  "id": 178,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "germaine-greer-gives-cardiff-university-oration-despite-camp.txt"
+  ],
+  "question": "Why did activists call for Germaine Greer's Cardiff University lecture to be cancelled?",
+  "answer": "Her comments about transgender women."
+ },
+ {
+  "id": 179,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "germaine-greer-gives-cardiff-university-oration-despite-camp.txt"
+  ],
+  "question": "What was the title of Germaine Greer's Cardiff University lecture?",
+  "answer": "Women and Power: The Lessons of the 20th Century"
+ },
+ {
+  "id": 180,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "compensation-funding-agreement-reached-for-australian-asbest.txt"
+  ],
+  "question": "How much was James Hardie's asbestos compensation agreement expected to cost over 40 years?",
+  "answer": "$4.5 billion"
+ },
+ {
+  "id": 181,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "compensation-funding-agreement-reached-for-australian-asbest.txt"
+  ],
+  "question": "What percentage of its annual free cash flow did James Hardie agree to pay into the asbestos compensation trust?",
+  "answer": "35 percent"
+ },
+ {
+  "id": 182,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "elderly-man-s-mutilated-body-found-in-wellington-s-south-coa.txt"
+  ],
+  "question": "Where was the elderly man's body found on Wellington's south coast?",
+  "answer": "Near the Owhiro Bay quarry car park"
+ },
+ {
+  "id": 183,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "elderly-man-s-mutilated-body-found-in-wellington-s-south-coa.txt"
+  ],
+  "question": "Who found the elderly man's body near Owhiro Bay?",
+  "answer": "A man walking alone"
+ },
+ {
+  "id": 184,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "kofi-annan-iraq-situation-much-worse-than-civil-war.txt"
+  ],
+  "question": "How did Kofi Annan describe the situation in Iraq in his BBC interview?",
+  "answer": "Much worse than a civil war"
+ },
+ {
+  "id": 185,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "kofi-annan-iraq-situation-much-worse-than-civil-war.txt"
+  ],
+  "question": "Which Iraqi official criticized Kofi Annan's comments about Iraq?",
+  "answer": "Mouwaffaq al-Rubaie"
+ },
+ {
+  "id": 186,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "british-jazz-musician-john-dankworth-dies-aged-82.txt"
+  ],
+  "question": "How old was British jazz musician John Dankworth when he died?",
+  "answer": "82"
+ },
+ {
+  "id": 187,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "british-jazz-musician-john-dankworth-dies-aged-82.txt"
+  ],
+  "question": "Who was John Dankworth's wife?",
+  "answer": "Dame Cleo Laine"
+ },
+ {
+  "id": 188,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "australian-pm-apologises-for-deportation-of-australian.txt"
+  ],
+  "question": "Which Australian prime minister apologised for the 2001 deportation of an Australian citizen?",
+  "answer": "John Howard"
+ },
+ {
+  "id": 189,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "australian-pm-apologises-for-deportation-of-australian.txt"
+  ],
+  "question": "Where was the Australian citizen deported in 2001?",
+  "answer": "The Philippines"
+ },
+ {
+  "id": 190,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "europe-marks-second-iraq-invasion-anniversary.txt"
+  ],
+  "question": "How many people did police say attended the London march marking the second anniversary of the Iraq invasion?",
+  "answer": "45,000"
+ },
+ {
+  "id": 191,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "europe-marks-second-iraq-invasion-anniversary.txt"
+  ],
+  "question": "Which Welsh coastal town hosted the first annual All Wales Peace Festival on the second anniversary of the Iraq invasion?",
+  "answer": "Aberystwyth"
+ },
+ {
+  "id": 192,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "bc-man-is-selling-the-boat-from-old-tv-series-gilligan-s-isl.txt"
+  ],
+  "question": "How much is the Gilligan's Island boat being sold for in British Columbia?",
+  "answer": "$99,000"
+ },
+ {
+  "id": 193,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "bc-man-is-selling-the-boat-from-old-tv-series-gilligan-s-isl.txt"
+  ],
+  "question": "What was the original name of the boat used as the S.S. Minnow on Gilligan's Island?",
+  "answer": "The Blue Jacket"
+ },
+ {
+  "id": 194,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "historian-beckett-names-thatcher-attlee-greatest-brit-pms.txt"
+  ],
+  "question": "Which two prime ministers topped Francis Beckett's ranking of British prime ministers?",
+  "answer": "Margaret Thatcher and Clement Attlee"
+ },
+ {
+  "id": 195,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "historian-beckett-names-thatcher-attlee-greatest-brit-pms.txt"
+  ],
+  "question": "Which prime ministers scored zero in Francis Beckett's ranking?",
+  "answer": "Neville Chamberlain and Sir Anthony Eden"
+ },
+ {
+  "id": 196,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "bolivian-troops-told-to-seize-natural-gas-fields.txt"
+  ],
+  "question": "Who ordered Bolivian troops to seize foreign-owned natural gas fields?",
+  "answer": "President Evo Morales"
+ },
+ {
+  "id": 197,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "bolivian-troops-told-to-seize-natural-gas-fields.txt"
+  ],
+  "question": "How long did foreign companies have to sign over their Bolivian gas fields or leave the country?",
+  "answer": "180 days"
+ },
+ {
+  "id": 198,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "abdelbaset-ali-al-megrahi-moves-to-drop-lockerbie-bombing-ap.txt"
+  ],
+  "question": "How many people were killed in the 1988 Lockerbie bombing?",
+  "answer": "270"
+ },
+ {
+  "id": 199,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "abdelbaset-ali-al-megrahi-moves-to-drop-lockerbie-bombing-ap.txt"
+  ],
+  "question": "Why was Abdelbaset Ali al-Megrahi expected to be released on compassionate grounds?",
+  "answer": "He had terminal prostate cancer."
+ },
+ {
+  "id": 200,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "stores-in-australia-lower-toilet-paper-limits-per-transactio.txt"
+  ],
+  "question": "Why did Australian shoppers stock up on toilet paper during the COVID-19 outbreak?",
+  "answer": "Fears they might need to self-isolate"
+ },
+ {
+  "id": 201,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "stores-in-australia-lower-toilet-paper-limits-per-transactio.txt"
+  ],
+  "question": "What toilet paper purchase limit did Coles introduce across Australia during the COVID-19 outbreak?",
+  "answer": "One package per transaction"
+ },
+ {
+  "id": 202,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "boy-dies-after-falling-into-river-in-north-yorkshire-england.txt"
+  ],
+  "question": "Who was the eight-year-old boy who died after falling into the River Wharfe near Skipton?",
+  "answer": "Aaron Page"
+ },
+ {
+  "id": 203,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "boy-dies-after-falling-into-river-in-north-yorkshire-england.txt"
+  ],
+  "question": "Who first called for help after Aaron Page fell into the River Wharfe?",
+  "answer": "His 13-year-old brother"
+ },
+ {
+  "id": 204,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "stornoway-scotland-shop-wee-w-announces-imminent-closure.txt"
+  ],
+  "question": "Why did the Wee W store in Stornoway announce its closure?",
+  "answer": "The death of co-founder Ann MacCallum"
+ },
+ {
+  "id": 205,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "stornoway-scotland-shop-wee-w-announces-imminent-closure.txt"
+  ],
+  "question": "When did Wee W open on Cromwell Street in Stornoway?",
+  "answer": "2009"
+ },
+ {
+  "id": 206,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "icelandic-kaupthing-bank-earnings-soar-292.txt"
+  ],
+  "question": "How much did Kaupthing Bank's after-tax earnings rise in the second quarter of 2005 compared with a year earlier?",
+  "answer": "292%"
+ },
+ {
+  "id": 207,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "icelandic-kaupthing-bank-earnings-soar-292.txt"
+  ],
+  "question": "Which British bank did Kaupthing Bank acquire in 2005?",
+  "answer": "Singer & Friedlander"
+ },
+ {
+  "id": 208,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "2007-cricket-world-cup-bangladesh-vs-australia.txt"
+  ],
+  "question": "Who won the 2007 Cricket World Cup Super 8 match between Bangladesh and Australia, and by how many wickets?",
+  "answer": "Australia won by 10 wickets."
+ },
+ {
+  "id": 209,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "2007-cricket-world-cup-bangladesh-vs-australia.txt"
+  ],
+  "question": "Who became the leading wicket-taker in World Cup history during the 2007 Bangladesh vs Australia Super 8 match?",
+  "answer": "Glenn McGrath"
+ },
+ {
+  "id": 210,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "television-new-zealand-announces-job-losses-news-worst-hit.txt"
+  ],
+  "question": "How many jobs did TVNZ propose cutting in its redundancy announcement?",
+  "answer": "At least 140"
+ },
+ {
+  "id": 211,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "television-new-zealand-announces-job-losses-news-worst-hit.txt"
+  ],
+  "question": "Which TVNZ newsrooms were slated to close under the proposed cuts?",
+  "answer": "Queenstown, Wanganui and Rotorua"
+ },
+ {
+  "id": 212,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "baby-dies-after-being-found-abandoned-behind-shop-in-gwent-w.txt"
+  ],
+  "question": "Where was the abandoned baby found in Cwmcarn, Wales?",
+  "answer": "Behind a Spar convenience store"
+ },
+ {
+  "id": 213,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "baby-dies-after-being-found-abandoned-behind-shop-in-gwent-w.txt"
+  ],
+  "question": "Who discovered the abandoned baby behind the Spar in Cwmcarn?",
+  "answer": "The shop owner's 14-year-old son"
+ },
+ {
+  "id": 214,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "east-timor-australia-problematic-billion-dollar-gas-and-oil.txt"
+  ],
+  "question": "What share of the oil and gas profits would East Timor receive under the proposed accord with Australia?",
+  "answer": "90%"
+ },
+ {
+  "id": 215,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "east-timor-australia-problematic-billion-dollar-gas-and-oil.txt"
+  ],
+  "question": "Which party held the largest bloc in East Timor's parliament when the oil and gas accord with Australia was signed?",
+  "answer": "Fretilin"
+ },
+ {
+  "id": 216,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "former-japanese-princess-mako-komuro-moves-to-new-york-with.txt"
+  ],
+  "question": "Where did former Japanese princess Mako Komuro and her husband move after their marriage?",
+  "answer": "New York"
+ },
+ {
+  "id": 217,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "former-japanese-princess-mako-komuro-moves-to-new-york-with.txt"
+  ],
+  "question": "Why did Mako Komuro give up her royal title?",
+  "answer": "To marry Kei Komuro, a commoner"
+ },
+ {
+  "id": 218,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "milo-evi-may-be-jailed-in-russia.txt"
+  ],
+  "question": "Where might Slobodan Milošević serve his sentence if convicted of war crimes?",
+  "answer": "Russia"
+ },
+ {
+  "id": 219,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "milo-evi-may-be-jailed-in-russia.txt"
+  ],
+  "question": "Why did victims of Milošević's regime oppose his possible imprisonment in Russia?",
+  "answer": "They feared he would receive preferential treatment."
+ },
+ {
+  "id": 220,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "serbia-to-apply-to-join-the-eu.txt"
+  ],
+  "question": "When did Serbia plan to submit its application to join the EU?",
+  "answer": "December 22"
+ },
+ {
+  "id": 221,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "serbia-to-apply-to-join-the-eu.txt"
+  ],
+  "question": "Who was to submit Serbia's EU membership application in Stockholm?",
+  "answer": "President Boris Tadić"
+ },
+ {
+  "id": 222,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "chantelle-wins-celebrity-big-brother.txt"
+  ],
+  "question": "Who won Celebrity Big Brother in January 2006?",
+  "answer": "Chantelle Houghton"
+ },
+ {
+  "id": 223,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "chantelle-wins-celebrity-big-brother.txt"
+  ],
+  "question": "Who came second to Chantelle Houghton in Celebrity Big Brother in 2006?",
+  "answer": "Michael Barrymore"
+ },
+ {
+  "id": 224,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "sydney-swans-win-afl-premiership-after-72-years-in-classic-m.txt"
+  ],
+  "question": "Who did the Sydney Swans defeat to win their first AFL premiership in 72 years?",
+  "answer": "West Coast Eagles"
+ },
+ {
+  "id": 225,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "sydney-swans-win-afl-premiership-after-72-years-in-classic-m.txt"
+  ],
+  "question": "What was the final score in the Sydney Swans' 72-year drought-breaking AFL Grand Final win?",
+  "answer": "Sydney Swans 8.10 (58) to West Coast Eagles 7.12 (54)"
+ },
+ {
+  "id": 226,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "15-royal-navy-sailors-captured-at-gunpoint-by-iranian-guards.txt"
+  ],
+  "question": "How many Royal Navy personnel were captured by Iranian forces near the Iraqi coast?",
+  "answer": "15"
+ },
+ {
+  "id": 227,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "15-royal-navy-sailors-captured-at-gunpoint-by-iranian-guards.txt"
+  ],
+  "question": "Which ship were the Royal Navy personnel captured by Iran serving on?",
+  "answer": "HMS Cornwall"
+ },
+ {
+  "id": 228,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "corby-s-star-witness-convicted-of-rape.txt"
+  ],
+  "question": "Who was the Australian prisoner who testified at Schapelle Corby's Bali drug trafficking trial and was later convicted of rape?",
+  "answer": "John Patrick Ford"
+ },
+ {
+  "id": 229,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "corby-s-star-witness-convicted-of-rape.txt"
+  ],
+  "question": "How many charges relating to the rape and assault of a woman was John Patrick Ford convicted of?",
+  "answer": "11"
+ },
+ {
+  "id": 230,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "anthrax-scare-a-hoax-for-two-new-zealand-media-agencies.txt"
+  ],
+  "question": "What was the white powder found in the anthrax hoax letters sent to two Auckland media agencies?",
+  "answer": "Fertilizer"
+ },
+ {
+  "id": 231,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "anthrax-scare-a-hoax-for-two-new-zealand-media-agencies.txt"
+  ],
+  "question": "Which two Auckland media agencies received the anthrax hoax letters?",
+  "answer": "Television New Zealand and Greenstone Pictures"
+ },
+ {
+  "id": 232,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "two-children-killed-after-eating-poisonous-cake-in-iraq-nine.txt"
+  ],
+  "question": "What poison was found in the cake that killed two children in Baghdad?",
+  "answer": "Thallium"
+ },
+ {
+  "id": 233,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "two-children-killed-after-eating-poisonous-cake-in-iraq-nine.txt"
+  ],
+  "question": "Where were the victims of the Baghdad cake poisoning taken for treatment?",
+  "answer": "Amman, Jordan"
+ },
+ {
+  "id": 234,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "america-s-cup-team-new-zealand-wins-third-race.txt"
+  ],
+  "question": "Who won the third America's Cup race between Team New Zealand and Alinghi?",
+  "answer": "Team New Zealand"
+ },
+ {
+  "id": 235,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "america-s-cup-team-new-zealand-wins-third-race.txt"
+  ],
+  "question": "How far ahead of Alinghi did Team New Zealand finish in the third America's Cup race?",
+  "answer": "25 seconds"
+ },
+ {
+  "id": 236,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "2007-rugby-world-cup-south-africa-wales-scotland-and-ireland.txt"
+  ],
+  "question": "Who scored Portugal's first Rugby World Cup try in 2007?",
+  "answer": "Pedro Carvalho"
+ },
+ {
+  "id": 237,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "third-day-of-2007-nsw-fire-season-sees-46-fires-burning.txt"
+  ],
+  "question": "How many fires were burning on the third day of the 2007 NSW bushfire season?",
+  "answer": "46"
+ },
+ {
+  "id": 238,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "third-day-of-2007-nsw-fire-season-sees-46-fires-burning.txt"
+  ],
+  "question": "Which NSW fire caused the closure of the Pacific Highway, F3 Freeway and Northern railway line?",
+  "answer": "The Cowan fire"
+ },
+ {
+  "id": 239,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "australian-opposition-vows-to-disrupt-parliament-on-fridays.txt"
+  ],
+  "question": "Why did Australia's opposition vow to disrupt Friday parliamentary sittings under the Rudd government?",
+  "answer": "The sittings did not include question time."
+ },
+ {
+  "id": 240,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "australian-opposition-vows-to-disrupt-parliament-on-fridays.txt"
+  ],
+  "question": "Whose life-size cardboard cut-out did Australian opposition MPs bring into parliament during the chaotic Friday sitting?",
+  "answer": "Kevin Rudd"
+ },
+ {
+  "id": 241,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "pen-ek-ratanaruang-s-latest-film-makes-thailand-premiere.txt"
+  ],
+  "question": "Where did Pen-Ek Ratanaruang's film Ploy have its world premiere?",
+  "answer": "The Directors' Fortnight at the Cannes Film Festival"
+ },
+ {
+  "id": 242,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "pen-ek-ratanaruang-s-latest-film-makes-thailand-premiere.txt"
+  ],
+  "question": "Why did Pen-Ek Ratanaruang create a special Thailand edit of Ploy?",
+  "answer": "To get past Thai censors by toning down the sex scenes"
+ },
+ {
+  "id": 243,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "spain-in-danger-of-eurovision-disqualification-after-schedul.txt"
+  ],
+  "question": "Why was Spain at risk of disqualification from the Eurovision final in Moscow?",
+  "answer": "RTVE delayed its broadcast of the second semi-final."
+ },
+ {
+  "id": 244,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "spain-in-danger-of-eurovision-disqualification-after-schedul.txt"
+  ],
+  "question": "Who was Spain's Eurovision entrant at risk of disqualification after RTVE's scheduling delay?",
+  "answer": "Soraya Arnelas"
+ },
+ {
+  "id": 245,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "uk-supreme-court-rules-prorogation-of-parliament-unlawful.txt"
+  ],
+  "question": "What did the UK Supreme Court rule about Boris Johnson's suspension of Parliament in 2019?",
+  "answer": "It was unlawful, void and of no effect."
+ },
+ {
+  "id": 246,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "uk-supreme-court-rules-prorogation-of-parliament-unlawful.txt"
+  ],
+  "question": "How many UK Supreme Court justices unanimously ruled on the 2019 prorogation of Parliament?",
+  "answer": "11"
+ },
+ {
+  "id": 247,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "scottish-footballer-dave-mackay-dies-aged-80.txt"
+  ],
+  "question": "How old was Scottish footballer Dave Mackay when he died?",
+  "answer": "80"
+ },
+ {
+  "id": 248,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "scottish-footballer-dave-mackay-dies-aged-80.txt"
+  ],
+  "question": "Which club won the English league under Dave Mackay's management in 1975?",
+  "answer": "Derby County"
+ },
+ {
+  "id": 249,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "scottish-criminal-cases-review-commission-to-review-pan-am-f.txt"
+  ],
+  "question": "When will the SCCRC issue its report on Abdelbaset al-Megrahi's conviction for the Pan Am Flight 103 bombing?",
+  "answer": "June 28, 2007"
+ },
+ {
+  "id": 250,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "scottish-criminal-cases-review-commission-to-review-pan-am-f.txt"
+  ],
+  "question": "How many people were killed in the Pan Am Flight 103 bombing over Lockerbie?",
+  "answer": "270"
+ },
+ {
+  "id": 251,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "new-zealand-woman-survives-being-run-over-by-train.txt"
+  ],
+  "question": "What injuries did the New Zealand woman suffer after a freight train ran over her?",
+  "answer": "Minor injuries, including sore elbows and shoulders"
+ },
+ {
+  "id": 252,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "new-zealand-woman-survives-being-run-over-by-train.txt"
+  ],
+  "question": "Which hospital was the New Zealand woman taken to after a freight train ran over her?",
+  "answer": "Palmerston North Hospital"
+ },
+ {
+  "id": 253,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "73m-year-old-fossilized-fish-found-in-canada.txt"
+  ],
+  "question": "Where in Canada were the 73-million-year-old fossilized fish remains found?",
+  "answer": "Devon Island, Nunavut"
+ },
+ {
+  "id": 254,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "73m-year-old-fossilized-fish-found-in-canada.txt"
+  ],
+  "question": "How long could the newly identified fossil fish from Devon Island grow?",
+  "answer": "Up to two meters"
+ },
+ {
+  "id": 255,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "united-kingdom-opposition-leader-states-commitment-to-keepin.txt"
+  ],
+  "question": "What did David Cameron say he would do to keep Scotland in the United Kingdom?",
+  "answer": "Anything and everything"
+ },
+ {
+  "id": 256,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "united-kingdom-opposition-leader-states-commitment-to-keepin.txt"
+  ],
+  "question": "What did David Cameron guarantee Scotland if the Conservatives formed a government after the next general election?",
+  "answer": "It would be governed with respect"
+ },
+ {
+  "id": 257,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "police-retrieve-body-of-american-tourist-on-hunting-holiday.txt"
+  ],
+  "question": "Who was the American tourist who died during a hunting holiday in New Zealand's Southern Alps?",
+  "answer": "Clifford Wayne Senter"
+ },
+ {
+  "id": 258,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "police-retrieve-body-of-american-tourist-on-hunting-holiday.txt"
+  ],
+  "question": "How did Clifford Wayne Senter die near Lois Peak in New Zealand?",
+  "answer": "He slipped on wet ground while exiting a helicopter and fell down a steep bluff."
+ },
+ {
+  "id": 259,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "isaac-hayes-quits-south-park-over-scientology-episode.txt"
+  ],
+  "question": "Why did Isaac Hayes quit South Park?",
+  "answer": "He objected to its satire of Scientology."
+ },
+ {
+  "id": 260,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "isaac-hayes-quits-south-park-over-scientology-episode.txt"
+  ],
+  "question": "Which South Park character did Isaac Hayes voice?",
+  "answer": "Chef"
+ },
+ {
+  "id": 261,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "driver-hits-median-strip-rolls-vehicle-in-nsw-australia.txt"
+  ],
+  "question": "What caused the SUV to roll over in Bathurst, New South Wales?",
+  "answer": "It hit the median strip."
+ },
+ {
+  "id": 262,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "driver-hits-median-strip-rolls-vehicle-in-nsw-australia.txt"
+  ],
+  "question": "Was anyone injured in the SUV rollover on the Great Western Highway in Bathurst?",
+  "answer": "Nobody was injured."
+ },
+ {
+  "id": 263,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "spain-s-men-remain-on-top-of-fifa-global-rankings-for-april.txt"
+  ],
+  "question": "Which team topped the FIFA men's world rankings in April 2014?",
+  "answer": "Spain"
+ },
+ {
+  "id": 264,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "spain-s-men-remain-on-top-of-fifa-global-rankings-for-april.txt"
+  ],
+  "question": "Which team climbed the most places in the April 2014 FIFA men's rankings?",
+  "answer": "Scotland"
+ },
+ {
+  "id": 265,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "slovenian-cyclist-jure-robi-dies-in-traffic-accident-aged-45.txt"
+  ],
+  "question": "Where did Slovenian cyclist Jure Robič die in a traffic collision?",
+  "answer": "Jesenice"
+ },
+ {
+  "id": 266,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "slovenian-cyclist-jure-robi-dies-in-traffic-accident-aged-45.txt"
+  ],
+  "question": "How many times did Jure Robič win the Race Across America men's solo race?",
+  "answer": "Five"
+ },
+ {
+  "id": 267,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "red-and-processed-meats-linked-to-bowel-cancer.txt"
+  ],
+  "question": "How much higher was the bowel cancer risk for people in the European Prospective Investigation into Cancer and Nutrition who ate more than two portions of red or processed meat a day?",
+  "answer": "35%"
+ },
+ {
+  "id": 268,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "red-and-processed-meats-linked-to-bowel-cancer.txt"
+  ],
+  "question": "In the European Prospective Investigation into Cancer and Nutrition, which food was associated with a lower risk of bowel cancer?",
+  "answer": "Fish"
+ },
+ {
+  "id": 269,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "couple-with-99-grandchildren-possibly-record-holders.txt"
+  ],
+  "question": "How many grandchildren and great-grandchildren do Hans and Josie Schaffer of Bedford have in total?",
+  "answer": "99"
+ },
+ {
+  "id": 270,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "couple-with-99-grandchildren-possibly-record-holders.txt"
+  ],
+  "question": "How many children do Hans and Josie Schaffer of Bedford have?",
+  "answer": "11"
+ },
+ {
+  "id": 271,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "world-leaders-respond-to-london-blasts.txt"
+  ],
+  "question": "What alert level did France raise its Vigipirate plan to after the London bombings?",
+  "answer": "Red"
+ },
+ {
+  "id": 272,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "world-leaders-respond-to-london-blasts.txt"
+  ],
+  "question": "Where were G8 leaders meeting when the London bombings occurred?",
+  "answer": "Gleneagles"
+ },
+ {
+  "id": 273,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "scientists-discover-seagrass-off-australia-is-world-s-larges.txt"
+  ],
+  "question": "Where was the world's largest known plant discovered off Western Australia?",
+  "answer": "Shark Bay"
+ },
+ {
+  "id": 274,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "scientists-discover-seagrass-off-australia-is-world-s-larges.txt"
+  ],
+  "question": "How old is the giant seagrass plant in Shark Bay estimated to be?",
+  "answer": "About 4,500 years old"
+ },
+ {
+  "id": 275,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "jenny-li-and-thomas-dold-win-the-2008-taipei-101-run-up.txt"
+  ],
+  "question": "Who won the men's elite group at the 2008 Taipei 101 Run Up?",
+  "answer": "Thomas Dold"
+ },
+ {
+  "id": 276,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "jenny-li-and-thomas-dold-win-the-2008-taipei-101-run-up.txt"
+  ],
+  "question": "Who won the women's elite group at the 2008 Taipei 101 Run Up?",
+  "answer": "Jenny Hsiao-yu Li"
+ },
+ {
+  "id": 277,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "gibraltar-police-investigate-suspicious-death.txt"
+  ],
+  "question": "Where was the woman found in the suspicious death investigated by Gibraltar police?",
+  "answer": "A house on Cumberland Road"
+ },
+ {
+  "id": 278,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "gibraltar-police-investigate-suspicious-death.txt"
+  ],
+  "question": "What happened to the man arrested on suspicion of murder in the Cumberland Road death?",
+  "answer": "He was released on police bail pending further investigations."
+ },
+ {
+  "id": 279,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "british-columbia-could-get-an-earthquake-survey-warns.txt"
+  ],
+  "question": "What prompted the Geological Survey of Canada's warning about a possible major earthquake on British Columbia's south coast?",
+  "answer": "A group of small tremors moving north along the Cascadia subduction zone."
+ },
+ {
+  "id": 280,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "british-columbia-could-get-an-earthquake-survey-warns.txt"
+  ],
+  "question": "What magnitude of earthquake could the Cascadia subduction zone produce?",
+  "answer": "Magnitude 9."
+ },
+ {
+  "id": 281,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "libya-rebels-edge-closer-to-tripoli.txt"
+  ],
+  "question": "How close were Libyan rebels to Tripoli as they advanced on Gaddafi's capital?",
+  "answer": "About 25 km"
+ },
+ {
+  "id": 282,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "libya-rebels-edge-closer-to-tripoli.txt"
+  ],
+  "question": "What was the signal for underground rebel cells to begin their revolt in Tripoli?",
+  "answer": "Iftar"
+ },
+ {
+  "id": 283,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "school-closed-after-five-year-old-boy-dies-from-suspected-sw.txt"
+  ],
+  "question": "Which school closed after a five-year-old boy died from suspected swine flu in Buckinghamshire?",
+  "answer": "Emberton School"
+ },
+ {
+  "id": 284,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "school-closed-after-five-year-old-boy-dies-from-suspected-sw.txt"
+  ],
+  "question": "When was Emberton School expected to reopen after the boy's death?",
+  "answer": "Tuesday"
+ },
+ {
+  "id": 285,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "as-the-eurovision-entrants-return-home-the-home-crowds-weigh.txt"
+  ],
+  "question": "Who won the Eurovision Song Contest in Moscow?",
+  "answer": "Alexander Rybak"
+ },
+ {
+  "id": 286,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "as-the-eurovision-entrants-return-home-the-home-crowds-weigh.txt"
+  ],
+  "question": "What place did the UK's Jade Ewen finish at Eurovision in Moscow?",
+  "answer": "Fifth"
+ },
+ {
+  "id": 287,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "massive-earthquake-hits-indonesia-no-tsunami-risk.txt",
+   "earthquake-kills-thousands-in-indonesia.txt",
+   "australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt",
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt",
+   "two-strong-earthquakes-jolt-japan.txt",
+   "heavy-earthquake-hits-sumatra-indonesia.txt",
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt",
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt",
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt",
+   "over-700-killed-after-earthquake-in-indonesia.txt"
+  ],
+  "question": "Which Indonesian president visited the areas affected by both the 2006 Yogyakarta earthquake and the earthquake that devastated Padang?",
+  "answer": "Susilo Bambang Yudhoyono"
+ },
+ {
+  "id": 288,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "massive-earthquake-hits-indonesia-no-tsunami-risk.txt",
+   "earthquake-kills-thousands-in-indonesia.txt",
+   "australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt",
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt",
+   "two-strong-earthquakes-jolt-japan.txt",
+   "heavy-earthquake-hits-sumatra-indonesia.txt",
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt",
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt",
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt",
+   "over-700-killed-after-earthquake-in-indonesia.txt"
+  ],
+  "question": "What depth was reported for both the Mansfield, Victoria earthquake and the 2007 earthquake near Gizo in the Solomon Islands?",
+  "answer": "10 kilometers"
+ },
+ {
+  "id": 289,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "quake",
+  "files": [
+   "massive-earthquake-hits-indonesia-no-tsunami-risk.txt",
+   "earthquake-kills-thousands-in-indonesia.txt",
+   "australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt",
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt",
+   "two-strong-earthquakes-jolt-japan.txt",
+   "heavy-earthquake-hits-sumatra-indonesia.txt",
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt",
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt",
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt",
+   "over-700-killed-after-earthquake-in-indonesia.txt"
+  ],
+  "question": "Which warning center issued tsunami alerts after both the 7.2-magnitude Vanuatu earthquake near Luganville and the earthquake 230 kilometers southwest of Medan, Sumatra?",
+  "answer": "Pacific Tsunami Warning Center"
+ },
+ {
+  "id": 290,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "four-teenagers-killed-in-car-crash-in-birmingham-england.txt",
+   "car-crash-on-a37-near-bristol-two-dead.txt",
+   "two-dead-after-car-crash-in-inverness-scotland.txt",
+   "two-die-in-two-car-crash-near-connel-scotland.txt",
+   "man-found-dead-after-car-crash-in-shetland.txt",
+   "five-year-old-girl-dies-after-car-crashes-into-river-in-worc.txt",
+   "eight-children-taken-to-hospital-after-being-hit-by-car-in-s.txt",
+   "former-head-of-comedy-for-the-bbc-geoffrey-perkins-dies-in-a.txt"
+  ],
+  "question": "What model of car was involved in both the fatal crash near Connel and the River Avon crash in Evesham?",
+  "answer": "Vauxhall Vectra"
+ },
+ {
+  "id": 291,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "four-teenagers-killed-in-car-crash-in-birmingham-england.txt",
+   "car-crash-on-a37-near-bristol-two-dead.txt",
+   "two-dead-after-car-crash-in-inverness-scotland.txt",
+   "two-die-in-two-car-crash-near-connel-scotland.txt",
+   "man-found-dead-after-car-crash-in-shetland.txt",
+   "five-year-old-girl-dies-after-car-crashes-into-river-in-worc.txt",
+   "eight-children-taken-to-hospital-after-being-hit-by-car-in-s.txt",
+   "former-head-of-comedy-for-the-bbc-geoffrey-perkins-dies-in-a.txt"
+  ],
+  "question": "What make of car was involved in both the A37 crash near Bristol and the head-on crash near Connel?",
+  "answer": "Honda"
+ },
+ {
+  "id": 292,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "four-teenagers-killed-in-car-crash-in-birmingham-england.txt",
+   "car-crash-on-a37-near-bristol-two-dead.txt",
+   "two-dead-after-car-crash-in-inverness-scotland.txt",
+   "two-die-in-two-car-crash-near-connel-scotland.txt",
+   "man-found-dead-after-car-crash-in-shetland.txt",
+   "five-year-old-girl-dies-after-car-crashes-into-river-in-worc.txt",
+   "eight-children-taken-to-hospital-after-being-hit-by-car-in-s.txt",
+   "former-head-of-comedy-for-the-bbc-geoffrey-perkins-dies-in-a.txt"
+  ],
+  "question": "How many people were killed in total in the teenage car crashes in Moseley, Birmingham, and Inverness?",
+  "answer": "6"
+ },
+ {
+  "id": 293,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "car",
+  "files": [
+   "four-teenagers-killed-in-car-crash-in-birmingham-england.txt",
+   "car-crash-on-a37-near-bristol-two-dead.txt",
+   "two-dead-after-car-crash-in-inverness-scotland.txt",
+   "two-die-in-two-car-crash-near-connel-scotland.txt",
+   "man-found-dead-after-car-crash-in-shetland.txt",
+   "five-year-old-girl-dies-after-car-crashes-into-river-in-worc.txt",
+   "eight-children-taken-to-hospital-after-being-hit-by-car-in-s.txt",
+   "former-head-of-comedy-for-the-bbc-geoffrey-perkins-dies-in-a.txt"
+  ],
+  "question": "Which police force was mentioned in connection with both the Inverness crash and James Leask's crash in Shetland?",
+  "answer": "Northern Constabulary"
+ },
+ {
+  "id": 294,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-kenya-vs-sri-lanka.txt",
+   "2007-twenty20-world-championship-england-vs-zimbabwe.txt",
+   "2007-twenty20-world-championship-kenya-vs-new-zealand.txt",
+   "2007-twenty20-world-championship-west-indies-vs-south-africa.txt",
+   "2007-twenty20-world-championship-south-africa-vs-bangladesh.txt",
+   "2007-twenty20-world-championship-west-indies-vs-bangladesh.txt",
+   "2007-twenty20-world-championship-england-vs-australia.txt",
+   "2007-twenty20-world-championship-india-vs-pakistan.txt"
+  ],
+  "question": "Which stadium hosted both Sri Lanka's 172-run win over Kenya and South Africa's opening-match win over West Indies in the 2007 Twenty20 World Championship?",
+  "answer": "Wanderers Stadium, Johannesburg"
+ },
+ {
+  "id": 295,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-kenya-vs-sri-lanka.txt",
+   "2007-twenty20-world-championship-england-vs-zimbabwe.txt",
+   "2007-twenty20-world-championship-kenya-vs-new-zealand.txt",
+   "2007-twenty20-world-championship-west-indies-vs-south-africa.txt",
+   "2007-twenty20-world-championship-south-africa-vs-bangladesh.txt",
+   "2007-twenty20-world-championship-west-indies-vs-bangladesh.txt",
+   "2007-twenty20-world-championship-england-vs-australia.txt",
+   "2007-twenty20-world-championship-india-vs-pakistan.txt"
+  ],
+  "question": "Which Kenyan opening batsman was dismissed without scoring against both Sri Lanka and New Zealand in the 2007 Twenty20 World Championship?",
+  "answer": "Maurice Ouma"
+ },
+ {
+  "id": 296,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-kenya-vs-sri-lanka.txt",
+   "2007-twenty20-world-championship-england-vs-zimbabwe.txt",
+   "2007-twenty20-world-championship-kenya-vs-new-zealand.txt",
+   "2007-twenty20-world-championship-west-indies-vs-south-africa.txt",
+   "2007-twenty20-world-championship-south-africa-vs-bangladesh.txt",
+   "2007-twenty20-world-championship-west-indies-vs-bangladesh.txt",
+   "2007-twenty20-world-championship-england-vs-australia.txt",
+   "2007-twenty20-world-championship-india-vs-pakistan.txt"
+  ],
+  "question": "Which West Indies batter scored a century against South Africa but was out for a duck against Bangladesh in the 2007 Twenty20 World Championship?",
+  "answer": "Chris Gayle"
+ },
+ {
+  "id": 297,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "lewis-hamilton-wins-2008-british-grand-prix.txt",
+   "jenson-button-wins-2010-australian-grand-prix.txt",
+   "mark-webber-wins-2009-german-formula-one-grand-prix.txt",
+   "fisichella-wins-australian-formula-1-grand-prix.txt",
+   "jenson-button-wins-2009-australian-grand-prix-brawn-teammate.txt",
+   "mark-webber-wins-2012-british-grand-prix.txt",
+   "jenson-button-wins-2009-spanish-grand-prix.txt",
+   "lewis-hamilton-wins-2008-australian-grand-prix.txt",
+   "kimi-r-ikk-nen-wins-2007-australian-grand-prix.txt",
+   "kimi-r-ikk-nen-wins-2007-british-grand-prix.txt"
+  ],
+  "question": "Who won both the 2009 Australian and 2009 Spanish Grands Prix?",
+  "answer": "Jenson Button"
+ },
+ {
+  "id": 298,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "lewis-hamilton-wins-2008-british-grand-prix.txt",
+   "jenson-button-wins-2010-australian-grand-prix.txt",
+   "mark-webber-wins-2009-german-formula-one-grand-prix.txt",
+   "fisichella-wins-australian-formula-1-grand-prix.txt",
+   "jenson-button-wins-2009-australian-grand-prix-brawn-teammate.txt",
+   "mark-webber-wins-2012-british-grand-prix.txt",
+   "jenson-button-wins-2009-spanish-grand-prix.txt",
+   "lewis-hamilton-wins-2008-australian-grand-prix.txt",
+   "kimi-r-ikk-nen-wins-2007-australian-grand-prix.txt",
+   "kimi-r-ikk-nen-wins-2007-british-grand-prix.txt"
+  ],
+  "question": "Which driver finished third in both the 2007 Australian and 2007 British Grands Prix?",
+  "answer": "Lewis Hamilton"
+ },
+ {
+  "id": 299,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "race",
+  "files": [
+   "lewis-hamilton-wins-2008-british-grand-prix.txt",
+   "jenson-button-wins-2010-australian-grand-prix.txt",
+   "mark-webber-wins-2009-german-formula-one-grand-prix.txt",
+   "fisichella-wins-australian-formula-1-grand-prix.txt",
+   "jenson-button-wins-2009-australian-grand-prix-brawn-teammate.txt",
+   "mark-webber-wins-2012-british-grand-prix.txt",
+   "jenson-button-wins-2009-spanish-grand-prix.txt",
+   "lewis-hamilton-wins-2008-australian-grand-prix.txt",
+   "kimi-r-ikk-nen-wins-2007-australian-grand-prix.txt",
+   "kimi-r-ikk-nen-wins-2007-british-grand-prix.txt"
+  ],
+  "question": "Which team did Mark Webber drive for when he won the 2009 German and 2012 British Grands Prix?",
+  "answer": "Red Bull"
+ },
+ {
+  "id": 300,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "british-airways-strike-grounds-flights-at-heathrow.txt",
+   "prison-officers-strike-ends-in-england-and-wales.txt",
+   "major-rallies-escalate-teacher-strike-in-bc.txt",
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt",
+   "900-oil-refinery-workers-fired-after-strike-at-lindsey.txt",
+   "uk-royal-mail-workers-vote-in-favour-of-strike-action.txt",
+   "uk-border-officers-go-on-olympic-strike.txt",
+   "uk-beer-soft-drinks-delivery-drivers-vote-to-strike.txt"
+  ],
+  "question": "Which union was involved in the UK local government pensions strike and urged both sides to resume talks after the Lindsey refinery firings?",
+  "answer": "GMB"
+ },
+ {
+  "id": 301,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "british-airways-strike-grounds-flights-at-heathrow.txt",
+   "prison-officers-strike-ends-in-england-and-wales.txt",
+   "major-rallies-escalate-teacher-strike-in-bc.txt",
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt",
+   "900-oil-refinery-workers-fired-after-strike-at-lindsey.txt",
+   "uk-royal-mail-workers-vote-in-favour-of-strike-action.txt",
+   "uk-border-officers-go-on-olympic-strike.txt",
+   "uk-beer-soft-drinks-delivery-drivers-vote-to-strike.txt"
+  ],
+  "question": "How many workers were fired at Lindsey refinery, matching the number of prisoners who had to be accommodated elsewhere during the England and Wales prison officers' strike?",
+  "answer": "900"
+ },
+ {
+  "id": 302,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "british-airways-strike-grounds-flights-at-heathrow.txt",
+   "prison-officers-strike-ends-in-england-and-wales.txt",
+   "major-rallies-escalate-teacher-strike-in-bc.txt",
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt",
+   "900-oil-refinery-workers-fired-after-strike-at-lindsey.txt",
+   "uk-royal-mail-workers-vote-in-favour-of-strike-action.txt",
+   "uk-border-officers-go-on-olympic-strike.txt",
+   "uk-beer-soft-drinks-delivery-drivers-vote-to-strike.txt"
+  ],
+  "question": "How long were both the UK local government pensions strike and the planned border officers' strike before the London Olympics?",
+  "answer": "24 hours"
+ },
+ {
+  "id": 303,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "strike",
+  "files": [
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "british-airways-strike-grounds-flights-at-heathrow.txt",
+   "prison-officers-strike-ends-in-england-and-wales.txt",
+   "major-rallies-escalate-teacher-strike-in-bc.txt",
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt",
+   "900-oil-refinery-workers-fired-after-strike-at-lindsey.txt",
+   "uk-royal-mail-workers-vote-in-favour-of-strike-action.txt",
+   "uk-border-officers-go-on-olympic-strike.txt",
+   "uk-beer-soft-drinks-delivery-drivers-vote-to-strike.txt"
+  ],
+  "question": "Which two unions participated in both the BBC strike over job cuts and the UK local government strike over pensions?",
+  "answer": "Amicus and the National Union of Journalists"
+ },
+ {
+  "id": 304,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "teenager-sentenced-to-four-years-for-manslaughter.txt",
+   "man-jailed-for-manslaughter-of-wife-in-hampshire-england.txt",
+   "former-teacher-jailed-for-murdering-father-in-london-england.txt",
+   "uk-serial-killer-joanne-dennehy-jailed-for-life.txt",
+   "man-jailed-for-murder-of-children-in-manchester-england.txt",
+   "man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt",
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt",
+   "new-zealand-man-sentenced-to-life-in-prison-for-murder.txt",
+   "former-australian-athlete-jailed-for-eighteen-years-for-murd.txt"
+  ],
+  "question": "How many more years was Alisdair Sinclair sentenced to for killing his wife than Ngatai Reweti received for killing Christopher Currie?",
+  "answer": "Five years"
+ },
+ {
+  "id": 305,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "teenager-sentenced-to-four-years-for-manslaughter.txt",
+   "man-jailed-for-manslaughter-of-wife-in-hampshire-england.txt",
+   "former-teacher-jailed-for-murdering-father-in-london-england.txt",
+   "uk-serial-killer-joanne-dennehy-jailed-for-life.txt",
+   "man-jailed-for-murder-of-children-in-manchester-england.txt",
+   "man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt",
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt",
+   "new-zealand-man-sentenced-to-life-in-prison-for-murder.txt",
+   "former-australian-athlete-jailed-for-eighteen-years-for-murd.txt"
+  ],
+  "question": "Which London courthouse sentenced both Robert Walsh for killing his father and Joanne Dennehy for multiple murders?",
+  "answer": "The Old Bailey"
+ },
+ {
+  "id": 306,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "teenager-sentenced-to-four-years-for-manslaughter.txt",
+   "man-jailed-for-manslaughter-of-wife-in-hampshire-england.txt",
+   "former-teacher-jailed-for-murdering-father-in-london-england.txt",
+   "uk-serial-killer-joanne-dennehy-jailed-for-life.txt",
+   "man-jailed-for-murder-of-children-in-manchester-england.txt",
+   "man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt",
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt",
+   "new-zealand-man-sentenced-to-life-in-prison-for-murder.txt",
+   "former-australian-athlete-jailed-for-eighteen-years-for-murd.txt"
+  ],
+  "question": "Who received the longer minimum prison term: Petros Williams for killing his children or Andrew Hill for murdering Colin Shawcross?",
+  "answer": "Petros Williams"
+ },
+ {
+  "id": 307,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "killing",
+  "files": [
+   "teenager-sentenced-to-four-years-for-manslaughter.txt",
+   "man-jailed-for-manslaughter-of-wife-in-hampshire-england.txt",
+   "former-teacher-jailed-for-murdering-father-in-london-england.txt",
+   "uk-serial-killer-joanne-dennehy-jailed-for-life.txt",
+   "man-jailed-for-murder-of-children-in-manchester-england.txt",
+   "man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt",
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt",
+   "new-zealand-man-sentenced-to-life-in-prison-for-murder.txt",
+   "former-australian-athlete-jailed-for-eighteen-years-for-murd.txt"
+  ],
+  "question": "What minimum prison term did Jonathan MacKinnon and Stefan Millar each receive for Liam Aitchison's murder, compared with James Junior Lawrie's 16-year minimum for killing Bhagubhai Vaghela?",
+  "answer": "18 years"
+ },
+ {
+  "id": 308,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "ferry-crashes-into-smaller-boats-in-west-vancouver-after-los.txt",
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt",
+   "bc-queen-of-the-north-ferry-sinks.txt",
+   "ferry-mv-suilven-sinks-in-suva-fiji.txt",
+   "efforts-to-salvage-indonesian-naval-vessel-grounded-off-quee.txt",
+   "chinese-ship-leaking-oil-near-great-barrier-reef.txt",
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt",
+   "cargo-ship-arctic-sea-may-be-found.txt"
+  ],
+  "question": "What country had both the MV Suilven and the MV Princess Ashika served before they sank?",
+  "answer": "Fiji"
+ },
+ {
+  "id": 309,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "ferry-crashes-into-smaller-boats-in-west-vancouver-after-los.txt",
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt",
+   "bc-queen-of-the-north-ferry-sinks.txt",
+   "ferry-mv-suilven-sinks-in-suva-fiji.txt",
+   "efforts-to-salvage-indonesian-naval-vessel-grounded-off-quee.txt",
+   "chinese-ship-leaking-oil-near-great-barrier-reef.txt",
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt",
+   "cargo-ship-arctic-sea-may-be-found.txt"
+  ],
+  "question": "What type of vessel helped pull the Queen of Oak Bay from the marina wreckage and was also planned for the salvage of the Arung Samudera?",
+  "answer": "A tugboat"
+ },
+ {
+  "id": 310,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "ferry-crashes-into-smaller-boats-in-west-vancouver-after-los.txt",
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt",
+   "bc-queen-of-the-north-ferry-sinks.txt",
+   "ferry-mv-suilven-sinks-in-suva-fiji.txt",
+   "efforts-to-salvage-indonesian-naval-vessel-grounded-off-quee.txt",
+   "chinese-ship-leaking-oil-near-great-barrier-reef.txt",
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt",
+   "cargo-ship-arctic-sea-may-be-found.txt"
+  ],
+  "question": "Which vessel was reported to be leaking oil: the MV Pasha Bulker off Newcastle or the Shen Neng 1 near the Great Barrier Reef?",
+  "answer": "Shen Neng 1"
+ },
+ {
+  "id": 311,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "ship",
+  "files": [
+   "ferry-crashes-into-smaller-boats-in-west-vancouver-after-los.txt",
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt",
+   "bc-queen-of-the-north-ferry-sinks.txt",
+   "ferry-mv-suilven-sinks-in-suva-fiji.txt",
+   "efforts-to-salvage-indonesian-naval-vessel-grounded-off-quee.txt",
+   "chinese-ship-leaking-oil-near-great-barrier-reef.txt",
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt",
+   "cargo-ship-arctic-sea-may-be-found.txt"
+  ],
+  "question": "About how long did it take both the Queen of the North and the MV Suilven to sink?",
+  "answer": "About an hour"
+ },
+ {
+  "id": 312,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "plane-makes-emergency-water-landing-in-darwin-harbour.txt",
+   "light-aircraft-makes-emergency-landing-in-major-industrial-e.txt",
+   "kenya-airways-jet-with-at-least-114-on-board-crashes.txt",
+   "u-s-fighter-jet-crashes-in-libya.txt",
+   "two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt",
+   "polish-president-lech-kaczy-ski-dies-as-his-plane-crashes-in.txt",
+   "british-airport-closed-after-small-jet-transporting-transpla.txt",
+   "tornado-jet-crashes-in-scotland.txt",
+   "red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt",
+   "search-for-brazilian-plane-with-four-uk-passengers-called-of.txt"
+  ],
+  "question": "What type of fighter jet was involved in both the U.S. crash outside Benghazi and the fatal U.S. crash in Nawur, Afghanistan?",
+  "answer": "F-15"
+ },
+ {
+  "id": 313,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "plane-makes-emergency-water-landing-in-darwin-harbour.txt",
+   "light-aircraft-makes-emergency-landing-in-major-industrial-e.txt",
+   "kenya-airways-jet-with-at-least-114-on-board-crashes.txt",
+   "u-s-fighter-jet-crashes-in-libya.txt",
+   "two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt",
+   "polish-president-lech-kaczy-ski-dies-as-his-plane-crashes-in.txt",
+   "british-airport-closed-after-small-jet-transporting-transpla.txt",
+   "tornado-jet-crashes-in-scotland.txt",
+   "red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt",
+   "search-for-brazilian-plane-with-four-uk-passengers-called-of.txt"
+  ],
+  "question": "What weather condition was reported both when Lech Kaczyński's plane crashed near Smolensk and when the transplant-organ flight crashed at Birmingham Airport?",
+  "answer": "Fog"
+ },
+ {
+  "id": 314,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "plane-makes-emergency-water-landing-in-darwin-harbour.txt",
+   "light-aircraft-makes-emergency-landing-in-major-industrial-e.txt",
+   "kenya-airways-jet-with-at-least-114-on-board-crashes.txt",
+   "u-s-fighter-jet-crashes-in-libya.txt",
+   "two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt",
+   "polish-president-lech-kaczy-ski-dies-as-his-plane-crashes-in.txt",
+   "british-airport-closed-after-small-jet-transporting-transpla.txt",
+   "tornado-jet-crashes-in-scotland.txt",
+   "red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt",
+   "search-for-brazilian-plane-with-four-uk-passengers-called-of.txt"
+  ],
+  "question": "Which aircraft had no survivors: Lech Kaczyński's plane near Smolensk or the organ-transport jet at Birmingham Airport?",
+  "answer": "Lech Kaczyński's plane"
+ },
+ {
+  "id": 315,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "aircraft",
+  "files": [
+   "plane-makes-emergency-water-landing-in-darwin-harbour.txt",
+   "light-aircraft-makes-emergency-landing-in-major-industrial-e.txt",
+   "kenya-airways-jet-with-at-least-114-on-board-crashes.txt",
+   "u-s-fighter-jet-crashes-in-libya.txt",
+   "two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt",
+   "polish-president-lech-kaczy-ski-dies-as-his-plane-crashes-in.txt",
+   "british-airport-closed-after-small-jet-transporting-transpla.txt",
+   "tornado-jet-crashes-in-scotland.txt",
+   "red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt",
+   "search-for-brazilian-plane-with-four-uk-passengers-called-of.txt"
+  ],
+  "question": "Which airport closed briefly after Jon Egging's fatal crash, and which remained closed after the transplant-organ jet crashed?",
+  "answer": "Bournemouth and Birmingham, respectively"
+ },
+ {
+  "id": 316,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Car Crash",
+  "family": "car",
+  "files": [
+   "car-crash-on-a37-near-bristol-two-dead.txt"
+  ],
+  "question": "How many people died in the car crash on the A37 in Shepton Mallet near Bristol?",
+  "answer": "Two"
+ },
+ {
+  "id": 317,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Car Crash",
+  "family": "ship",
+  "files": [
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt"
+  ],
+  "question": "What caused the family’s car to crash down an embankment on the Old Pacific Highway during the Newcastle storm?",
+  "answer": "A section of the highway collapsed."
+ },
+ {
+  "id": 318,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Children",
+  "family": "killing",
+  "files": [
+   "man-jailed-for-manslaughter-of-wife-in-hampshire-england.txt"
+  ],
+  "question": "Who partly witnessed the attack on Sally Sinclair in her Hampshire home?",
+  "answer": "Children"
+ },
+ {
+  "id": 319,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Children",
+  "family": "ordinary",
+  "files": [
+   "two-children-killed-after-eating-poisonous-cake-in-iraq-nine.txt"
+  ],
+  "question": "What poison was found in the cake that killed two children in Baghdad?",
+  "answer": "Thallium"
+ },
+ {
+  "id": 320,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Court Trial",
+  "family": "killing",
+  "files": [
+   "former-teacher-jailed-for-murdering-father-in-london-england.txt"
+  ],
+  "question": "What sentence did Robert Walsh receive for murdering his father in Earlsfield, London?",
+  "answer": "An indefinite prison sentence"
+ },
+ {
+  "id": 321,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Court Trial",
+  "family": "killing",
+  "files": [
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt"
+  ],
+  "question": "How long must Liam Aitchison's killers serve before they can apply for parole?",
+  "answer": "18 years"
+ },
+ {
+  "id": 322,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Court of Appeal",
+  "family": "ordinary",
+  "files": [
+   "scottish-criminal-cases-review-commission-to-review-pan-am-f.txt"
+  ],
+  "question": "Whose conviction for the Pan Am Flight 103 bombing was expected to be referred back to the Court of Appeal?",
+  "answer": "Abdelbaset Ali Mohmed Al Megrahi"
+ },
+ {
+  "id": 323,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Court of Appeal",
+  "family": "killing",
+  "files": [
+   "uk-serial-killer-joanne-dennehy-jailed-for-life.txt"
+  ],
+  "question": "What did the Court of Appeal recently rule about whole-life sentences before Joanne Dennehy was sentenced?",
+  "answer": "They are legal."
+ },
+ {
+  "id": 324,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Crown",
+  "family": "killing",
+  "files": [
+   "former-australian-athlete-jailed-for-eighteen-years-for-murd.txt"
+  ],
+  "question": "What did the Crown claim Keli Lane had done to her baby daughter Tegan?",
+  "answer": "Deliberately killed her"
+ },
+ {
+  "id": 325,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Crown",
+  "family": "killing",
+  "files": [
+   "teenager-sentenced-to-four-years-for-manslaughter.txt"
+  ],
+  "question": "Who was the Crown prosecutor at Ngatai Reweti's sentencing for the manslaughter of Christopher Currie?",
+  "answer": "Aaron Perkins"
+ },
+ {
+  "id": 326,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Driver",
+  "family": "ordinary",
+  "files": [
+   "driver-hits-median-strip-rolls-vehicle-in-nsw-australia.txt"
+  ],
+  "question": "What caused the SUV to roll onto its side on the Great Western Highway in Bathurst?",
+  "answer": "It hit the median strip."
+ },
+ {
+  "id": 327,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Driver",
+  "family": "car",
+  "files": [
+   "eight-children-taken-to-hospital-after-being-hit-by-car-in-s.txt"
+  ],
+  "question": "Why did the driver reportedly hit a group of schoolchildren in Worlingham, Suffolk?",
+  "answer": "She was trying to avoid parked cars."
+ },
+ {
+  "id": 328,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Drivers' Championship",
+  "family": "race",
+  "files": [
+   "jenson-button-wins-2009-australian-grand-prix-brawn-teammate.txt"
+  ],
+  "question": "Who led the Drivers' Championship after the 2009 Australian Grand Prix?",
+  "answer": "Jenson Button"
+ },
+ {
+  "id": 329,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Drivers' Championship",
+  "family": "race",
+  "files": [
+   "jenson-button-wins-2009-spanish-grand-prix.txt"
+  ],
+  "question": "Who led the Drivers' Championship after the 2009 Spanish Grand Prix?",
+  "answer": "Jenson Button"
+ },
+ {
+  "id": 330,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Drivers' Championship",
+  "family": "race",
+  "files": [
+   "kimi-r-ikk-nen-wins-2007-british-grand-prix.txt"
+  ],
+  "question": "Who led the Drivers' Championship after the 2007 British Grand Prix?",
+  "answer": "Lewis Hamilton"
+ },
+ {
+  "id": 331,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Earthquake",
+  "family": "quake",
+  "files": [
+   "australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt"
+  ],
+  "question": "What was the magnitude of the earthquake detected in Mansfield, Victoria?",
+  "answer": "5.9"
+ },
+ {
+  "id": 332,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Earthquake",
+  "family": "quake",
+  "files": [
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt"
+  ],
+  "question": "How many people were reported killed in the magnitude 6.3 earthquake near Christchurch, New Zealand, on February 22?",
+  "answer": "At least 75"
+ },
+ {
+  "id": 333,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Earthquake",
+  "family": "quake",
+  "files": [
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt"
+  ],
+  "question": "How many people were reported killed by the tsunami following the April 2007 Solomon Islands earthquake?",
+  "answer": "At least 15"
+ },
+ {
+  "id": 334,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Emergency Services",
+  "family": "ordinary",
+  "files": [
+   "anthrax-scare-a-hoax-for-two-new-zealand-media-agencies.txt"
+  ],
+  "question": "What was the white powder found in the anthrax hoax letters sent to two Auckland media agencies?",
+  "answer": "Fertilizer"
+ },
+ {
+  "id": 335,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Emergency Services",
+  "family": "ordinary",
+  "files": [
+   "baby-dies-after-being-found-abandoned-behind-shop-in-gwent-w.txt"
+  ],
+  "question": "Who called the emergency services after the baby was found behind the Spar in Cwmcarn, Wales?",
+  "answer": "The shop owner's 14-year-old son"
+ },
+ {
+  "id": 336,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Emergency Services",
+  "family": "ordinary",
+  "files": [
+   "boy-dies-after-falling-into-river-in-north-yorkshire-england.txt"
+  ],
+  "question": "When was Aaron Page's body recovered from the River Wharfe near Skipton?",
+  "answer": "Approximately 6:25 p.m. on Saturday"
+ },
+ {
+  "id": 337,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Emergency Services",
+  "family": "aircraft",
+  "files": [
+   "british-airport-closed-after-small-jet-transporting-transpla.txt"
+  ],
+  "question": "How many people were injured when the organ-transporting jet crashed at Birmingham Airport?",
+  "answer": "Two"
+ },
+ {
+  "id": 338,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Emergency Services",
+  "family": "quake",
+  "files": [
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt"
+  ],
+  "question": "What hampered emergency services after the magnitude 6.3 Christchurch earthquake?",
+  "answer": "Gridlock as motorists and pedestrians evacuated the central business district."
+ },
+ {
+  "id": 339,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Emergency Services",
+  "family": "aircraft",
+  "files": [
+   "red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt"
+  ],
+  "question": "What did emergency services determine about pilot Jon Egging at the scene of the 2011 Bournemouth air display crash?",
+  "answer": "He was pronounced dead at the scene."
+ },
+ {
+  "id": 340,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Emergency Services",
+  "family": "car",
+  "files": [
+   "two-dead-after-car-crash-in-inverness-scotland.txt"
+  ],
+  "question": "Where were the two teenagers taken after the fatal car crash on Islandbank Road in Inverness?",
+  "answer": "Raigmore Hospital"
+ },
+ {
+  "id": 341,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Fire Service",
+  "family": "ordinary",
+  "files": [
+   "anthrax-scare-a-hoax-for-two-new-zealand-media-agencies.txt"
+  ],
+  "question": "What was the white powder found in the Auckland media anthrax scare, which brought out the fire service?",
+  "answer": "Fertilizer"
+ },
+ {
+  "id": 342,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Fire Service",
+  "family": "car",
+  "files": [
+   "two-dead-after-car-crash-in-inverness-scotland.txt"
+  ],
+  "question": "What did the fire service do at the scene of the fatal crash on Islandbank Road in Inverness?",
+  "answer": "Removed the teenagers' bodies from the car."
+ },
+ {
+  "id": 343,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Government",
+  "family": "strike",
+  "files": [
+   "major-rallies-escalate-teacher-strike-in-bc.txt"
+  ],
+  "question": "What did Premier Gordon Campbell say teachers had to do before negotiations could begin during the B.C. teachers' strike?",
+  "answer": "Return to the classroom"
+ },
+ {
+  "id": 344,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Government",
+  "family": "strike",
+  "files": [
+   "uk-public-sector-workers-strike-over-pension-rights.txt"
+  ],
+  "question": "Why did the UK government say the rule of 85 had to be removed from local government workers' pension arrangements?",
+  "answer": "It was age-discriminatory."
+ },
+ {
+  "id": 345,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Government Forces",
+  "family": "ordinary",
+  "files": [
+   "hundreds-of-monks-arrested-in-monastery-raids-continue-prote.txt"
+  ],
+  "question": "How many monks were arrested during the nighttime monastery raids by government forces in Myanmar?",
+  "answer": "At least 200"
+ },
+ {
+  "id": 346,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Government Forces",
+  "family": "ordinary",
+  "files": [
+   "libya-rebels-edge-closer-to-tripoli.txt"
+  ],
+  "question": "Where did government forces briefly fight Libyan rebels advancing toward Tripoli?",
+  "answer": "Al-Maya"
+ },
+ {
+  "id": 347,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Helicopter",
+  "family": "ordinary",
+  "files": [
+   "police-retrieve-body-of-american-tourist-on-hunting-holiday.txt"
+  ],
+  "question": "What happened to American tourist Clifford Wayne Senter as he stepped out of a helicopter near Lois Peak in New Zealand?",
+  "answer": "He slipped on wet ground and fell down a steep bluff."
+ },
+ {
+  "id": 348,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Helicopter",
+  "family": "aircraft",
+  "files": [
+   "search-for-brazilian-plane-with-four-uk-passengers-called-of.txt"
+  ],
+  "question": "Why were the four British businessmen unable to hire a helicopter for their journey to Ilheus, Brazil?",
+  "answer": "Weather conditions were too poor for helicopter operation."
+ },
+ {
+  "id": 349,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Helicopter",
+  "family": "aircraft",
+  "files": [
+   "tornado-jet-crashes-in-scotland.txt"
+  ],
+  "question": "Where were the injured crew of the RAF Tornado that crashed off Scotland taken by helicopter?",
+  "answer": "Ninewells Hospital in Dundee"
+ },
+ {
+  "id": 350,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "High Court",
+  "family": "killing",
+  "files": [
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt"
+  ],
+  "question": "How long must Liam Aitchison's killers serve before they can apply for parole?",
+  "answer": "18 years"
+ },
+ {
+  "id": 351,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "High Court",
+  "family": "strike",
+  "files": [
+   "prison-officers-strike-ends-in-england-and-wales.txt"
+  ],
+  "question": "Which judge granted the High Court injunction against the prison officers' strike in England and Wales?",
+  "answer": "Mr Justice Ramsey"
+ },
+ {
+  "id": 352,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Hospital",
+  "family": "killing",
+  "files": [
+   "man-jailed-for-murder-of-children-in-manchester-england.txt"
+  ],
+  "question": "What happened to Yolanda and Theo Molemohi after they were taken to hospital in Manchester in October 2009?",
+  "answer": "They were declared dead shortly afterwards."
+ },
+ {
+  "id": 353,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Hospital",
+  "family": "aircraft",
+  "files": [
+   "two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt"
+  ],
+  "question": "Why were the pilots of the RAF Tornado GR4 that crashed at Kandahar Airfield taken to hospital?",
+  "answer": "They sustained minor injuries."
+ },
+ {
+  "id": 354,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Jury",
+  "family": "killing",
+  "files": [
+   "man-jailed-for-murder-of-children-in-manchester-england.txt"
+  ],
+  "question": "How long did the jury deliberate before finding Petros Williams guilty of murdering his two children in Manchester?",
+  "answer": "1 hour and 30 minutes"
+ },
+ {
+  "id": 355,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Jury",
+  "family": "killing",
+  "files": [
+   "man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt"
+  ],
+  "question": "What verdict did the jury reach in Andrew Hill's trial for the murder of Dr. Colin Shawcross?",
+  "answer": "Guilty of murder"
+ },
+ {
+  "id": 356,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Jury",
+  "family": "killing",
+  "files": [
+   "teenager-sentenced-to-four-years-for-manslaughter.txt"
+  ],
+  "question": "What conviction did a jury overturn in Ngatai Reweti's case for the killing of Christopher Currie?",
+  "answer": "Murder"
+ },
+ {
+  "id": 357,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Jury",
+  "family": "ship",
+  "files": [
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt"
+  ],
+  "question": "Where did the jury sit during the MV Princess Ashika ferry disaster trial in Tonga?",
+  "answer": "Tonga's parliament building"
+ },
+ {
+  "id": 358,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Local Councils",
+  "family": "ordinary",
+  "files": [
+   "stores-in-australia-lower-toilet-paper-limits-per-transactio.txt"
+  ],
+  "question": "What local council restrictions did Russell Zimmerman say made it harder for Australian retailers to replenish toilet paper during the COVID-19 stockpiling?",
+  "answer": "Restrictions on the timing of truck deliveries"
+ },
+ {
+  "id": 359,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Local Councils",
+  "family": "strike",
+  "files": [
+   "uk-public-sector-workers-strike-over-pension-rights.txt"
+  ],
+  "question": "Why did UK local government workers strike over their pensions?",
+  "answer": "They faced having to work until 65 rather than retire at 60."
+ },
+ {
+  "id": 360,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Local Residents",
+  "family": "ordinary",
+  "files": [
+   "gibraltar-police-investigate-suspicious-death.txt"
+  ],
+  "question": "When did local residents notice police and ambulance activity near the suspicious death on Cumberland Road in Gibraltar?",
+  "answer": "Around midnight"
+ },
+ {
+  "id": 361,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Local Residents",
+  "family": "aircraft",
+  "files": [
+   "red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt"
+  ],
+  "question": "What did local residents find while trying to rescue the Red Arrows pilot after the 2011 Bournemouth crash?",
+  "answer": "An empty ejector seat and parachute"
+ },
+ {
+  "id": 362,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Passengers",
+  "family": "ship",
+  "files": [
+   "ferry-crashes-into-smaller-boats-in-west-vancouver-after-los.txt"
+  ],
+  "question": "How many passengers were aboard the Queen of Oak Bay when it crashed into boats in Horseshoe Bay?",
+  "answer": "Over 500"
+ },
+ {
+  "id": 363,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Passengers",
+  "family": "aircraft",
+  "files": [
+   "kenya-airways-jet-with-at-least-114-on-board-crashes.txt"
+  ],
+  "question": "How many passengers were aboard Kenya Airways Flight 507 when it went missing after taking off from Douala, Cameroon?",
+  "answer": "106"
+ },
+ {
+  "id": 364,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Passengers",
+  "family": "ordinary",
+  "files": [
+   "passengers-evacuated-at-prague-airport-after-drawing-of-bomb.txt"
+  ],
+  "question": "What prompted the evacuation of a Jet2 flight from Manchester after it landed in Prague?",
+  "answer": "A drawing of a bomb found in the plane's toilet."
+ },
+ {
+  "id": 365,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Passengers",
+  "family": "aircraft",
+  "files": [
+   "plane-makes-emergency-water-landing-in-darwin-harbour.txt"
+  ],
+  "question": "How many passengers were aboard the Piper Chieftain that made an emergency water landing in Darwin Harbour?",
+  "answer": "Five"
+ },
+ {
+  "id": 366,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Police",
+  "family": "ordinary",
+  "files": [
+   "anthrax-scare-a-hoax-for-two-new-zealand-media-agencies.txt"
+  ],
+  "question": "What did police determine the white powder in the Auckland anthrax scare was?",
+  "answer": "Fertilizer"
+ },
+ {
+  "id": 367,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Police",
+  "family": "ordinary",
+  "files": [
+   "europe-marks-second-iraq-invasion-anniversary.txt"
+  ],
+  "question": "How many people did police say took part in the London march marking the second anniversary of the Iraq invasion?",
+  "answer": "45,000"
+ },
+ {
+  "id": 368,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Police",
+  "family": "ship",
+  "files": [
+   "ferry-mv-suilven-sinks-in-suva-fiji.txt"
+  ],
+  "question": "Which military service joined police in responding to the MV Suilven sinking in Suva Harbour?",
+  "answer": "The Navy"
+ },
+ {
+  "id": 369,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Police",
+  "family": "ordinary",
+  "files": [
+   "police-retrieve-body-of-american-tourist-on-hunting-holiday.txt"
+  ],
+  "question": "What caused American tourist Clifford Wayne Senter to fall to his death while hunting in New Zealand?",
+  "answer": "He slipped on wet ground while exiting a helicopter."
+ },
+ {
+  "id": 370,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Police",
+  "family": "car",
+  "files": [
+   "two-die-in-two-car-crash-near-connel-scotland.txt"
+  ],
+  "question": "What did police ask potential witnesses to the fatal A85 crash near Connel to do?",
+  "answer": "Contact them"
+ },
+ {
+  "id": 371,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Police",
+  "family": "ordinary",
+  "files": [
+   "uk-media-apparently-conflict-with-scots-law-in-mikaeel-kular.txt"
+  ],
+  "question": "Where did police find a body believed to be missing three-year-old Mikaeel Kular?",
+  "answer": "Fife"
+ },
+ {
+  "id": 372,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Power Outages",
+  "family": "quake",
+  "files": [
+   "heavy-earthquake-hits-sumatra-indonesia.txt"
+  ],
+  "question": "Where did witnesses report power outages after the earthquake near northern Sumatra, Indonesia?",
+  "answer": "Simeulue island"
+ },
+ {
+  "id": 373,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Power Outages",
+  "family": "quake",
+  "files": [
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt"
+  ],
+  "question": "Which agency reported power outages after the 7.2-magnitude earthquake near Vanuatu?",
+  "answer": "The Vanuatu government Meteorological Office"
+ },
+ {
+  "id": 374,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Storm",
+  "family": "ship",
+  "files": [
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt"
+  ],
+  "question": "How many deaths had been confirmed after the storm that grounded the MV Pasha Bulker off Newcastle, Australia?",
+  "answer": "Five"
+ },
+ {
+  "id": 375,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Storm",
+  "family": "ship",
+  "files": [
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt"
+  ],
+  "question": "What was the condition of the MV Princess Ashika when it sank during a storm off Tonga in 2009?",
+  "answer": "It was unseaworthy, with huge rusting holes."
+ },
+ {
+  "id": 376,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Strike Ballot",
+  "family": "strike",
+  "files": [
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt"
+  ],
+  "question": "What two additional strike dates were decided in the May 12 BBC staff ballot?",
+  "answer": "May 31 and June 1"
+ },
+ {
+  "id": 377,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Strike Ballot",
+  "family": "strike",
+  "files": [
+   "uk-royal-mail-workers-vote-in-favour-of-strike-action.txt"
+  ],
+  "question": "How many Royal Mail workers voted in favour of a nationwide postal strike in the UK?",
+  "answer": "61,623"
+ },
+ {
+  "id": 378,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Super 8",
+  "family": "ordinary",
+  "files": [
+   "2007-cricket-world-cup-bangladesh-vs-australia.txt"
+  ],
+  "question": "Who won the 2007 Cricket World Cup Super 8 match between Australia and Bangladesh?",
+  "answer": "Australia"
+ },
+ {
+  "id": 379,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Super 8",
+  "family": "twenty20",
+  "files": [
+   "2007-twenty20-world-championship-india-vs-pakistan.txt"
+  ],
+  "question": "Which teams would India face in the Super 8 stage of the 2007 Twenty20 World Championship?",
+  "answer": "England, New Zealand and South Africa"
+ },
+ {
+  "id": 380,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Tsunami",
+  "family": "quake",
+  "files": [
+   "heavy-earthquake-hits-sumatra-indonesia.txt"
+  ],
+  "question": "After the earthquake southwest of Medan, Sumatra, how far from the quake did the Pacific Tsunami Warning Centre say a local tsunami could affect coasts?",
+  "answer": "No further than 100 kilometers"
+ },
+ {
+  "id": 381,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Tsunami",
+  "family": "quake",
+  "files": [
+   "massive-earthquake-hits-indonesia-no-tsunami-risk.txt"
+  ],
+  "question": "How many countries were covered by the tsunami watch after the 8.6-magnitude earthquake off Sumatra?",
+  "answer": "28"
+ },
+ {
+  "id": 382,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Tsunami",
+  "family": "quake",
+  "files": [
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt"
+  ],
+  "question": "How many people were reported killed by the tsunami that struck the Solomon Islands after the April 1, 2007 earthquake?",
+  "answer": "At least 15"
+ },
+ {
+  "id": 383,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Tsunami",
+  "family": "quake",
+  "files": [
+   "two-strong-earthquakes-jolt-japan.txt"
+  ],
+  "question": "How high were the tsunami waves reported near the epicenter of the earthquakes off Honshu, Japan?",
+  "answer": "50 centimeters"
+ },
+ {
+  "id": 384,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Tsunami Warning",
+  "family": "quake",
+  "files": [
+   "massive-earthquake-hits-indonesia-no-tsunami-risk.txt"
+  ],
+  "question": "How many countries were included in the tsunami watch after the 8.6-magnitude earthquake off Sumatra?",
+  "answer": "28"
+ },
+ {
+  "id": 385,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Tsunami Warning",
+  "family": "quake",
+  "files": [
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt"
+  ],
+  "question": "Why was the tsunami warning issued after the magnitude 7.0 earthquake near Vanuatu lifted?",
+  "answer": "No tsunami waves materialized."
+ },
+ {
+  "id": 386,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Tsunami Warning",
+  "family": "quake",
+  "files": [
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt"
+  ],
+  "question": "How long after the 7.2-magnitude Vanuatu earthquake was the tsunami warning cancelled?",
+  "answer": "One hour after it was issued"
+ },
+ {
+  "id": 387,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Vanuatu Earthquake",
+  "family": "quake",
+  "files": [
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt"
+  ],
+  "question": "What was the likely magnitude of the earthquake that struck Vanuatu at 11:30 p.m. local time on Saturday?",
+  "answer": "7.0"
+ },
+ {
+  "id": 388,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Vanuatu Earthquake",
+  "family": "quake",
+  "files": [
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt"
+  ],
+  "question": "How long after the 7.2-magnitude Vanuatu earthquake was the tsunami warning cancelled?",
+  "answer": "One hour after it was issued."
+ },
+ {
+  "id": 389,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Vauxhall Vectra",
+  "family": "car",
+  "files": [
+   "five-year-old-girl-dies-after-car-crashes-into-river-in-worc.txt"
+  ],
+  "question": "Who was driving the Vauxhall Vectra that crashed into the River Avon in Evesham, killing five-year-old Gabrielle Grady?",
+  "answer": "Chris Grady"
+ },
+ {
+  "id": 390,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Vauxhall Vectra",
+  "family": "car",
+  "files": [
+   "two-die-in-two-car-crash-near-connel-scotland.txt"
+  ],
+  "question": "What happened to the driver of the Vauxhall Vectra in the A85 crash near Connel, Scotland?",
+  "answer": "She was taken to hospital in critical but stable condition."
+ },
+ {
+  "id": 391,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Victoria",
+  "family": "quake",
+  "files": [
+   "australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt"
+  ],
+  "question": "What was the magnitude of the earthquake detected near Mansfield in north-east Victoria?",
+  "answer": "5.9"
+ },
+ {
+  "id": 392,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Victoria",
+  "family": "ordinary",
+  "files": [
+   "australia-victorian-government-to-trial-driverless-vehicles.txt"
+  ],
+  "question": "Where in Victoria's driverless vehicle trial would cars be tested with nobody on board?",
+  "answer": "The Burnley Tunnel"
+ },
+ {
+  "id": 393,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Weather Conditions",
+  "family": "aircraft",
+  "files": [
+   "search-for-brazilian-plane-with-four-uk-passengers-called-of.txt"
+  ],
+  "question": "Why were the four Britons aboard the Cessna that disappeared near Ilhéus, Brazil, unable to hire a helicopter?",
+  "answer": "The weather was too poor for helicopter operations."
+ },
+ {
+  "id": 394,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Weather Conditions",
+  "family": "ordinary",
+  "files": [
+   "third-day-of-2007-nsw-fire-season-sees-46-fires-burning.txt"
+  ],
+  "question": "What weather conditions hampered firefighting during the first three days of the 2007 NSW bushfire season?",
+  "answer": "High temperatures and strong winds"
+ },
+ {
+  "id": 395,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Woolworths",
+  "family": "ordinary",
+  "files": [
+   "stores-in-australia-lower-toilet-paper-limits-per-transactio.txt"
+  ],
+  "question": "What limit did Woolworths impose on toilet paper purchases in Australian stores amid COVID-19 stockpiling?",
+  "answer": "Two packs per transaction"
+ },
+ {
+  "id": 396,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Woolworths",
+  "family": "ordinary",
+  "files": [
+   "stornoway-scotland-shop-wee-w-announces-imminent-closure.txt"
+  ],
+  "question": "What store replaced Woolworths in Stornoway after it closed in 2009?",
+  "answer": "Wee W"
+ },
+ {
+  "id": 397,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Breakfast",
+  "family": "strike",
+  "files": [
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt"
+  ],
+  "question": "How many presenters hosted the BBC's Breakfast programme during the one-day strike over job cuts?",
+  "answer": "One"
+ },
+ {
+  "id": 398,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Breakfast",
+  "family": "ordinary",
+  "files": [
+   "television-new-zealand-announces-job-losses-news-worst-hit.txt"
+  ],
+  "question": "Which Breakfast positions were proposed for elimination in TVNZ's job cuts?",
+  "answer": "A weather and sports presenter and a producer"
+ },
+ {
+  "id": 399,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Aircraft",
+  "family": "ordinary",
+  "files": [
+   "passengers-evacuated-at-prague-airport-after-drawing-of-bomb.txt"
+  ],
+  "question": "Why were passengers evacuated from a Jet2 flight arriving in Prague from Manchester?",
+  "answer": "A drawing of a bomb was found in the plane's toilet."
+ },
+ {
+  "id": 400,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Aircraft",
+  "family": "ship",
+  "files": [
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt"
+  ],
+  "question": "What did the aircraft flying over the grounded MV Pasha Bulker report about an oil leak?",
+  "answer": "There was no visible sign of oil leaking."
+ },
+ {
+  "id": 401,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Aftershocks",
+  "family": "quake",
+  "files": [
+   "earthquake-kills-thousands-in-indonesia.txt"
+  ],
+  "question": "How strong were the aftershocks following the earthquake in Yogyakarta and Central Java, Indonesia?",
+  "answer": "Up to magnitude 4.8"
+ },
+ {
+  "id": 402,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Aftershocks",
+  "family": "quake",
+  "files": [
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt"
+  ],
+  "question": "What was the magnitude of the largest reported aftershock following the February 22 Christchurch earthquake?",
+  "answer": "5.6"
+ }
+]

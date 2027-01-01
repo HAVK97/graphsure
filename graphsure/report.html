@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
+<title>How healthy is your graph?</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  color-scheme: light dark;
+  --back: light-dark(#e9edf0, #12181e); --paper: light-dark(#fff, #1c252d); --ink: light-dark(#17212b, #e8edf1);
+  --soft: light-dark(#566370, #9cabb8); --line: light-dark(#cdd5dc, #35424e); --mark: light-dark(#ffe27d, #6d5710);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--back); color: var(--ink); font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 48px 24px 56px; }
+.soft, .where, footer { color: var(--soft); font-size: 15px; }
+.where { margin: 0 0 6px; overflow-wrap: anywhere; }
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+h2 { font-size: 21px; line-height: 1.3; margin: 0 0 6px; text-wrap: balance; }
+p { margin: 0 0 10px; max-width: 65ch; }
+table { border-collapse: collapse; width: 100%; margin: 24px 0 40px; }
+tr { border-top: 1px solid var(--line); }
+tr:last-child { border-bottom: 1px solid var(--line); }
+td, th { padding: 10px 16px 10px 0; text-align: left; vertical-align: baseline; }
+td:first-child { font-variant-numeric: tabular-nums; font-weight: 600; text-align: right; width: 1%; }
+th { font-weight: 600; white-space: nowrap; }
+td:last-child { color: var(--soft); padding-right: 0; }
+section { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 22px 24px; margin: 0 0 16px; }
+.do { font-weight: 600; }
+code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--back); padding: 2px 6px; border-radius: 4px; }
+ul { list-style: none; margin: 14px 0 0; padding: 0; }
+section li { border-top: 1px solid var(--line); padding: 10px 0; overflow-wrap: anywhere; }
+li span { color: var(--soft); }
+.sides div { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 6px; }
+figure { margin: 0; border-left: 3px solid var(--mark); padding-left: 12px; font-size: 15px; }
+blockquote { margin: 0 0 4px; }
+figcaption, summary { color: var(--soft); font-size: 14px; }
+summary { cursor: pointer; padding: 8px 0; }
+.plain { margin: 40px 0 0; }
+.plain ul { list-style: disc; padding-left: 20px; margin: 6px 0 24px; }
+.plain li { margin-bottom: 6px; max-width: 65ch; }
+.plain code { background: var(--paper); }
+footer { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 14px; }
+@media (max-width: 600px) { th { white-space: normal; } td:last-child { font-size: 15px; } h1 { font-size: 28px; } }
+</style>
+</head>
+<body>
+<main>
+<p class="where">{{TITLE}}</p>
+<h1>{{HEADLINE}}</h1>
+<p>{{LEAD}}</p>
+<table>{{ROWS}}</table>
+{{NEEDS}}
+<div class="plain">
+<h2>What this page doesn't cover</h2>
+<ul>{{NOTES}}</ul>
+<h2>How sure is it?</h2>
+<p>{{SURE}}</p>
+</div>
+<footer><p>{{FOOTER}}</p><p>This page quotes your documents, so share it only with people who may read them.</p></footer>
+</main>
+</body>
+</html>

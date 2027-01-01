@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A few questions about your graph</title>
+<link rel="icon" href="data:,">
+<style nonce="NONCE">
+:root {
+  color-scheme: light dark;
+  --back: light-dark(#e9edf0, #12181e); --paper: light-dark(#fff, #1c252d); --ink: light-dark(#17212b, #e8edf1);
+  --soft: light-dark(#566370, #9cabb8); --line: light-dark(#cdd5dc, #35424e); --mark: light-dark(#ffe27d, #6d5710);
+  --on-act: light-dark(#fff, #12181e); --focus: light-dark(#2563c9, #7fb0ff);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; background: var(--back); color: var(--ink);
+  font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  display: flex; flex-direction: column;
+}
+main { width: 100%; max-width: 940px; margin: 0 auto; padding: 40px 24px 24px; flex: 1; }
+[hidden] { display: none !important; }
+.count { color: var(--soft); font-size: 15px; margin: 0 0 8px; }
+.bar { height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; margin-bottom: 36px; }
+.bar i { display: block; height: 100%; background: var(--ink); transition: width .25s; }
+h1 { font-size: clamp(26px, 4.4vw, 36px); line-height: 1.2; letter-spacing: -.015em; margin: 0 0 8px; }
+h1:focus { outline: none; }
+.lead { margin: 0 0 24px; color: var(--soft); max-width: 60ch; }
+.sides { display: grid; gap: 14px; grid-template-columns: 1fr; margin: 0 0 28px; }
+.two { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.side { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; min-width: 0; display: flex; gap: 14px; }
+.side > div { min-width: 0; flex: 1; display: flex; flex-direction: column; }
+.side.out { background: transparent; border-style: dashed; }
+.side.out blockquote { color: var(--soft); }
+.side input { width: 22px; height: 22px; margin: 3px 0 0; accent-color: var(--ink); flex: none; cursor: pointer; }
+blockquote { margin: 0 0 12px; font: 18px/1.5 Georgia, "Times New Roman", serif; overflow-wrap: anywhere; }
+label { cursor: pointer; }
+mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 2px; }
+.from { margin: auto 0 0; font-size: 14px; color: var(--soft); overflow-wrap: anywhere; }
+.starts { margin: 0 0 12px; font-size: 14px; color: var(--soft); overflow-wrap: anywhere; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.link { background: none; border: 0; padding: 4px 0; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; font-size: 14px; }
+.from .link { margin-left: 10px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.buttons button { min-height: 48px; padding: 0 22px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); font-weight: 600; }
+.buttons button:hover { border-color: var(--ink); }
+.buttons .main { background: var(--ink); color: var(--on-act); border-color: var(--ink); }
+.buttons button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.last { min-height: 32px; margin: 18px 0 0; font-size: 15px; color: var(--soft); }
+.last .link { font-size: 15px; margin-left: 8px; }
+ul { list-style: none; margin: 0 0 28px; padding: 0; border-top: 1px solid var(--line); }
+li { display: flex; gap: 16px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--line); }
+li b { font-weight: 600; overflow-wrap: anywhere; }
+li span { color: var(--soft); flex: 1; }
+h2 { font-size: 17px; margin: 0 0 10px; }
+footer { max-width: 940px; width: 100%; margin: 0 auto; padding: 16px 24px 28px; color: var(--soft); font-size: 14px; display: flex; flex-wrap: wrap; gap: 4px 20px; justify-content: space-between; align-items: center; }
+.problem { background: var(--paper); border: 1px solid var(--line); border-left: 4px solid #c2412d; padding: 12px 16px; border-radius: 6px; margin: 18px 0 0; }
+@media (max-width: 560px) {
+  main { padding-top: 24px; }
+  .bar { margin-bottom: 24px; }
+  .buttons button { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <section id="ask" hidden>
+    <p class="count" id="count"></p>
+    <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+    <h1 id="title" tabindex="-1"></h1>
+    <p class="lead" id="lead"></p>
+    <div class="sides" id="sides"></div>
+    <div class="buttons" id="buttons"></div>
+    <p class="last" id="last" role="status"></p>
+  </section>
+  <section id="end" hidden>
+    <h1 id="endTitle" tabindex="-1"></h1>
+    <p class="lead" id="endLead"></p>
+    <div id="lists"></div>
+    <div class="buttons"><button class="main" id="finish">Finish</button></div>
+  </section>
+  <p class="problem" id="problem" role="alert" hidden></p>
+</main>
+<footer id="foot">
+  <span>Your answers are saved as you go, on this computer only.</span>
+  <button class="link" id="stop">Stop here and see my answers</button>
+</footer>
+<script nonce="NONCE">
+"use strict";
+const $ = id => document.getElementById(id);
+let state, busy = false, stopped = false, over = false;
+
+function el(tag, text, className) {
+  const e = document.createElement(tag);
+  if (text != null) e.textContent = text;
+  if (className) e.className = className;
+  return e;
+}
+function button(text, className, press) {
+  const b = el("button", text, className);
+  b.type = "button";
+  b.addEventListener("click", press);
+  return b;
+}
+// The document's words, with the name marked. Always set as text, never as HTML.
+function marked(into, text, name) {
+  into.textContent = "";
+  const find = name.trim().split(/\s+/).map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+");
+  let rest = text, at;
+  const look = new RegExp(find, "i");
+  while (find && (at = rest.search(look)) >= 0) {
+    const hit = rest.match(look)[0];
+    into.append(rest.slice(0, at), el("mark", hit));
+    rest = rest.slice(at + hit.length);
+  }
+  into.append(rest);
+}
+async function send(what, body) {
+  if (busy) return;
+  busy = true;
+  try {
+    const reply = await fetch(what, body === undefined ? {} : {method: "POST", body: JSON.stringify(body)});
+    if (!reply.ok) throw new Error(await reply.text());
+    state = await reply.json();
+    $("problem").hidden = true;
+    return true;
+  } catch (error) {
+    $("problem").textContent = error instanceof TypeError
+      ? "This page has lost touch with the program that opened it. Your answers so far are saved. Start it again to carry on."
+      : "That didn't work: " + error.message + " Reload the page to carry on.";
+    $("problem").hidden = false;
+  } finally { busy = false; }
+}
+async function answer(choice, same) {
+  if (await send("answer", {id: state.question.id, choice, same})) show(true);
+}
+async function undo(id) {
+  if (await send("undo", {id})) { stopped = false; show(true); }
+}
+function outcome(a) {
+  if (a.choice === "not sure") return "Not sure, left as it was";
+  if (a.choice === "different") return state.joinedAlready ? "Different. A corrected copy will keep them apart" : "Kept apart";
+  return a.joined === a.of ? (state.joinedAlready ? "Same thing" : "Joined") : a.joined + " of " + a.of + " joined";
+}
+function why(a) {
+  return a.asked ? outcome(a) : a.why;
+}
+const plural = (n, word) => n + " " + word + (n === 1 ? "" : "s");
+
+function showQuestion() {
+  const q = state.question, two = q.sides.length === 2;
+  $("count").textContent = "Question " + state.number + " of " + state.total;
+  $("bar").style.width = 100 * (state.number - 1) / state.total + "%";
+  $("title").textContent = q.twoNames && q.sides[0].name !== q.sides[1].name
+    ? "Are “" + q.sides[0].name + "” and “" + q.sides[1].name + "” the same thing?"
+    : "Does “" + q.name + "” mean the same thing in " + (two ? "both?" : "all of these?");
+  $("lead").textContent = (two ? "" : "Untick any that are something different. ")
+    + (q.affects ? "Your answer affects " + plural(q.affects, q.countsFacts ? "fact" : "file") + "." : "");
+  $("sides").className = two ? "sides two" : "sides";
+  const ticks = [];
+  const join = button(two ? "Yes, the same" : "Join the ticked ones", "main",
+    () => answer("same", two ? q.sides.map(s => s.id) : ticks.filter(t => t.checked).map(t => t.value)));
+  $("sides").replaceChildren(...q.sides.map((s, i) => {
+    const card = el("div", null, "side"), body = el("div"), quote = el("blockquote"), from = el("p", null, "from");
+    if (!two) {
+      const tick = el("input");
+      Object.assign(tick, {type: "checkbox", checked: true, value: s.id, id: "tick" + i});
+      tick.addEventListener("change", () => {
+        card.classList.toggle("out", !tick.checked);
+        join.disabled = ticks.filter(t => t.checked).length < 2;
+      });
+      ticks.push(tick);
+      card.append(tick);
+    }
+    const words = el(two ? "span" : "label");
+    if (!two) words.htmlFor = "tick" + i;
+    marked(words, s.quote, s.name);
+    quote.append(words);
+    const starts = el("p", "The file starts: " + s.starts, "starts");
+    starts.hidden = true;
+    from.append(s.file + (s.files > 1 ? " and " + plural(s.files - 1, "other file") : ""));
+    const more = button("Show more", "link", () => {
+      starts.hidden = !starts.hidden;
+      marked(words, starts.hidden ? s.quote : s.more, s.name);
+      more.textContent = starts.hidden ? "Show more" : "Show less";
+      more.setAttribute("aria-expanded", String(!starts.hidden));
+    });
+    more.setAttribute("aria-expanded", "false");
+    from.append(more);
+    if (!s.named) body.append(el("p", "This file doesn’t use the exact name. The closest part:", "starts"));
+    body.append(quote, starts, from);
+    card.append(body);
+    return card;
+  }));
+  $("buttons").replaceChildren(join,
+    button(two ? "No, different" : "All different", "", () => answer("different")),
+    button("Not sure", "", () => answer("not sure")));
+  const last = state.answered.find(a => a.now);
+  $("last").replaceChildren();
+  if (last) $("last").append("“" + last.name + "”: " + outcome(last).toLowerCase() + ".", button("Undo", "link", () => undo(last.id)));
+}
+function list(title, rows) {
+  if (!rows.length) return [];
+  const ul = el("ul");
+  ul.append(...rows.map(a => {
+    const li = el("li"), back = button("Undo", "link", () => undo(a.id));
+    back.setAttribute("aria-label", "Undo " + a.name);
+    li.append(el("b", a.name), el("span", why(a)), back);
+    return li;
+  }));
+  return [el("h2", title), ul];
+}
+function showEnd() {
+  const now = state.answered.filter(a => a.now), before = state.answered.filter(a => !a.now && a.asked);
+  const joined = state.answered.filter(a => !a.asked);
+  const left = state.question ? state.total - state.number + 1 : state.left;
+  $("endTitle").textContent = now.length ? "Thanks, that’s all saved" : left ? "Nothing answered yet" : "Nothing needs an answer";
+  $("endLead").textContent = left
+    ? plural(left, "question") + (left === 1 ? " is" : " are") + " left. That’s fine: your graph works without "
+      + (left === 1 ? "it" : "them") + ", and those things stay marked “unconfirmed”."
+    : "Nothing else in your graph is waiting on you.";
+  $("lists").replaceChildren(...list("Your answers", now), ...list("Earlier answers", before),
+    ...list("Two names joined without asking you", joined),
+    ...(state.file ? [el("p", "Names that mean one thing are kept in " + state.file + ", beside your graph’s memory file. You can edit it.", "lead")] : []));
+}
+function show(move) {
+  const asking = Boolean(state.question) && !stopped;
+  $("ask").hidden = !asking;
+  $("end").hidden = asking;
+  $("stop").textContent = asking ? "Stop here and see my answers" : "Back to the questions";
+  $("stop").hidden = !state.question;
+  asking ? showQuestion() : showEnd();
+  if (move) { scrollTo(0, 0); $(asking ? "title" : "endTitle").focus(); }
+}
+$("stop").addEventListener("click", () => { stopped = !stopped; show(true); });
+$("finish").addEventListener("click", async () => {
+  if (!await send("finish", {})) return;
+  over = true;
+  document.querySelector("main").replaceChildren(el("h1", "All done"), el("p", "You can close this page.", "lead"));
+  $("foot").hidden = true;
+});
+addEventListener("pagehide", () => { if (!over) navigator.sendBeacon("closed"); });
+addEventListener("pageshow", event => { if (event.persisted) send("state"); });
+send("state").then(ok => ok && show(false));
+</script>
+</body>
+</html>

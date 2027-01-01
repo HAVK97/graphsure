@@ -1,0 +1,2033 @@
+{
+ "entries": [
+  {
+   "name": "Royal Air Force",
+   "type": "thing",
+   "to": {
+    "helicopter-3141": 0,
+    "helicopter-3146": 0,
+    "helicopter-3537": 0,
+    "soldier-1985": 0,
+    "train-1698": 0
+   }
+  },
+  {
+   "name": "Helicopter Crash",
+   "type": "thing",
+   "to": {
+    "helicopter-3141": 2,
+    "helicopter-3022": 3,
+    "helicopter-4918": 4,
+    "helicopter-3412": 5
+   }
+  },
+  {
+   "name": "North Yorkshire",
+   "type": "thing",
+   "to": {
+    "helicopter-3141": 7,
+    "bus-2871": 7
+   }
+  },
+  {
+   "name": "United Kingdom",
+   "type": "thing",
+   "to": {
+    "helicopter-3141": 8,
+    "soldier-1842": 8,
+    "soldier-1800": 8,
+    "soldier-4404": 8,
+    "tour-3112": 8,
+    "bus-1441": 8,
+    "bus-2756": 8,
+    "byelection-2965": 8,
+    "byelection-4937": 8,
+    "birdflu-4250": 8,
+    "birdflu-4648": 8,
+    "plane-1401": 8,
+    "plane-4743": 8
+   }
+  },
+  {
+   "name": "North Sea",
+   "type": "thing",
+   "to": {
+    "helicopter-3146": 17,
+    "helicopter-3537": 17
+   }
+  },
+  {
+   "name": "Aberdeen",
+   "type": "thing",
+   "to": {
+    "helicopter-3146": 23,
+    "helicopter-3537": 23
+   }
+  },
+  {
+   "name": "Sea King Helicopter",
+   "type": "thing",
+   "to": {
+    "helicopter-3146": 26,
+    "helicopter-3412": 26
+   }
+  },
+  {
+   "name": "Helicopter",
+   "type": "thing",
+   "to": {
+    "helicopter-3022": 35,
+    "helicopter-1958": 36,
+    "helicopter-4918": 37
+   }
+  },
+  {
+   "name": "British Columbia",
+   "type": "thing",
+   "to": {
+    "helicopter-3022": 39,
+    "train-4375": 39,
+    "plane-4692": 39,
+    "plane-3592": 39
+   }
+  },
+  {
+   "name": "Transportation Safety Board",
+   "type": "thing",
+   "to": {
+    "helicopter-3022": 40,
+    "plane-3592": 40
+   }
+  },
+  {
+   "name": "Canada",
+   "type": "thing",
+   "to": {
+    "helicopter-3022": 50,
+    "cricket-1783": 50,
+    "cricket-1601": 50,
+    "helicopter-3537": 50,
+    "bus-1441": 50,
+    "train-4375": 50,
+    "plane-4692": 50,
+    "plane-3592": 50
+   }
+  },
+  {
+   "name": "NATO",
+   "type": "thing",
+   "to": {
+    "helicopter-2206": 52,
+    "soldier-3117": 52,
+    "soldier-4318": 52,
+    "plane-1168": 52
+   }
+  },
+  {
+   "name": "Afghanistan",
+   "type": "thing",
+   "to": {
+    "helicopter-2206": 54,
+    "soldier-1392": 54,
+    "soldier-1842": 54,
+    "soldier-1800": 54,
+    "soldier-3117": 54,
+    "soldier-2214": 54,
+    "soldier-3556": 54,
+    "soldier-4318": 54,
+    "soldier-4404": 54,
+    "plane-1168": 54
+   }
+  },
+  {
+   "name": "Helmand",
+   "type": "thing",
+   "to": {
+    "helicopter-2206": 61,
+    "soldier-1392": 61
+   }
+  },
+  {
+   "name": "Russia",
+   "type": "thing",
+   "to": {
+    "helicopter-2206": 66,
+    "birdflu-2916": 66
+   }
+  },
+  {
+   "name": "2007 Cricket World Cup",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 70,
+    "cricket-2552": 70,
+    "cricket-1909": 70,
+    "cricket-1783": 70,
+    "cricket-1721": 70,
+    "cricket-1601": 70,
+    "cricket-2808": 70,
+    "cricket-1415": 70,
+    "cricket-1413": 70,
+    "cricket-1390": 70
+   }
+  },
+  {
+   "name": "Pakistan",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 72,
+    "cricket-1909": 72,
+    "cricket-1783": 72,
+    "cricket-1721": 72,
+    "cricket-1413": 72
+   }
+  },
+  {
+   "name": "Ireland",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 73,
+    "cricket-2552": 73,
+    "cricket-1415": 73,
+    "cricket-1390": 73,
+    "plane-1644": 73
+   }
+  },
+  {
+   "name": "Duckworth-Lewis Method",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 77,
+    "cricket-2552": 77,
+    "cricket-1721": 77
+   }
+  },
+  {
+   "name": "N J O'Brien",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 78,
+    "cricket-2552": 78,
+    "cricket-1415": 78
+   }
+  },
+  {
+   "name": "B F Bowden",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 79,
+    "cricket-1909": 79,
+    "cricket-2808": 79
+   }
+  },
+  {
+   "name": "S J A Taufel",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 81,
+    "cricket-2552": 81,
+    "cricket-1415": 81,
+    "cricket-1390": 81
+   }
+  },
+  {
+   "name": "J P Bray",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 95,
+    "cricket-2552": 95,
+    "cricket-1415": 95
+   }
+  },
+  {
+   "name": "W T S Porterfield",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 96,
+    "cricket-2552": 96,
+    "cricket-1415": 96
+   }
+  },
+  {
+   "name": "E J G Morgan",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 97,
+    "cricket-2552": 97,
+    "cricket-1415": 97
+   }
+  },
+  {
+   "name": "K J O'Brien",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 98,
+    "cricket-1415": 98
+   }
+  },
+  {
+   "name": "A C Botha",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 99,
+    "cricket-2552": 99,
+    "cricket-1415": 99
+   }
+  },
+  {
+   "name": "W K McCallan",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 100,
+    "cricket-2552": 100,
+    "cricket-1415": 100
+   }
+  },
+  {
+   "name": "D T Johnston",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 101,
+    "cricket-2552": 101,
+    "cricket-1415": 101
+   }
+  },
+  {
+   "name": "A R White",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 102,
+    "cricket-2552": 102,
+    "cricket-1415": 102
+   }
+  },
+  {
+   "name": "D Langford-Smith",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 103,
+    "cricket-2552": 103,
+    "cricket-1415": 103
+   }
+  },
+  {
+   "name": "W B Rankin",
+   "type": "thing",
+   "to": {
+    "cricket-1860": 104,
+    "cricket-2552": 104,
+    "cricket-1415": 104
+   }
+  },
+  {
+   "name": "South Africa",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 106,
+    "cricket-1909": 106,
+    "cricket-1783": 106,
+    "cricket-1721": 106,
+    "cricket-1601": 106,
+    "cricket-2808": 106,
+    "cricket-1413": 106,
+    "plane-4743": 106
+   }
+  },
+  {
+   "name": "Super 8",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 107,
+    "cricket-1601": 107
+   }
+  },
+  {
+   "name": "Providence Stadium",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 108,
+    "cricket-1415": 108
+   }
+  },
+  {
+   "name": "Georgetown",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 109,
+    "cricket-1415": 109
+   }
+  },
+  {
+   "name": "Guyana",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 110,
+    "cricket-1415": 110
+   }
+  },
+  {
+   "name": "J H Kallis",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 111,
+    "cricket-1601": 111
+   }
+  },
+  {
+   "name": "D J Harper",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 112,
+    "cricket-1721": 112,
+    "cricket-1415": 112,
+    "cricket-1413": 112
+   }
+  },
+  {
+   "name": "M R Benson",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 113,
+    "cricket-1601": 113,
+    "cricket-2808": 113
+   }
+  },
+  {
+   "name": "R S Madugalle",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 114,
+    "cricket-1601": 114,
+    "cricket-1415": 114
+   }
+  },
+  {
+   "name": "B R Doctrove",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 115,
+    "cricket-1783": 115,
+    "cricket-1415": 115
+   }
+  },
+  {
+   "name": "G C Smith",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 117,
+    "cricket-1601": 117
+   }
+  },
+  {
+   "name": "A B de Villiers",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 118,
+    "cricket-1601": 118
+   }
+  },
+  {
+   "name": "H H Gibbs",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 119,
+    "cricket-1601": 119
+   }
+  },
+  {
+   "name": "A G Prince",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 120,
+    "cricket-1601": 120
+   }
+  },
+  {
+   "name": "M V Boucher",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 121,
+    "cricket-1601": 121
+   }
+  },
+  {
+   "name": "J M Kemp",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 122,
+    "cricket-1601": 122
+   }
+  },
+  {
+   "name": "S M Pollock",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 123,
+    "cricket-1601": 123
+   }
+  },
+  {
+   "name": "A J Hall",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 124,
+    "cricket-1601": 124
+   }
+  },
+  {
+   "name": "C K Langeveldt",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 125,
+    "cricket-1601": 125
+   }
+  },
+  {
+   "name": "M Ntini",
+   "type": "thing",
+   "to": {
+    "cricket-2552": 126,
+    "cricket-1601": 126
+   }
+  },
+  {
+   "name": "Hong Kong",
+   "type": "thing",
+   "to": {
+    "helicopter-1958": 130,
+    "birdflu-3154": 130
+   }
+  },
+  {
+   "name": "Passengers",
+   "type": "thing",
+   "to": {
+    "helicopter-1958": 144,
+    "train-4026": 145,
+    "plane-4743": 146
+   }
+  },
+  {
+   "name": "England",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 151,
+    "helicopter-2101": 151,
+    "cricket-1415": 151,
+    "cricket-1390": 151,
+    "byelection-1692": 151,
+    "byelection-1764": 151,
+    "bus-2756": 151,
+    "birdflu-2941": 151,
+    "birdflu-4250": 151,
+    "train-2154": 151,
+    "birdflu-3154": 151,
+    "train-3842": 151,
+    "train-1698": 151,
+    "plane-1644": 151
+   }
+  },
+  {
+   "name": "Australia",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 152,
+    "cricket-1783": 152,
+    "cricket-1721": 152,
+    "cricket-1601": 152,
+    "cricket-2808": 152,
+    "cricket-1413": 152,
+    "helicopter-4918": 152,
+    "helicopter-3412": 152,
+    "soldier-3556": 152,
+    "tour-2238": 152,
+    "tour-2265": 152,
+    "tour-4927": 152,
+    "byelection-3165": 152,
+    "birdflu-1445": 152,
+    "bus-4518": 152,
+    "train-1697": 152,
+    "plane-1644": 152,
+    "plane-1401": 152
+   }
+  },
+  {
+   "name": "I R Bell",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 156,
+    "cricket-1415": 156
+   }
+  },
+  {
+   "name": "M P Vaughan",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 157,
+    "cricket-1415": 157
+   }
+  },
+  {
+   "name": "K P Pietersen",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 159,
+    "cricket-1415": 159
+   }
+  },
+  {
+   "name": "A Flintoff",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 160,
+    "cricket-1415": 160
+   }
+  },
+  {
+   "name": "P D Collingwood",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 161,
+    "cricket-1415": 161
+   }
+  },
+  {
+   "name": "R S Bopara",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 162,
+    "cricket-1415": 162
+   }
+  },
+  {
+   "name": "P A Nixon",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 163,
+    "cricket-1415": 163
+   }
+  },
+  {
+   "name": "S I Mahmood",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 164,
+    "cricket-1415": 164
+   }
+  },
+  {
+   "name": "J M Anderson",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 165,
+    "cricket-1415": 165
+   }
+  },
+  {
+   "name": "M S Panesar",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 166,
+    "cricket-1415": 166
+   }
+  },
+  {
+   "name": "A C Gilchrist",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 167,
+    "cricket-1601": 167
+   }
+  },
+  {
+   "name": "M L Hayden",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 168,
+    "cricket-1601": 168
+   }
+  },
+  {
+   "name": "R T Ponting",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 169,
+    "cricket-1601": 169
+   }
+  },
+  {
+   "name": "M J Clarke",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 170,
+    "cricket-1601": 170
+   }
+  },
+  {
+   "name": "A Symonds",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 171,
+    "cricket-1601": 171,
+    "cricket-2808": 171
+   }
+  },
+  {
+   "name": "M E K Hussey",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 172,
+    "cricket-1601": 172
+   }
+  },
+  {
+   "name": "G B Hogg",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 174,
+    "cricket-1601": 174
+   }
+  },
+  {
+   "name": "N W Bracken",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 175,
+    "cricket-1601": 175
+   }
+  },
+  {
+   "name": "S W Tait",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 176,
+    "cricket-1601": 176
+   }
+  },
+  {
+   "name": "G D McGrath",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 177,
+    "cricket-1601": 177
+   }
+  },
+  {
+   "name": "R E Koertzen",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 178,
+    "cricket-1783": 178,
+    "cricket-1390": 178
+   }
+  },
+  {
+   "name": "Asad Rauf",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 179,
+    "cricket-1783": 179
+   }
+  },
+  {
+   "name": "M J Procter",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 180,
+    "cricket-1783": 180
+   }
+  },
+  {
+   "name": "New Zealand",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 183,
+    "cricket-1783": 183,
+    "cricket-1721": 183,
+    "cricket-1415": 183,
+    "plane-2089": 183,
+    "plane-1644": 183
+   }
+  },
+  {
+   "name": "West Indies",
+   "type": "thing",
+   "to": {
+    "cricket-1909": 184,
+    "cricket-1783": 184,
+    "cricket-1601": 184,
+    "cricket-1415": 184,
+    "cricket-1390": 184
+   }
+  },
+  {
+   "name": "Argentina",
+   "type": "thing",
+   "to": {
+    "helicopter-2101": 186,
+    "bus-1441": 186
+   }
+  },
+  {
+   "name": "London",
+   "type": "thing",
+   "to": {
+    "helicopter-2101": 204,
+    "train-2154": 204,
+    "birdflu-3154": 204
+   }
+  },
+  {
+   "name": "France",
+   "type": "thing",
+   "to": {
+    "helicopter-2101": 210,
+    "tour-1038": 210,
+    "tour-2238": 210,
+    "bus-1441": 210,
+    "bus-2756": 210,
+    "birdflu-3056": 210
+   }
+  },
+  {
+   "name": "China",
+   "type": "thing",
+   "to": {
+    "helicopter-2101": 211,
+    "birdflu-3154": 211
+   }
+  },
+  {
+   "name": "Beausejour Stadium",
+   "type": "thing",
+   "to": {
+    "cricket-1783": 214,
+    "cricket-2808": 214
+   }
+  },
+  {
+   "name": "Gros Islet",
+   "type": "thing",
+   "to": {
+    "cricket-1783": 215,
+    "cricket-2808": 215
+   }
+  },
+  {
+   "name": "Saint Lucia",
+   "type": "thing",
+   "to": {
+    "cricket-1783": 216,
+    "cricket-2808": 216
+   }
+  },
+  {
+   "name": "Sri Lanka",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 241,
+    "cricket-2808": 241,
+    "cricket-1413": 241,
+    "cricket-1390": 241
+   }
+  },
+  {
+   "name": "Bangladesh",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 242,
+    "cricket-1390": 242
+   }
+  },
+  {
+   "name": "Queen's Park Oval",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 243,
+    "cricket-1413": 243
+   }
+  },
+  {
+   "name": "Port of Spain",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 244,
+    "cricket-1413": 244
+   }
+  },
+  {
+   "name": "Trinidad and Tobago",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 245,
+    "cricket-1413": 245
+   }
+  },
+  {
+   "name": "Tamim Iqbal",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 258,
+    "cricket-1390": 258
+   }
+  },
+  {
+   "name": "Aftab Ahmed",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 259,
+    "cricket-1390": 259
+   }
+  },
+  {
+   "name": "Saqibul Hasan",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 260,
+    "cricket-1390": 260
+   }
+  },
+  {
+   "name": "Habibul Bashar",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 261,
+    "cricket-1390": 261
+   }
+  },
+  {
+   "name": "Mohammad Ashraful",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 262,
+    "cricket-1390": 262
+   }
+  },
+  {
+   "name": "Mushfiqur Rahim",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 263,
+    "cricket-1390": 263
+   }
+  },
+  {
+   "name": "Mohammad Rafique",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 264,
+    "cricket-1390": 264
+   }
+  },
+  {
+   "name": "Mashrafe Mortaza",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 265,
+    "cricket-1390": 265
+   }
+  },
+  {
+   "name": "Abdur Razzak",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 266,
+    "cricket-1390": 266
+   }
+  },
+  {
+   "name": "Syed Rasel",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 267,
+    "cricket-1390": 267
+   }
+  },
+  {
+   "name": "S J Davis",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 268,
+    "cricket-1413": 268
+   }
+  },
+  {
+   "name": "I L Howell",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 269,
+    "cricket-1413": 269
+   }
+  },
+  {
+   "name": "J J Crowe",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 270,
+    "cricket-2808": 270,
+    "cricket-1390": 270
+   }
+  },
+  {
+   "name": "Aleem Dar",
+   "type": "thing",
+   "to": {
+    "cricket-1721": 271,
+    "cricket-2808": 271,
+    "cricket-1413": 271
+   }
+  },
+  {
+   "name": "S A Bucknor",
+   "type": "thing",
+   "to": {
+    "cricket-1601": 277,
+    "cricket-2808": 277,
+    "cricket-1415": 277,
+    "cricket-1390": 277
+   }
+  },
+  {
+   "name": "India",
+   "type": "thing",
+   "to": {
+    "cricket-1413": 308,
+    "byelection-4937": 308,
+    "plane-1401": 308
+   }
+  },
+  {
+   "name": "Pilot",
+   "type": "thing",
+   "to": {
+    "helicopter-4918": 342,
+    "plane-1644": 343,
+    "plane-1401": 344,
+    "plane-2285": 345
+   }
+  },
+  {
+   "name": "Authorities",
+   "type": "thing",
+   "to": {
+    "helicopter-4918": 353,
+    "birdflu-4646": 354
+   }
+  },
+  {
+   "name": "British Soldier",
+   "type": "thing",
+   "to": {
+    "soldier-1392": 380,
+    "soldier-4318": 380,
+    "plane-1168": 380
+   }
+  },
+  {
+   "name": "Ministry of Defence",
+   "type": "thing",
+   "to": {
+    "soldier-1392": 381,
+    "soldier-1800": 381,
+    "soldier-3117": 381,
+    "soldier-2214": 381,
+    "soldier-3797": 381,
+    "soldier-4318": 381,
+    "soldier-4404": 381,
+    "birdflu-4648": 381
+   }
+  },
+  {
+   "name": "Southern Afghanistan",
+   "type": "thing",
+   "to": {
+    "soldier-1392": 386,
+    "soldier-1842": 386
+   }
+  },
+  {
+   "name": "Unnamed British Soldier",
+   "type": "thing",
+   "to": {
+    "soldier-1842": 387,
+    "soldier-2214": 388
+   }
+  },
+  {
+   "name": "Royal Military Police",
+   "type": "thing",
+   "to": {
+    "soldier-1842": 389,
+    "soldier-1985": 389
+   }
+  },
+  {
+   "name": "Helmand Province",
+   "type": "thing",
+   "to": {
+    "soldier-1842": 390,
+    "soldier-1800": 390,
+    "soldier-3117": 390,
+    "soldier-2214": 390,
+    "soldier-4318": 390,
+    "soldier-4404": 390
+   }
+  },
+  {
+   "name": "Explosion",
+   "type": "thing",
+   "to": {
+    "soldier-1842": 392,
+    "soldier-2214": 393
+   }
+  },
+  {
+   "name": "John Howard",
+   "type": "thing",
+   "to": {
+    "helicopter-3412": 409,
+    "train-1697": 409
+   }
+  },
+  {
+   "name": "Indonesia",
+   "type": "thing",
+   "to": {
+    "helicopter-3412": 410,
+    "birdflu-1445": 410,
+    "birdflu-3154": 410,
+    "plane-1260": 410
+   }
+  },
+  {
+   "name": "Scotland",
+   "type": "thing",
+   "to": {
+    "helicopter-3537": 427,
+    "byelection-1764": 427,
+    "byelection-1899": 427,
+    "train-3735": 427,
+    "birdflu-4648": 427
+   }
+  },
+  {
+   "name": "Des Browne",
+   "type": "thing",
+   "to": {
+    "soldier-3117": 444,
+    "soldier-3797": 444,
+    "plane-1168": 444
+   }
+  },
+  {
+   "name": "Sangin",
+   "type": "thing",
+   "to": {
+    "soldier-2214": 449,
+    "soldier-4404": 449
+   }
+  },
+  {
+   "name": "Taliban",
+   "type": "thing",
+   "to": {
+    "soldier-3556": 457,
+    "plane-1168": 457
+   }
+  },
+  {
+   "name": "Alberto Contador",
+   "type": "thing",
+   "to": {
+    "tour-1038": 467,
+    "tour-2238": 467,
+    "tour-2265": 467,
+    "tour-4927": 467,
+    "tour-4476": 467
+   }
+  },
+  {
+   "name": "Lance Armstrong",
+   "type": "thing",
+   "to": {
+    "tour-1038": 472,
+    "tour-2265": 472
+   }
+  },
+  {
+   "name": "Mark Cavendish",
+   "type": "thing",
+   "to": {
+    "tour-1038": 474,
+    "tour-4142": 474
+   }
+  },
+  {
+   "name": "Champs-Élysées",
+   "type": "thing",
+   "to": {
+    "tour-1038": 475,
+    "tour-2238": 475,
+    "tour-4927": 475
+   }
+  },
+  {
+   "name": "Paris",
+   "type": "thing",
+   "to": {
+    "tour-1038": 476,
+    "tour-1312": 476,
+    "tour-2238": 476
+   }
+  },
+  {
+   "name": "Points Classification",
+   "type": "thing",
+   "to": {
+    "tour-1038": 478,
+    "tour-4927": 478
+   }
+  },
+  {
+   "name": "King of the Mountains Classification",
+   "type": "thing",
+   "to": {
+    "tour-1038": 483,
+    "tour-4927": 483
+   }
+  },
+  {
+   "name": "Iraq",
+   "type": "thing",
+   "to": {
+    "soldier-3797": 490,
+    "soldier-1985": 490
+   }
+  },
+  {
+   "name": "International Security Assistance Force",
+   "type": "thing",
+   "to": {
+    "soldier-4318": 504,
+    "plane-1168": 504
+   }
+  },
+  {
+   "name": "Tour de France",
+   "type": "thing",
+   "to": {
+    "tour-1312": 514,
+    "tour-3112": 514,
+    "tour-2238": 514,
+    "tour-4476": 514
+   }
+  },
+  {
+   "name": "David Cameron",
+   "type": "thing",
+   "to": {
+    "tour-1312": 520,
+    "soldier-4404": 520,
+    "byelection-1764": 520,
+    "byelection-1899": 520,
+    "byelection-2965": 520,
+    "byelection-4937": 520
+   }
+  },
+  {
+   "name": "Germany",
+   "type": "thing",
+   "to": {
+    "tour-1312": 521,
+    "bus-1441": 521,
+    "birdflu-1992": 521,
+    "birdflu-3056": 521,
+    "plane-1644": 521
+   }
+  },
+  {
+   "name": "Colombia",
+   "type": "thing",
+   "to": {
+    "tour-1312": 522,
+    "tour-4927": 522
+   }
+  },
+  {
+   "name": "British Army",
+   "type": "thing",
+   "to": {
+    "soldier-4404": 536,
+    "soldier-1985": 536
+   }
+  },
+  {
+   "name": "Tony Blair",
+   "type": "thing",
+   "to": {
+    "soldier-4404": 537,
+    "plane-1168": 537
+   }
+  },
+  {
+   "name": "House of Commons",
+   "type": "thing",
+   "to": {
+    "soldier-4404": 538,
+    "plane-3592": 539
+   }
+  },
+  {
+   "name": "Conservative Party",
+   "type": "thing",
+   "to": {
+    "soldier-4404": 540,
+    "byelection-1692": 540,
+    "byelection-1764": 540,
+    "byelection-2965": 540,
+    "byelection-4937": 540
+   }
+  },
+  {
+   "name": "Astana Team",
+   "type": "thing",
+   "to": {
+    "tour-3112": 585,
+    "tour-4476": 585
+   }
+  },
+  {
+   "name": "Andreas Klöden",
+   "type": "thing",
+   "to": {
+    "tour-3112": 588,
+    "tour-4476": 588
+   }
+  },
+  {
+   "name": "Kazakhstan",
+   "type": "thing",
+   "to": {
+    "tour-3112": 596,
+    "tour-2265": 596
+   }
+  },
+  {
+   "name": "Spain",
+   "type": "thing",
+   "to": {
+    "tour-2238": 610,
+    "tour-2265": 610,
+    "tour-4927": 610
+   }
+  },
+  {
+   "name": "Cadel Evans",
+   "type": "thing",
+   "to": {
+    "tour-2238": 611,
+    "tour-2265": 611,
+    "tour-4927": 611,
+    "tour-4476": 611
+   }
+  },
+  {
+   "name": "Yellow Jersey",
+   "type": "thing",
+   "to": {
+    "tour-2238": 612,
+    "tour-4142": 612,
+    "tour-4927": 612
+   }
+  },
+  {
+   "name": "Michael Rasmussen",
+   "type": "thing",
+   "to": {
+    "tour-2238": 616,
+    "tour-4142": 616,
+    "tour-2265": 616,
+    "tour-4476": 616
+   }
+  },
+  {
+   "name": "Peloton",
+   "type": "thing",
+   "to": {
+    "tour-2238": 619,
+    "tour-2265": 619
+   }
+  },
+  {
+   "name": "2007 Tour de France",
+   "type": "thing",
+   "to": {
+    "tour-4142": 620,
+    "tour-2265": 620
+   }
+  },
+  {
+   "name": "Overall Lead",
+   "type": "thing",
+   "to": {
+    "tour-4142": 633,
+    "tour-4476": 633
+   }
+  },
+  {
+   "name": "Alexandre Vinokourov",
+   "type": "thing",
+   "to": {
+    "tour-2265": 635,
+    "tour-4476": 635
+   }
+  },
+  {
+   "name": "Denmark",
+   "type": "thing",
+   "to": {
+    "tour-2265": 637,
+    "birdflu-3056": 637
+   }
+  },
+  {
+   "name": "Col de Port",
+   "type": "thing",
+   "to": {
+    "tour-2265": 638,
+    "tour-4476": 638
+   }
+  },
+  {
+   "name": "Col de Portet d'Aspet",
+   "type": "thing",
+   "to": {
+    "tour-2265": 639,
+    "tour-4476": 639
+   }
+  },
+  {
+   "name": "Col de Menté",
+   "type": "thing",
+   "to": {
+    "tour-2265": 640,
+    "tour-4476": 640
+   }
+  },
+  {
+   "name": "Port de Balès",
+   "type": "thing",
+   "to": {
+    "tour-2265": 641,
+    "tour-4476": 641
+   }
+  },
+  {
+   "name": "Col de Peyresourde",
+   "type": "thing",
+   "to": {
+    "tour-2265": 642,
+    "tour-4476": 642
+   }
+  },
+  {
+   "name": "Loudenvielle",
+   "type": "thing",
+   "to": {
+    "tour-2265": 643,
+    "tour-4476": 643
+   }
+  },
+  {
+   "name": "Hincapie",
+   "type": "thing",
+   "to": {
+    "tour-2265": 645,
+    "tour-4476": 645
+   }
+  },
+  {
+   "name": "General Classification",
+   "type": "thing",
+   "to": {
+    "tour-2265": 647,
+    "tour-4927": 647
+   }
+  },
+  {
+   "name": "Yaroslav Popovych",
+   "type": "thing",
+   "to": {
+    "tour-4927": 658,
+    "tour-4476": 658
+   }
+  },
+  {
+   "name": "Italy",
+   "type": "thing",
+   "to": {
+    "tour-4927": 663,
+    "bus-2756": 663,
+    "birdflu-3056": 663
+   }
+  },
+  {
+   "name": "George Hincapie",
+   "type": "thing",
+   "to": {
+    "tour-4927": 666,
+    "tour-4476": 666
+   }
+  },
+  {
+   "name": "UK Independence Party",
+   "type": "thing",
+   "to": {
+    "byelection-1692": 673,
+    "byelection-2965": 673
+   }
+  },
+  {
+   "name": "Nigel Farage",
+   "type": "thing",
+   "to": {
+    "byelection-1692": 681,
+    "byelection-4937": 681,
+    "plane-2285": 681
+   }
+  },
+  {
+   "name": "Liberal Democrat Party",
+   "type": "thing",
+   "to": {
+    "byelection-1692": 682,
+    "byelection-1899": 682
+   }
+  },
+  {
+   "name": "Grant Shapps",
+   "type": "thing",
+   "to": {
+    "byelection-1692": 685,
+    "byelection-4937": 685
+   }
+  },
+  {
+   "name": "European Elections",
+   "type": "thing",
+   "to": {
+    "byelection-1692": 686,
+    "byelection-2965": 686
+   }
+  },
+  {
+   "name": "Britain",
+   "type": "thing",
+   "to": {
+    "byelection-1692": 689,
+    "birdflu-4646": 689,
+    "birdflu-3056": 689
+   }
+  },
+  {
+   "name": "Kevin Rudd",
+   "type": "thing",
+   "to": {
+    "byelection-2391": 700,
+    "plane-2440": 700
+   }
+  },
+  {
+   "name": "Victoria",
+   "type": "thing",
+   "to": {
+    "byelection-3165": 731,
+    "bus-4518": 731,
+    "train-1697": 731,
+    "plane-4692": 732
+   }
+  },
+  {
+   "name": "Scottish National Party",
+   "type": "thing",
+   "to": {
+    "byelection-1764": 749,
+    "byelection-1899": 749
+   }
+  },
+  {
+   "name": "John Mason",
+   "type": "thing",
+   "to": {
+    "byelection-1764": 750,
+    "byelection-1899": 750
+   }
+  },
+  {
+   "name": "Glasgow East By-Election",
+   "type": "thing",
+   "to": {
+    "byelection-1764": 751,
+    "byelection-1899": 751
+   }
+  },
+  {
+   "name": "Labour Party",
+   "type": "thing",
+   "to": {
+    "byelection-1764": 752,
+    "byelection-1899": 752,
+    "byelection-2965": 752,
+    "byelection-4937": 752
+   }
+  },
+  {
+   "name": "Margaret Curran",
+   "type": "thing",
+   "to": {
+    "byelection-1764": 759,
+    "byelection-1899": 759
+   }
+  },
+  {
+   "name": "Gordon Brown",
+   "type": "thing",
+   "to": {
+    "byelection-1764": 762,
+    "byelection-1899": 762,
+    "byelection-2965": 762
+   }
+  },
+  {
+   "name": "Alex Salmond",
+   "type": "thing",
+   "to": {
+    "byelection-1764": 765,
+    "byelection-1899": 765
+   }
+  },
+  {
+   "name": "Liberal Democrats",
+   "type": "thing",
+   "to": {
+    "byelection-1764": 766,
+    "byelection-2965": 766,
+    "byelection-4937": 766
+   }
+  },
+  {
+   "name": "Glasgow",
+   "type": "thing",
+   "to": {
+    "byelection-1764": 772,
+    "train-2154": 772,
+    "train-3735": 772,
+    "train-1698": 772,
+    "birdflu-4648": 772
+   }
+  },
+  {
+   "name": "Bus Driver",
+   "type": "thing",
+   "to": {
+    "bus-1441": 802,
+    "bus-2756": 803
+   }
+  },
+  {
+   "name": "Police",
+   "type": "thing",
+   "to": {
+    "bus-4524": 816,
+    "bus-2756": 816,
+    "bus-4518": 816,
+    "train-1697": 816
+   }
+  },
+  {
+   "name": "Ambulance",
+   "type": "thing",
+   "to": {
+    "bus-4524": 817,
+    "bus-4518": 817,
+    "train-1697": 817
+   }
+  },
+  {
+   "name": "Crash Victim",
+   "type": "thing",
+   "to": {
+    "bus-2756": 845,
+    "bus-4518": 846
+   }
+  },
+  {
+   "name": "Chris Huhne",
+   "type": "thing",
+   "to": {
+    "byelection-2965": 853,
+    "byelection-4937": 853
+   }
+  },
+  {
+   "name": "Bus",
+   "type": "thing",
+   "to": {
+    "bus-2871": 871,
+    "bus-4518": 872
+   }
+  },
+  {
+   "name": "H5N1 Virus",
+   "type": "thing",
+   "to": {
+    "birdflu-1445": 881,
+    "birdflu-1992": 881
+   }
+  },
+  {
+   "name": "Bird Flu",
+   "type": "thing",
+   "to": {
+    "birdflu-1445": 882,
+    "birdflu-4250": 882,
+    "birdflu-4646": 882,
+    "birdflu-3056": 882
+   }
+  },
+  {
+   "name": "Asia",
+   "type": "thing",
+   "to": {
+    "birdflu-1445": 883,
+    "birdflu-2916": 883,
+    "birdflu-3056": 883
+   }
+  },
+  {
+   "name": "Poultry",
+   "type": "thing",
+   "to": {
+    "birdflu-1445": 885,
+    "birdflu-4646": 885
+   }
+  },
+  {
+   "name": "Semi-Trailer",
+   "type": "thing",
+   "to": {
+    "bus-4518": 894,
+    "train-1697": 895
+   }
+  },
+  {
+   "name": "Melbourne",
+   "type": "thing",
+   "to": {
+    "bus-4518": 897,
+    "train-1697": 897
+   }
+  },
+  {
+   "name": "United Kingdom Independence Party (UKIP)",
+   "type": "thing",
+   "to": {
+    "byelection-4937": 907,
+    "plane-2285": 907
+   }
+  },
+  {
+   "name": "European Union",
+   "type": "thing",
+   "to": {
+    "byelection-4937": 918,
+    "birdflu-3056": 918,
+    "birdflu-4648": 918
+   }
+  },
+  {
+   "name": "Turkey",
+   "type": "thing",
+   "to": {
+    "byelection-4937": 919,
+    "birdflu-3154": 919,
+    "birdflu-4646": 919
+   }
+  },
+  {
+   "name": "Wild Birds",
+   "type": "thing",
+   "to": {
+    "birdflu-1992": 929,
+    "birdflu-3056": 929,
+    "birdflu-4648": 929
+   }
+  },
+  {
+   "name": "Mute Swan",
+   "type": "thing",
+   "to": {
+    "birdflu-2941": 945,
+    "birdflu-4648": 945
+   }
+  },
+  {
+   "name": "H5N1",
+   "type": "thing",
+   "to": {
+    "birdflu-2916": 951,
+    "birdflu-4250": 951,
+    "birdflu-4646": 951
+   }
+  },
+  {
+   "name": "Europe",
+   "type": "thing",
+   "to": {
+    "birdflu-2916": 971,
+    "birdflu-4646": 971,
+    "birdflu-3056": 971
+   }
+  },
+  {
+   "name": "British Citizens",
+   "type": "thing",
+   "to": {
+    "bus-3040": 988,
+    "plane-4743": 988
+   }
+  },
+  {
+   "name": "Ambulances",
+   "type": "thing",
+   "to": {
+    "bus-3040": 1001,
+    "train-1698": 1001
+   }
+  },
+  {
+   "name": "Fife",
+   "type": "thing",
+   "to": {
+    "birdflu-4250": 1014,
+    "birdflu-4648": 1014
+   }
+  },
+  {
+   "name": "Network Rail",
+   "type": "thing",
+   "to": {
+    "train-2154": 1018,
+    "train-1698": 1018
+   }
+  },
+  {
+   "name": "Cumbria",
+   "type": "thing",
+   "to": {
+    "train-2154": 1020,
+    "train-1698": 1020
+   }
+  },
+  {
+   "name": "Rail Accident Investigation Branch",
+   "type": "thing",
+   "to": {
+    "train-2154": 1022,
+    "train-1698": 1022
+   }
+  },
+  {
+   "name": "British Transport Police",
+   "type": "thing",
+   "to": {
+    "train-2154": 1025,
+    "train-3735": 1025,
+    "train-3842": 1025,
+    "train-1698": 1025
+   }
+  },
+  {
+   "name": "Preston",
+   "type": "thing",
+   "to": {
+    "train-2154": 1027,
+    "train-1698": 1027
+   }
+  },
+  {
+   "name": "Train Derailment",
+   "type": "thing",
+   "to": {
+    "train-3735": 1030,
+    "train-4375": 1031
+   }
+  },
+  {
+   "name": "Hospital",
+   "type": "thing",
+   "to": {
+    "train-3735": 1041,
+    "train-3842": 1042
+   }
+  },
+  {
+   "name": "Mutation",
+   "type": "thing",
+   "to": {
+    "birdflu-3154": 1044,
+    "birdflu-4646": 1044
+   }
+  },
+  {
+   "name": "World Health Organization",
+   "type": "thing",
+   "to": {
+    "birdflu-3154": 1047,
+    "birdflu-4646": 1047,
+    "birdflu-3056": 1047,
+    "birdflu-4648": 1047
+   }
+  },
+  {
+   "name": "Pandemic",
+   "type": "thing",
+   "to": {
+    "birdflu-3056": 1107,
+    "birdflu-4648": 1107
+   }
+  },
+  {
+   "name": "Crash Investigation",
+   "type": "thing",
+   "to": {
+    "train-1697": 1215,
+    "plane-2285": 1216
+   }
+  },
+  {
+   "name": "Helicopters",
+   "type": "thing",
+   "to": {
+    "train-1697": 1222,
+    "plane-1168": 1222
+   }
+  },
+  {
+   "name": "Firefighters",
+   "type": "thing",
+   "to": {
+    "plane-1260": 1296,
+    "plane-2313": 1297
+   }
+  }
+ ],
+ "joined": [
+  [
+   {
+    "name": "Super 8 Phase",
+    "documents": [
+     "cricket-1909"
+    ]
+   },
+   {
+    "name": "Super 8 phase",
+    "documents": [
+     "cricket-1415"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "Champs-Élysées",
+    "documents": [
+     "tour-1038",
+     "tour-2238",
+     "tour-4927"
+    ]
+   },
+   {
+    "name": "Champs Élysées",
+    "documents": [
+     "tour-1312"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "British Forces",
+    "documents": [
+     "soldier-3797"
+    ]
+   },
+   {
+    "name": "British forces",
+    "documents": [
+     "soldier-1985"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "The Netherlands",
+    "documents": [
+     "bus-1441"
+    ]
+   },
+   {
+    "name": "Netherlands",
+    "documents": [
+     "birdflu-4250"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "World Health Organization",
+    "documents": [
+     "birdflu-3154",
+     "birdflu-3056",
+     "birdflu-4648",
+     "birdflu-4646"
+    ]
+   },
+   {
+    "name": "WHO",
+    "documents": [
+     "birdflu-3056"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "Royal Canadian Mounted Police",
+    "documents": [
+     "plane-4692"
+    ]
+   },
+   {
+    "name": "RCMP",
+    "documents": [
+     "plane-3592"
+    ]
+   }
+  ]
+ ],
+ "fixes": {
+  "clear": {
+   "join": 6,
+   "split": 17
+  },
+  "waiting": {
+   "split": 26,
+   "join": 2
+  },
+  "cannot": {},
+  "left": {}
+ },
+ "unchanged": true,
+ "cost": {
+  "comparisons": 496,
+  "tokens": 1092545
+ }
+}

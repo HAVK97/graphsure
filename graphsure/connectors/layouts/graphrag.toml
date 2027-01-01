@@ -1,0 +1,27 @@
+# The output folder of Microsoft GraphRAG.
+[things]
+file = "entities.parquet"
+id = "id"
+name = "title"
+type = "type"
+texts = "text_unit_ids"
+
+[links]
+file = "relationships.parquet"
+id = "id"
+thing = "source"
+link = "description"
+other = "target"
+texts = "text_unit_ids"
+
+[texts]
+file = "text_units.parquet"
+id = "id"
+source = "document_id"
+text = "text"
+
+[documents]
+file = "documents.parquet"
+id = "id"
+name = "title"
+text = "text"

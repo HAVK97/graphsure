@@ -1,0 +1,224 @@
+{
+ "mixed": {
+  "Event/fire": {
+   "doc-004.txt": "doc-004.txt",
+   "doc-006.txt": "doc-006.txt",
+   "doc-009.txt": "doc-009.txt"
+  },
+  "Event/gale force winds": {
+   "doc-014.txt": "doc-014.txt",
+   "doc-017.txt": "doc-017.txt"
+  },
+  "Event/house fire": {
+   "doc-008.txt": "doc-008.txt",
+   "doc-136.txt": "doc-136.txt"
+  },
+  "Event/injuries": {
+   "doc-010.txt": "doc-010.txt",
+   "doc-019.txt": "doc-019.txt"
+  },
+  "Event/power outages": {
+   "doc-012.txt": "doc-012.txt",
+   "doc-014.txt": "doc-014.txt"
+  },
+  "Event/press conference": {
+   "doc-086.txt": "doc-086.txt",
+   "doc-117.txt": "doc-117.txt",
+   "doc-137.txt": "doc-137.txt"
+  },
+  "Event/sentencing": {
+   "doc-071.txt": "doc-071.txt",
+   "doc-102.txt": "doc-102.txt"
+  },
+  "Event/the fire": {
+   "doc-000.txt": "doc-000.txt",
+   "doc-003.txt": "doc-003.txt",
+   "doc-005.txt": "doc-005.txt",
+   "doc-007.txt": "doc-007.txt",
+   "doc-011.txt": "doc-011.txt"
+  },
+  "Event/the inquest": {
+   "doc-044.txt": "doc-044.txt",
+   "doc-045.txt": "doc-045.txt"
+  },
+  "Event/the investigation": {
+   "doc-039.txt": "doc-039.txt",
+   "doc-041.txt": "doc-041.txt",
+   "doc-114.txt": "doc-114.txt",
+   "doc-161.txt": "doc-161.txt"
+  },
+  "Event/the shooting": {
+   "doc-041.txt": "doc-041.txt",
+   "doc-042.txt": "doc-042.txt",
+   "doc-045.txt": "doc-045.txt"
+  },
+  "Person/Firefighters": {
+   "doc-011.txt": "doc-011.txt",
+   "doc-136.txt": "doc-136.txt"
+  },
+  "Person/MPs": {
+   "doc-083.txt": "doc-083.txt",
+   "doc-119.txt": "doc-119.txt"
+  },
+  "Person/Paul Robinson": {
+   "doc-075.txt": "doc-075.txt",
+   "doc-104.txt": "doc-104.txt"
+  },
+  "Person/firefighters": {
+   "doc-003.txt": "doc-003.txt",
+   "doc-005.txt": "doc-005.txt",
+   "doc-006.txt": "doc-006.txt",
+   "doc-015.txt": "doc-015.txt"
+  },
+  "Person/his wife": {
+   "doc-014.txt": "doc-014.txt",
+   "doc-017.txt": "doc-017.txt"
+  },
+  "Person/residents": {
+   "doc-001.txt": "doc-001.txt",
+   "doc-015.txt": "doc-015.txt"
+  },
+  "Thing/firearm": {
+   "doc-043.txt": "doc-043.txt",
+   "doc-046.txt": "doc-046.txt"
+  },
+  "Thing/the constitution": {
+   "doc-092.txt": "doc-092.txt",
+   "doc-149.txt": "doc-149.txt"
+  },
+  "Thing/tree": {
+   "doc-017.txt": "doc-017.txt",
+   "doc-065.txt": "doc-065.txt"
+  },
+  "Organisation/Liberal Party": {
+   "doc-086.txt": "doc-086.txt",
+   "doc-098.txt": "doc-098.txt"
+  },
+  "Organisation/Police": {
+   "doc-005.txt": "doc-005.txt",
+   "doc-018.txt": "doc-018.txt",
+   "doc-042.txt": "doc-042.txt",
+   "doc-048.txt": "doc-048.txt",
+   "doc-108.txt": "doc-108.txt",
+   "doc-154.txt": "doc-154.txt"
+  },
+  "Organisation/police": {
+   "doc-008.txt": "doc-008.txt",
+   "doc-028.txt": "doc-028.txt",
+   "doc-049.txt": "doc-049.txt",
+   "doc-106.txt": "doc-106.txt",
+   "doc-114.txt": "doc-114.txt",
+   "doc-165.txt": "doc-165.txt",
+   "doc-169.txt": "doc-169.txt"
+  },
+  "Organisation/local authorities": {
+   "doc-021.txt": "doc-021.txt",
+   "doc-123.txt": "doc-123.txt"
+  },
+  "Organisation/the government": {
+   "doc-054.txt": "doc-054.txt",
+   "doc-084.txt": "doc-084.txt"
+  },
+  "Organisation/Scotland": {
+   "doc-110.txt": "doc-110.txt",
+   "doc-126.txt": "doc-126.txt"
+  },
+  "Organisation/Brazil": {
+   "doc-073.txt": "doc-073.txt",
+   "doc-130.txt": "doc-130.txt"
+  },
+  "Organisation/Australia": {
+   "doc-078.txt": "doc-078.txt",
+   "doc-130.txt": "doc-130.txt",
+   "doc-167.txt": "doc-167.txt"
+  },
+  "Place/Windsor": {
+   "doc-000.txt": "doc-000.txt",
+   "doc-158.txt": "doc-158.txt"
+  },
+  "Place/a hospital": {
+   "doc-041.txt": "doc-041.txt",
+   "doc-045.txt": "doc-045.txt",
+   "doc-133.txt": "doc-133.txt"
+  },
+  "Place/hospital": {
+   "doc-008.txt": "doc-008.txt",
+   "doc-037.txt": "doc-037.txt",
+   "doc-046.txt": "doc-046.txt",
+   "doc-124.txt": "doc-124.txt",
+   "doc-156.txt": "doc-156.txt",
+   "doc-161.txt": "doc-161.txt"
+  },
+  "Place/the house": {
+   "doc-008.txt": "doc-008.txt",
+   "doc-136.txt": "doc-136.txt"
+  },
+  "Place/Washington": {
+   "doc-013.txt": "doc-013.txt",
+   "doc-020.txt": "doc-020.txt",
+   "doc-118.txt": "doc-020.txt"
+  }
+ },
+ "two_names": {
+  "Organisation/Labour": "Labour Party",
+  "Organisation/Labour party": "Labour Party",
+  "Organisation/Independent Police Complaints Commission (IPCC)": "Independent Police Complaints Commission",
+  "Organisation/EU": "European Union (EU)",
+  "Organisation/British foreign office": "British Foreign Office",
+  "Organisation/Foreign Office": "British Foreign Office",
+  "Organisation/the British Foreign Office": "British Foreign Office",
+  "Organisation/the British government": "British government",
+  "Organisation/UK government": "British government",
+  "Organisation/the BBC": "BBC",
+  "Organisation/The Associated Press": "Associated Press",
+  "Organisation/Australian Associated Press (AAP)": "Australian Associated Press",
+  "Organisation/Australian Football League (AFL)": "Australian Football League",
+  "Organisation/Australian Bureau of Meteorology (BOM)": "Australian Bureau of Meteorology",
+  "Organisation/Bureau of Meteorology": "Australian Bureau of Meteorology",
+  "Organisation/al Qaeda": "Al Qaeda",
+  "Organisation/al-Qaeda": "Al Qaeda",
+  "Organisation/Canadian Broadcasting Corporation (CBC)": "CBC",
+  "Organisation/British Food Standards Agency (FSA)": "Food Standards Agency",
+  "Organisation/the Iraqi government": "Iraqi government",
+  "Organisation/Islamic Shia Resistance in Iraq": "Islamic Shia Resistance",
+  "Organisation/Melbourne Victory FC": "Melbourne Victory",
+  "Organisation/Merseyside police": "Merseyside Police",
+  "Organisation/Metropolitan Police Service": "Metropolitan Police",
+  "Organisation/UK Ministry of Defence (MoD)": "Ministry of Defence",
+  "Organisation/New South Wales Police Force": "New South Wales Police",
+  "Organisation/New South Wales police": "New South Wales Police",
+  "Organisation/NSW Police": "New South Wales Police",
+  "Organisation/NSW Police service": "New South Wales Police",
+  "Organisation/Rural Fire Service": "NSW Rural Fire Service",
+  "Organisation/State Emergency Service": "NSW State Emergency Service",
+  "Organisation/RESPECT The Unity Coalition party": "RESPECT",
+  "Organisation/the Greens": "Greens party",
+  "Organisation/Labor": "Australian Labor Party",
+  "Organisation/Bolton": "Bolton Wanderers F.C.",
+  "Organisation/Parliament": "British Parliament",
+  "Organisation/International community": "international community",
+  "Person/George Bush": "George W. Bush",
+  "Person/Prime Minister John Howard": "John Howard",
+  "Person/Transport Minister John Watkins": "John Watkins",
+  "Person/NSW Premier Morris Iemma": "Morris Iemma",
+  "Place/Edmonton, Alberta": "Edmonton",
+  "Place/England, UK": "England",
+  "Place/London, England": "London",
+  "Place/Gaza": "Gaza Strip",
+  "Place/the Gaza Strip": "Gaza Strip",
+  "Place/Sydney, Australia": "Sydney",
+  "Place/Toronto, Ontario": "Toronto",
+  "Place/Hamilton, Ontario": "Hamilton",
+  "Place/the Central Coast": "Central Coast",
+  "Place/The United Kingdom": "United Kingdom",
+  "Place/the United Kingdom": "United Kingdom",
+  "Place/United Kingdom (UK)": "United Kingdom",
+  "Place/UK": "United Kingdom",
+  "Place/the UK": "United Kingdom",
+  "Place/Britain": "United Kingdom",
+  "Place/Great Britain": "United Kingdom",
+  "Place/The United States": "United States",
+  "Place/the United States": "United States",
+  "Place/Finance Ministry compound": "Ministry of Finance"
+ }
+}

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph dashboard</title>
+<link rel="icon" href="data:,">
+<style nonce="NONCE">
+:root {
+  color-scheme: light dark;
+  --back: light-dark(#fff, #11171d); --ink: light-dark(#111820, #e8edf1); --soft: light-dark(#51606e, #a3b1bd);
+  --line: light-dark(#d3d9df, #323e49); --edge: light-dark(#8a96a3, #647585); --quiet: light-dark(#f1f3f5, #1b242c);
+  --head: light-dark(#12355b, #0d2440); --act: light-dark(#12355b, #9cc4f2); --on-act: light-dark(#fff, #0c1c2e);
+  --link: light-dark(#1a56a0, #8fbdf0); --note: light-dark(#dfeaf7, #1a2e45); --mark: light-dark(#ffe08a, #6d5710);
+  --focus: light-dark(#b87400, #ffc845);
+  --clear: light-dark(#2f6db5, #4f8fd6); --mixed: light-dark(#c8371f, #cf4a30);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--back); color: var(--ink);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wide { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+header { background: var(--head); color: #fff; }
+header .wide { padding-top: 22px; display: grid; gap: 18px; }
+.top { display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; align-items: center; }
+.top > div { min-width: 0; }
+.name { font-size: 22px; font-weight: 700; }
+.where { color: #cfdcea; overflow-wrap: anywhere; }
+button { font: inherit; font-weight: 600; min-height: 44px; padding: 0 20px; border-radius: 6px; border: 1px solid var(--edge);
+  background: var(--back); color: var(--ink); cursor: pointer; }
+button:hover { filter: brightness(.94); }
+button:disabled { opacity: .45; cursor: default; }
+button.main { background: var(--act); border-color: var(--act); color: var(--on-act); }
+button.link { border: 0; background: none; padding: 0 4px; color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+header :focus-visible { outline-color: #ffc845; }
+#live { display: flex; align-items: center; gap: 10px; background: transparent; border-color: #6f8bab; color: #fff; font-weight: 400; padding: 0 16px; }
+#live i { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #5fd39b; }
+#live.away i { background: #ff8a70; }
+#live.wait i { background: #ffc845; }
+#how { background: #0c2745; border-radius: 6px; padding: 16px 20px; max-width: 76ch; margin: 0; }
+nav { display: flex; flex-wrap: wrap; gap: 0 4px; margin-left: -14px; }
+nav button { min-height: 48px; padding: 0 14px; border: 0; border-bottom: 4px solid transparent; border-radius: 0; background: transparent; color: #fff;
+  display: flex; align-items: center; gap: 8px; }
+nav button[aria-current=page] { border-bottom-color: #ffc845; }
+nav span { background: #fff; color: #12355b; border-radius: 10px; font-size: 13px; line-height: 20px; padding: 0 8px; }
+main { flex: 1; padding-top: 40px !important; padding-bottom: 56px !important; }
+main > section { display: grid; gap: 40px; }
+main > section > div:empty { display: none; }
+main > section > *, .stack > * { min-width: 0; }
+.stack { display: grid; gap: 24px; }
+h1 { margin: 0; font-size: clamp(27px, 5vw, 34px); line-height: 1.15; letter-spacing: -.01em; text-wrap: balance; overflow-wrap: anywhere; }
+h1:focus { outline: none; }
+h2 { margin: 0; font-size: 21px; line-height: 1.3; }
+p { margin: 0; }
+.lead { margin-top: 8px; font-size: 18px; color: var(--soft); max-width: 68ch; }
+.soft { color: var(--soft); }
+.problem { background: var(--quiet); border-left: 4px solid var(--mixed); border-radius: 6px; padding: 14px 18px; margin-bottom: 28px; overflow-wrap: anywhere; }
+.note, .ask { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; border-radius: 8px; padding: 20px 24px; }
+.note { background: var(--note); }
+.ask { border: 1px solid var(--line); }
+.note > div:first-child, .ask > div { flex: 1 1 380px; min-width: 0; }
+.note strong, .ask strong { display: block; font-size: 18px; }
+.ask p { margin-top: 6px; }
+.ask > .limit { flex: 0 1 300px; display: grid; gap: 8px; }
+.limit input { font: inherit; min-height: 44px; width: 100%; padding: 0 12px; border: 1px solid var(--edge); border-radius: 6px; background: var(--back); color: var(--ink); }
+.track { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.track i { display: block; height: 100%; background: var(--clear); }
+.note .track { flex: 1 1 100%; }
+.found { display: grid; gap: 28px; margin: 0; padding: 0; list-style: none; }
+.found h2 { margin-bottom: 10px; overflow-wrap: anywhere; }
+.found .quote { font-size: 17px; }
+.message { border: 1px solid var(--line); border-radius: 8px; padding: 24px; display: grid; gap: 16px; }
+.message pre { margin: 0; font: inherit; font-size: 15px; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--quiet); border-radius: 6px; padding: 16px 18px; }
+.message p { max-width: 72ch; }
+.area { border-bottom: 1px solid var(--line); padding: 18px 0; }
+.area > div:first-child { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; }
+.area b { flex: 0 0 72px; font-size: 30px; line-height: 1; }
+.area .what { flex: 1 1 300px; min-width: 0; overflow-wrap: anywhere; }
+.area .what strong { display: block; font-size: 17px; }
+.chip { flex: none; font-size: 15px; font-weight: 600; padding: 4px 12px; border-radius: 4px; background: light-dark(#e8ecf1, #2b3742); color: light-dark(#3a4754, #cdd7e0); }
+.chip.needs { background: light-dark(#fbe0da, #54231a); color: light-dark(#7d1c0c, #ffd3c9); }
+.chip.not { background: light-dark(#e3e0ee, #352e50); color: light-dark(#3f3266, #dcd4f5); }
+.show { flex: 0 0 84px; }
+.show button { width: 84px; padding: 0; }
+.items { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px 32px; padding: 18px 0 8px; overflow-wrap: anywhere; }
+.items p { font-size: 15px; margin-top: 6px; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px 48px; }
+.pair p { margin-top: 6px; }
+.sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 16px; }
+.side { border: 1px solid var(--line); border-radius: 8px; padding: 20px; display: flex; gap: 14px; min-width: 0; }
+.side.out { background: var(--quiet); }
+.side input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--act); cursor: pointer; }
+.side > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; overflow-wrap: anywhere; }
+.quote { font-size: 18px; }
+label.quote { cursor: pointer; }
+mark { background: var(--mark); color: inherit; padding: 0 2px; border-radius: 2px; }
+.from { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; }
+.from, .small { font-size: 15px; color: var(--soft); }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; border-bottom: 1px solid var(--line); padding: 10px 0; overflow-wrap: anywhere; }
+.row > div { flex: 1 1 320px; min-width: 0; }
+.row strong { display: block; }
+.row time { flex: 0 0 150px; color: var(--soft); }
+footer { border-top: 1px solid var(--line); font-size: 15px; color: var(--soft); }
+footer .wide { padding-top: 18px; padding-bottom: 28px; }
+@media (max-width: 560px) { .wide { padding: 0 16px; } .area b { flex-basis: 56px; } .buttons button { flex: 1 1 100%; } }
+</style>
+</head>
+<body>
+<header><div class="wide">
+  <div class="top">
+    <div><div class="name" id="name">Your graph</div><div class="where" id="where"></div></div>
+    <button type="button" id="live" class="wait" aria-expanded="false" aria-controls="how"><i aria-hidden="true"></i><span id="status" aria-live="polite">Opening</span></button>
+  </div>
+  <p id="how" hidden></p>
+  <nav aria-label="Dashboard" id="tabs"></nav>
+</div></header>
+<main class="wide">
+  <p class="problem" id="problem" role="alert" hidden></p>
+  <p id="reading" role="status" class="lead">Reading your graph. A big one can take a minute.</p>
+  <section id="health" hidden>
+    <div id="paused" role="status"></div>
+    <div id="counts" class="stack"></div>
+    <div id="check" role="status"></div>
+    <div id="ask"></div>
+    <div><h2>The five trust areas</h2><div id="areas"></div></div>
+    <div class="pair" id="about"></div>
+    <div id="auto"></div>
+  </section>
+  <section id="questions" hidden>
+    <div id="question" class="stack"></div>
+    <div id="answers"></div>
+  </section>
+  <section id="fixes" hidden>
+    <div id="fixing" class="stack"></div>
+    <div id="next"></div>
+    <div id="ready"></div>
+    <div id="others" class="stack"></div>
+    <div id="copies"></div>
+    <div id="later"></div>
+  </section>
+  <section id="history" hidden>
+    <div><h1 tabindex="-1">What changed, when and why</h1><p class="lead">Newest first.</p></div>
+    <div id="log"></div>
+  </section>
+</main>
+<footer><div class="wide">This page runs on your own computer. It quotes your documents, so share it only with people who may read them.</div></footer>
+<script nonce="NONCE">
+"use strict";
+const $ = id => document.getElementById(id);
+const TABS = [["health", "Health"], ["questions", "Questions"], ["fixes", "Fixes"], ["history", "History"]];
+const open = new Set();
+let state = null, view = "health", busy = false, gone = false, lost = false, said = "", drawn = {}, sent = 0;
+
+function el(tag, inside, props) {
+  const e = document.createElement(tag);
+  for (const [key, value] of Object.entries(props || {}))
+    key === "class" ? e.className = value : key === "press" ? e.addEventListener("click", value) : e.setAttribute(key, value);
+  e.append(...[inside == null ? [] : inside].flat());
+  return e;
+}
+// `key` lets the page give the focus back after it is drawn again.
+const button = (text, press, key, props) => el("button", text, {type: "button", press, "data-key": key, ...props});
+const number = n => n.toLocaleString("en-GB");
+const plural = (n, word) => number(n) + " " + word + (n === 1 ? "" : "s");
+const when = at => new Date(at).toLocaleString("en-GB", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"});
+
+// Draw a part of the page only when what it shows has changed, so nothing moves under a person's hands.
+function draw(id, shows, make) {
+  const now = JSON.stringify(shows === undefined ? null : shows);
+  if (drawn[id] === now) return;
+  drawn[id] = now;
+  const had = $(id).contains(document.activeElement) && document.activeElement.dataset.key;
+  $(id).replaceChildren(...[make()].flat().filter(Boolean));
+  if (had) [...$(id).querySelectorAll("[data-key]")].find(e => e.dataset.key === had)?.focus();
+}
+// The document's words, with the name marked. Always set as text, never as HTML.
+function marked(into, text, name) {
+  into.textContent = "";
+  const find = name.trim().split(/\s+/).map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+");
+  const look = new RegExp(find, "i");
+  let rest = text, at;
+  while (find && (at = rest.search(look)) >= 0) {
+    const hit = rest.match(look)[0];
+    into.append(rest.slice(0, at), el("mark", hit));
+    rest = rest.slice(at + hit.length);
+  }
+  into.append(rest);
+}
+
+async function follow() {
+  if (!busy && !gone) {
+    const before = sent;  // a reply to a question asked before an answer was given would bring the old question back
+    try {
+      const reply = await fetch("state" + (state ? "?since=" + state.version : ""));
+      if (!reply.ok) throw new Error(await reply.text());
+      const now = await reply.json();
+      if (!busy && sent === before) { lost = false; if ("name" in now) state = now; show(); }
+    } catch (error) { lost = true; show(); }
+  }
+  setTimeout(follow, 1500);
+}
+async function send(what, body) {
+  if (busy) return false;
+  busy = true;
+  sent++;
+  said = "";
+  try {
+    const reply = await fetch(what, {method: "POST", body: JSON.stringify(body || {})});
+    if (!reply.ok) throw new Error(await reply.text());
+    state = await reply.json();
+    return true;
+  } catch (error) {
+    if (error instanceof TypeError) lost = true; else said = error.message;
+    return false;
+  } finally { busy = false; show(); }
+}
+function go(to) { view = to; show(); top_(); }
+function top_() {
+  scrollTo(0, 0);
+  document.querySelector("main > section:not([hidden]) h1")?.focus({preventScroll: true});
+}
+
+function show() {
+  const s = state, ready = Boolean(s && s.ready);
+  $("problem").textContent = lost ? "This page has lost touch with the program behind it, so it may be out of date. Your answers are saved. Start the dashboard again to carry on."
+    : said || (s && s.problem ? "The graph can’t be read right now" + (ready ? ", so this is how it was before" : "") + ". " + s.problem : "");
+  $("problem").hidden = !$("problem").textContent;
+  const status = lost ? "Not connected" : s ? s.status : "Opening";
+  if ($("status").textContent !== status) $("status").textContent = status;
+  $("live").className = lost || s && s.problem ? "away" : !ready || s.locked ? "wait" : "";
+  $("reading").hidden = ready || lost || Boolean(s && s.problem);
+  if (s) {
+    $("name").textContent = s.name;
+    $("where").textContent = [s.address, s.files].filter(Boolean).join(", ");
+    $("how").textContent = s.how;
+  }
+  for (const [id] of TABS) $(id).hidden = !ready || view !== id;
+  const left = ready ? s.sitting.question ? s.sitting.total - s.sitting.number + 1 : 0 : 0;
+  const badge = {questions: left, fixes: ready && s.fixes ? s.fixes.new : 0};
+  if (view === "fixes" && ready && !s.fixes) { view = "health"; return show(); }
+  draw("tabs", [view, badge, ready && Boolean(s.fixes)], () => TABS.filter(([id]) => id !== "fixes" || ready && s.fixes).map(([id, name]) =>
+    button([name, badge[id] ? el("span", number(badge[id])) : ""], () => go(id), id, {"aria-current": view === id ? "page" : "false"})));
+  if (!ready) return;
+  draw("check", [s.check], () => check(s.check));
+  $("check").hidden = !s.check;
+  draw("paused", s.paused, () => s.paused ? el("div", el("div", [el("strong", s.paused.title), el("p", s.paused.do), el("p", s.paused.why, {class: "soft"})]), {class: "ask"}) : []);
+  draw("auto", s.auto, () => automatic(s.auto));
+  draw("counts", [s.headline, s.lead, s.found, s.fixes && s.fixes.counts && [s.fixes.new, s.fixes.exists]], () => counts(s));
+  draw("ask", [s.waiting, s.locked, Boolean(s.found)], () => ask(s));
+  $("ask").hidden = !s.waiting;
+  draw("areas", [s.areas, [...open]], () => s.areas.map(area));
+  draw("about", [s.since, s.sure, s.sorted, s.things], () => [el("div", [el("h2", "Since last time"), el("p", s.since), s.sorted ? el("p", "The graph holds " + plural(s.things, "thing") + ". Each carries a trust label that an AI can read: " + s.sorted) : ""]), el("div", [el("h2", "How sure is it?"), el("p", s.sure)])]);
+  draw("question", [s.sitting.question, s.sitting.number, s.sitting.total, s.locked, s.waiting, s.sitting.answered.some(a => a.now)], () => question(s));
+  draw("answers", [s.sitting.answered, s.locked], () => answers(s));
+  if (s.fixes) {
+    draw("fixing", [s.fixes, s.locked], () => fixing(s));
+    draw("ready", [s.fixes.clear, s.fixes.working], () => s.fixes.clear?.length ? [el("h2", "Ready"), ...s.fixes.clear.map(x => fix(x, x.approved ? "Undo" : "Leave this one", "leave", s.fixes)), more(s.fixes, "clear")] : []);
+    draw("others", [s.fixes.cannot, s.fixes.left, s.waiting, s.fixes.working], () => others(s));
+    draw("copies", [s.fixes.copies, s.fixes.working], () => copies(s.fixes));
+  }
+  const message = s.fixes && s.fixes.message, made = message && s.fixes.exists;
+  draw("next", [made && message], () => made ? agent("Next: use the copy in your app", message) : []);
+  draw("later", [!made && message, s.fixes && s.fixes.counts && s.fixes.counts.clear], () => message && !made
+    ? agent(s.fixes.counts.clear ? "Would you rather your coding agent did it?" : "Next: stop mix-ups before they are saved", message) : []);
+  draw("log", [s.history, s.locked], () => s.history.length ? s.history.map(row) : el("p", "Nothing has happened yet."));
+}
+
+function check(c) {
+  if (!c) return [];
+  if (c.running) return el("div", [el("div", [el("strong", "Checking" + (c.new ? " " + plural(c.new, "new thing") : "")), el("p", c.sends || "You can leave this page open and come back.")]),
+    el("div", bar(c.progress), {class: "track", role: "progressbar", "aria-label": "Checking", "aria-valuenow": c.progress})], {class: "note"});
+  const words = [el("strong", c.new ? plural(c.new, "thing") + (c.new === 1 ? " hasn’t" : " haven’t") + " been checked" : "Some documents changed and can be checked again")];
+  if (c.problem) words.push(el("p", c.problem));
+  if (c.sends) words.push(el("p", c.sends)); else if (c.planning) words.push(el("p", "Working out what a check would cost. Nothing is sent while it does."));
+  if (c.why_not) words.push(el("p", c.why_not));
+  const press = c.code && !c.why_not && button(c.new ? "Check them" : "Check again", () => send("check", {code: c.code}), "check", {class: "main"});
+  return el("div", [el("div", words), press ? el("div", press) : ""], {class: "note"});
+}
+async function choose(what) {
+  if (!await send("automatic", what)) $("problem").scrollIntoView({block: "center"});  // the choice is far below it
+}
+function automatic(a) {
+  if (!a) return [];
+  const words = el("div", [el("strong", a.title), el("p", a.why, {class: "soft"})]);
+  if (!("on" in a)) return el("div", words, {class: "ask"});
+  const off = a.on ? button("Ask me first", () => choose({on: false}), "off") : "";
+  if (!a.unit) return el("div", [words, a.on ? off : button("Check automatically", () => choose({on: true}), "on")], {class: "ask"});
+  const dollars = a.unit === "$";
+  const limit = el("input", null, {id: "limit", type: "number", min: "0", step: dollars ? "0.01" : "1", value: dollars ? a.limit.toFixed(2) : a.limit, "data-key": "limit"});
+  return el("div", [words, el("div", [
+    el("label", "Most to spend in any 30 days, in " + (dollars ? "dollars" : "tokens"), {for: "limit"}),
+    limit, el("div", [button(a.on ? "Save the limit" : "Check automatically", () => choose({on: true, limit: limit.value}), "on"), off], {class: "buttons"})],
+    {class: "limit"})], {class: "ask"});
+}
+function bar(percent) { const i = el("i"); i.style.width = percent + "%"; return i; }
+function counts(s) {
+  const f = s.fixes, items = s.found ? s.found.items : [];
+  const total = s.found && s.areas.find(a => a.key === s.found.kind).count;
+  const word = !f || !f.counts ? "Go to the fixes" : f.new ? "Review the fixes" : f.exists ? "See the corrected copy" : "See what can be done";
+  return [
+    el("div", [el("h1", s.headline, {tabindex: "-1"}), el("p", s.lead, {class: "lead"})]),
+    items.length ? el("ul", items.map(x => found({kind: s.found.kind, x})), {class: "found"}) : null,
+    items.length && f ? el("div", [button(word, () => go("fixes"), "review", {class: "main"}),
+      total > items.length ? el("span", "These are the clearest " + items.length + " of " + number(total) + ".") : ""], {class: "buttons from"}) : null];
+}
+function found(f) {
+  if (f.kind === "twice") return el("li", [el("h2", "“" + f.x.name + "”"), el("p", f.x.why, {class: "soft"})]);
+  return el("li", [el("h2", "“" + f.x.name + "”"), el("div", f.x.says.map(side => {
+    const words = el("p", null, {class: "quote"});
+    side.quote ? marked(words, "“" + side.quote + "”", f.x.name) : words.append("No passage was kept.");
+    return el("div", el("div", [words, el("p", side.file + (side.files > 1 ? " and " + plural(side.files - 1, "other file") : ""), {class: "from"})]), {class: "side"});
+  }), {class: "sides"}), f.x.more ? el("p", "And " + plural(f.x.more, "more meaning") + ".", {class: "soft"}) : ""]);
+}
+// The message for a coding agent, with a button that copies it.
+function agent(title, message) {
+  const text = el("pre", message, {tabindex: "0", "aria-label": "Message for your coding agent"}), told = el("span", "", {role: "status", class: "soft"});
+  return el("div", [el("div", [el("h2", title), el("p", "Paste this into Cursor, Claude Code or another coding agent that has the graphsure skill. It shows you each change to your code first.", {class: "soft"})]), text,
+    el("div", [button("Copy the message", async () => {
+      try { await navigator.clipboard.writeText(message); told.textContent = "Copied"; }
+      catch { getSelection().selectAllChildren(text); told.textContent = "Selected. Press Ctrl+C or Cmd+C to copy it."; }
+    }, "copy", {class: "main"}), told], {class: "buttons from"})], {class: "message"});
+}
+function ask(s) {
+  if (!s.waiting) return [];
+  return el("div", [el("div", [el("strong", plural(s.waiting, "question") + " only you can settle"),
+    el("span", s.locked || (s.waiting > s.most ? "You get the " + s.most + " that matter most, and can skip any of them." : "You can skip any of them."), {class: "soft"})]),
+    button("Answer questions", () => go("questions"), "ask", s.found ? {} : {class: "main"})], {class: "ask"});
+}
+function area(a) {
+  const shown = open.has(a.key), chip = {"Needs you": "chip needs", "Not checked yet": "chip not"}[a.state] || "chip";
+  const toggle = button(shown ? "Hide" : "Show", () => { shown ? open.delete(a.key) : open.add(a.key); show(); }, a.key,
+    {"aria-expanded": String(shown), "aria-label": (shown ? "Hide: " : "Show: ") + a.title});
+  return el("div", [
+    el("div", [el("b", typeof a.count === "number" ? number(a.count) : a.count), el("div", [el("strong", a.title), el("span", a.why, {class: "soft"})], {class: "what"}),
+      el("span", a.state, {class: chip}), el("div", a.items.length ? toggle : "", {class: "show"})]),
+    ...(shown && a.items.length ? [el("div", a.items.map(i => el("div", [el("strong", i.name), ...(i.says || []).map(says), ...(i.why ? [el("p", i.why, {class: "soft"})] : [])])), {class: "items"}),
+      el("p", a.more, {class: "soft"})] : [])], {class: "area"});
+}
+
+function question(s) {
+  const t = s.sitting, q = t.question;
+  if (!q) {
+    const some = t.answered.some(a => a.now);
+    return [el("div", [el("h1", some ? "Thanks, that’s all saved" : "Nothing needs an answer", {tabindex: "-1"}),
+      el("p", s.waiting ? plural(s.waiting, "question") + (s.waiting === 1 ? " is" : " are") + " left, and can wait. Your graph works without "
+        + (s.waiting === 1 ? "it" : "them") + ", and those things stay marked “unconfirmed”." : "Nothing in your graph is waiting on you.", {class: "lead"})]),
+      el("div", [button("See your graph’s health", () => go("health"), "health", {class: "main"}),
+        s.waiting ? button("Answer more", async () => { if (await send("more")) top_(); }, "more") : ""], {class: "buttons"})];
+  }
+  const two = q.sides.length === 2, ticks = [], locked = s.locked ? {disabled: ""} : {};
+  const reply = async (choice, same) => { if (await send("answer", {id: q.id, choice, same})) top_(); };
+  const yes = button(two ? "Yes, the same" : "Join the ticked ones",
+    () => reply("same", two ? q.sides.map(x => x.id) : ticks.filter(x => x.checked).map(x => x.value)), "yes", {class: "main", ...locked});
+  const title = q.twoNames && q.sides[0].name !== q.sides[1].name ? "Are “" + q.sides[0].name + "” and “" + q.sides[1].name + "” the same thing?"
+    : "Does “" + q.name + "” mean the same thing in " + (two ? "both?" : "all of these?");
+  return [
+    el("div", [el("p", "Question " + t.number + " of " + t.total, {class: "soft"}), el("div", bar(100 * (t.number - 1) / t.total), {class: "track", "aria-hidden": "true"})]),
+    el("div", [el("h1", title, {tabindex: "-1"}), el("p", (two ? "" : "Untick any that are something different. ")
+      + (q.affects ? "Your answer affects " + plural(q.affects, q.countsFacts ? "fact" : "file") + "." : ""), {class: "lead"})]),
+    el("div", q.sides.map((x, i) => {
+      const words = el(two ? "p" : "label", null, {class: "quote", ...(two ? {} : {for: "tick" + i})});
+      const starts = el("p", "The file starts: " + x.starts, {class: "small", hidden: ""});
+      marked(words, x.quote, x.name);
+      const more = button("Show more", () => {
+        starts.hidden = !starts.hidden;
+        marked(words, starts.hidden ? x.quote : x.more, x.name);
+        more.textContent = starts.hidden ? "Show more" : "Show less";
+        more.setAttribute("aria-expanded", String(!starts.hidden));
+      }, "more" + i, {class: "link", "aria-expanded": "false"});
+      const card = el("div", null, {class: "side"});
+      if (!two) {
+        const tick = el("input", null, {type: "checkbox", id: "tick" + i, value: x.id, "data-key": "tick" + i});
+        tick.checked = true;
+        tick.addEventListener("change", () => {
+          card.classList.toggle("out", !tick.checked);
+          yes.disabled = Boolean(s.locked) || ticks.filter(y => y.checked).length < 2;
+        });
+        ticks.push(tick);
+        card.append(tick);
+      }
+      card.append(el("div", [x.named ? "" : el("p", "This file doesn’t use the exact name. The closest part:", {class: "small"}), words, starts,
+        el("div", [el("span", x.file + (x.files > 1 ? " and " + plural(x.files - 1, "other file") : "")), more], {class: "from"})]));
+      return card;
+    }), {class: "sides"}),
+    s.locked ? el("p", s.locked, {role: "status"}) : null,
+    el("div", [yes, button(two ? "No, different" : "All different", () => reply("different"), "no", locked),
+      button("Not sure", () => reply("not sure"), "unsure", locked)], {class: "buttons"})];
+}
+const change = (what, given) => () => send("fix", {do: what, with: given});
+function fixing(s) {
+  const f = s.fixes;
+  if (!f.counts) return [el("h1", "The fixes couldn’t be worked out", {tabindex: "-1"}), el("p", f.problem, {class: "lead"})];
+  const stop = f.working || s.locked ? {disabled: ""} : {}, can = !f.why_not && (f.new || f.build && f.counts.clear);
+  const title = f.build && f.yes && !f.new ? "Your yes is saved" : f.new ? plural(f.new, "fix").replace("fixs", "fixes") + (f.new === 1 ? " is" : " are") + " ready" : f.exists ? "The corrected copy is up to date" : "Nothing is ready to fix";
+  return [
+    el("div", [el("h1", title, {tabindex: "-1"}), el("p", "Fixes go in a corrected copy. Your graph is never changed, nothing is sent anywhere, and you can go back at any time.", {class: "lead"})]),
+    f.problem ? el("p", f.problem, {class: "problem", role: "alert"}) : null,
+    f.why_not || f.build ? el("p", f.why_not || f.build) : f.where && (f.exists || f.new) ? el("p", (f.exists ? "The copy is here: " : "The copy will go here: ") + f.where, {class: "soft"}) : null,
+    f.working || f.said ? el("p", f.working ? "Making the change. A big graph can take a minute." : f.said, {role: "status"}) : null,
+    can || f.exists ? el("div", [
+      can && f.new ? button(f.build ? "Say yes to all of these" : f.exists ? "Add them to the copy" : "Make the corrected copy", change("make", f.code), "make", {class: "main", ...stop}) : "",
+      f.exists ? button("Delete the copy", change("remove"), "remove", stop) : ""], {class: "buttons"}) : null];
+}
+function says(x) {
+  return el("p", [x.quote ? "“" + x.quote + "” " : "No passage was kept. ", el("span", x.file + (x.files > 1 ? " and " + plural(x.files - 1, "other file") : ""), {class: "soft"})]);
+}
+function fix(x, word, what, f) {
+  const parts = [x.why, x.moves ? plural(x.moves, "link") + (x.moves === 1 ? " moves." : " move.") : "", x.approved ? "In the copy." : ""].filter(Boolean);
+  return el("div", [el("div", [el("div", [el("strong", x.title), el("span", parts.join(" "), {class: "soft"})], {class: "what"}),
+    word ? button(word, change(what, x.id), what + x.id, {class: "link", "aria-label": word + ": " + x.title, ...(f.working ? {disabled: ""} : {})}) : ""]),
+    el("div", x.says.map(says), {class: "items"})], {class: "area"});
+}
+const more = (f, key) => f.counts[key] > f[key].length ? el("p", "And " + number(f.counts[key] - f[key].length) + " more.", {class: "soft"}) : "";
+function others(s) {
+  const f = s.fixes, out = [];
+  if (!f.counts) return out;
+  if (s.waiting) out.push(el("div", [el("div", [el("strong", "Your answers can add more fixes"), el("span", "What the check wasn’t sure about stays as it is until you say.", {class: "soft"})]),
+    button("Answer questions", () => go("questions"), "ask")], {class: "ask"}));
+  if (f.cannot.length) out.push(el("div", [el("h2", "Can’t be fixed"), ...f.cannot.map(x => fix(x, "", "", f)), more(f, "cannot")]));
+  if (f.left.length) out.push(el("div", [el("h2", "Left as they are"), ...f.left.map(x => fix(x, "Put back", "put back", f)), more(f, "left")]));
+  return out;
+}
+function copies(f) {
+  if (!f.copies || !f.copies.length) return [];
+  return [el("h2", "Every copy so far"), ...f.copies.map(c => el("div", [el("time", when(c.at), {datetime: c.at}),
+    el("div", [el("strong", "Copy " + c.id + (c.now ? ", in use" : "")), el("span", number(c.split) + " split, " + number(c.joined) + " joined", {class: "soft"})]),
+    c.now ? "" : button("Go back to this one", change("back", c.id), "back" + c.id, {class: "link", ...(f.working ? {disabled: ""} : {})})], {class: "row"}))];
+}
+function outcome(a) {
+  if (a.choice === "not sure") return "Not sure, left as it was";
+  if (a.choice === "different") return "Different things";
+  return a.joined === a.of ? "The same thing" : a.joined + " of " + a.of + " are the same";
+}
+const undo = (id, name) => button("Undo", () => send("undo", {id}), "undo" + id, {class: "link", "aria-label": "Undo: " + name, ...(state.locked ? {disabled: ""} : {})});
+function answers(s) {
+  const yours = s.sitting.answered.filter(a => a.asked);
+  if (!yours.length) return [];
+  return [el("h2", "Your answers"), ...yours.map(a => el("div", [el("div", [el("strong", a.name), el("span", outcome(a), {class: "soft"})]), undo(a.id, a.name)], {class: "row"})),
+    s.applies ? el("p", s.applies, {class: "soft"}) : ""];
+}
+function row(h) {
+  return el("div", [el("time", when(h.at), {datetime: h.at}), el("div", [el("strong", h.what), el("span", h.why, {class: "soft"})]), h.undo ? undo(h.undo, h.what) : ""], {class: "row"});
+}
+
+$("live").addEventListener("click", () => {
+  $("how").hidden = !$("how").hidden;
+  $("live").setAttribute("aria-expanded", String(!$("how").hidden));
+});
+addEventListener("pagehide", () => { gone = true; navigator.sendBeacon("closed"); });
+addEventListener("pageshow", () => { gone = false; });
+follow();
+</script>
+</body>
+</html>

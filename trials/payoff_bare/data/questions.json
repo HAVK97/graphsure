@@ -1,0 +1,5788 @@
+[
+ {
+  "id": 0,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-000.txt"
+  ],
+  "question": "Where did the Ku-ring-gai Chase fire break out?",
+  "answer": "The Bobbin Head/Apple Tree Bay area"
+ },
+ {
+  "id": 1,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-000.txt"
+  ],
+  "question": "Why was the Ku-ring-gai Chase fire hard to contain?",
+  "answer": "Spot fires and flying embers"
+ },
+ {
+  "id": 2,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-001.txt"
+  ],
+  "question": "Where is the Buncefield Depot?",
+  "answer": "Near Hemel Hempstead, Hertfordshire"
+ },
+ {
+  "id": 3,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-002.txt"
+  ],
+  "question": "How many people died in the Eyre Peninsula bushfires?",
+  "answer": "Nine"
+ },
+ {
+  "id": 4,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-002.txt"
+  ],
+  "question": "How much land did the Eyre Peninsula fire burn?",
+  "answer": "Over 40,000 hectares"
+ },
+ {
+  "id": 5,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-002.txt"
+  ],
+  "question": "What made the Eyre Peninsula fire hard to fight?",
+  "answer": "Strong winds and temperatures over 40 degrees Celsius"
+ },
+ {
+  "id": 6,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-002.txt"
+  ],
+  "question": "How many children died in the Eyre Peninsula bushfires?",
+  "answer": "Four"
+ },
+ {
+  "id": 7,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-003.txt"
+  ],
+  "question": "Which event was cancelled because of the Liverpool car park fire?",
+  "answer": "The final evening of the Liverpool International Horse Show"
+ },
+ {
+  "id": 8,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-004.txt"
+  ],
+  "question": "Why is Bristol Central Library closed?",
+  "answer": "A fire"
+ },
+ {
+  "id": 9,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-004.txt"
+  ],
+  "question": "When might Bristol Central Library reopen?",
+  "answer": "Tuesday"
+ },
+ {
+  "id": 10,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-004.txt"
+  ],
+  "question": "What problem is preventing Bristol Central Library from reopening?",
+  "answer": "Power problems and smoke damage"
+ },
+ {
+  "id": 11,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-005.txt"
+  ],
+  "question": "What Olympic venue was planned for the fire site?",
+  "answer": "Handball courts"
+ },
+ {
+  "id": 12,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-006.txt"
+  ],
+  "question": "Which hotel caught fire in Darlington?",
+  "answer": "King's Head Hotel"
+ },
+ {
+  "id": 13,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-007.txt"
+  ],
+  "question": "Which jockeys died in the North Yorkshire fire?",
+  "answer": "Jamie Kyne and Jan Wilson"
+ },
+ {
+  "id": 14,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-007.txt"
+  ],
+  "question": "Where did the fire that killed the two jockeys happen?",
+  "answer": "Buckrose Court near Malton, North Yorkshire"
+ },
+ {
+  "id": 15,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-007.txt"
+  ],
+  "question": "What was the man arrested over the jockeys' fire suspected of?",
+  "answer": "Arson with intent"
+ },
+ {
+  "id": 16,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-008.txt"
+  ],
+  "question": "Where was the fire that killed two children in Derbyshire?",
+  "answer": "Buxton"
+ },
+ {
+  "id": 17,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-008.txt"
+  ],
+  "question": "Who were the children killed in the Buxton fire?",
+  "answer": "Niamh and Cayden"
+ },
+ {
+  "id": 18,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-008.txt"
+  ],
+  "question": "How did Fiona Adams and her baby escape the fire?",
+  "answer": "They jumped from a first-floor window onto a trampoline."
+ },
+ {
+  "id": 19,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-008.txt"
+  ],
+  "question": "How old was the person arrested after the Buxton fire?",
+  "answer": "17"
+ },
+ {
+  "id": 20,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-009.txt"
+  ],
+  "question": "Who were the children killed in the Motueka fire?",
+  "answer": "Charna Maria Baileys Edwards and Whetumarama James Edwards."
+ },
+ {
+  "id": 21,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-009.txt"
+  ],
+  "question": "How old were the children killed in the Motueka fire?",
+  "answer": "11 and 12."
+ },
+ {
+  "id": 22,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-009.txt"
+  ],
+  "question": "Where were the people injured in the Motueka fire treated?",
+  "answer": "Nelson Hospital."
+ },
+ {
+  "id": 23,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-010.txt"
+  ],
+  "question": "What caused the fire at Santika nightclub?",
+  "answer": "A pyrotechnic display"
+ },
+ {
+  "id": 24,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-010.txt"
+  ],
+  "question": "What caused most of the deaths and serious injuries at Santika?",
+  "answer": "A stampede"
+ },
+ {
+  "id": 25,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-010.txt"
+  ],
+  "question": "Where was Santika nightclub?",
+  "answer": "Bangkok, Thailand"
+ },
+ {
+  "id": 26,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-012.txt"
+  ],
+  "question": "How much snow fell in South Canterbury?",
+  "answer": "Up to 30 cm"
+ },
+ {
+  "id": 27,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-012.txt"
+  ],
+  "question": "Which airport closed because of the New Zealand snowstorm?",
+  "answer": "Christchurch Airport"
+ },
+ {
+  "id": 28,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-012.txt"
+  ],
+  "question": "What caused the power outages in Auckland?",
+  "answer": "An earth-wire snapped at the Otahuhu substation"
+ },
+ {
+  "id": 29,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-013.txt"
+  ],
+  "question": "What was the subtropical storm that struck Washington called?",
+  "answer": "Storm 91C"
+ },
+ {
+  "id": 30,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-013.txt"
+  ],
+  "question": "How much damage did Storm 91C cause?",
+  "answer": "Minimal damage"
+ },
+ {
+  "id": 31,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-015.txt"
+  ],
+  "question": "Where did the NSW storm victims die?",
+  "answer": "Dungog"
+ },
+ {
+  "id": 32,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-015.txt"
+  ],
+  "question": "What caused the heavy rain and winds in NSW?",
+  "answer": "A deep low-pressure system"
+ },
+ {
+  "id": 33,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-015.txt"
+  ],
+  "question": "How fast did winds reach in the NSW storms?",
+  "answer": "130 kph"
+ },
+ {
+  "id": 34,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-016.txt"
+  ],
+  "question": "How many people were killed by the western Massachusetts tornado?",
+  "answer": "Four"
+ },
+ {
+  "id": 35,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-016.txt"
+  ],
+  "question": "How strong was the largest western Massachusetts tornado?",
+  "answer": "EF-3"
+ },
+ {
+  "id": 36,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-018.txt"
+  ],
+  "question": "What happened to the family on the Old Pacific Highway?",
+  "answer": "The highway collapsed into a chasm beneath them"
+ },
+ {
+  "id": 37,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-018.txt"
+  ],
+  "question": "Which ship ran aground at Nobby's Beach?",
+  "answer": "Pasha Bulker"
+ },
+ {
+  "id": 38,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-018.txt"
+  ],
+  "question": "How many crew members were rescued from the Pasha Bulker?",
+  "answer": "22"
+ },
+ {
+  "id": 39,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-019.txt"
+  ],
+  "question": "Where did people displaced by the Birmingham tornado find shelter?",
+  "answer": "Aston University"
+ },
+ {
+  "id": 40,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-019.txt"
+  ],
+  "question": "Which area of Birmingham was damaged by the tornado?",
+  "answer": "Kings Heath"
+ },
+ {
+  "id": 41,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-020.txt"
+  ],
+  "question": "How much snow fell in Central Park?",
+  "answer": "27 inches"
+ },
+ {
+  "id": 42,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-020.txt"
+  ],
+  "question": "Which New York area airports shut down because of the snow?",
+  "answer": "LaGuardia, John F. Kennedy, and Newark International Airports"
+ },
+ {
+  "id": 43,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-020.txt"
+  ],
+  "question": "How strong were the wind gusts in New England?",
+  "answer": "Up to 60 mph"
+ },
+ {
+  "id": 44,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-020.txt"
+  ],
+  "question": "How long were delays expected on running LIRR branches?",
+  "answer": "30 minutes"
+ },
+ {
+  "id": 45,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-021.txt"
+  ],
+  "question": "How much snow fell near Worcester?",
+  "answer": "9 cm"
+ },
+ {
+  "id": 46,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-021.txt"
+  ],
+  "question": "How much was the snow expected to cost the British economy?",
+  "answer": "Approximately £400 million"
+ },
+ {
+  "id": 47,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-022.txt"
+  ],
+  "question": "How many British servicemen were killed in the roadside bombing?",
+  "answer": "Two"
+ },
+ {
+  "id": 48,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-022.txt"
+  ],
+  "question": "How many British servicemen were injured in the roadside bombing?",
+  "answer": "Two"
+ },
+ {
+  "id": 49,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-023.txt"
+  ],
+  "question": "How many people were injured in the Kashmir bus route bombing?",
+  "answer": "Three"
+ },
+ {
+  "id": 50,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-023.txt"
+  ],
+  "question": "How many other bombs were defused on the Kashmir bus route?",
+  "answer": "Two"
+ },
+ {
+  "id": 51,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-024.txt"
+  ],
+  "question": "How many Afghan civilians were killed in the Kabul attack?",
+  "answer": "Four"
+ },
+ {
+  "id": 52,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-024.txt"
+  ],
+  "question": "How many British servicemen died in the RAF Nimrod crash near Kandahar?",
+  "answer": "14"
+ },
+ {
+  "id": 53,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-024.txt"
+  ],
+  "question": "How many British troops had been killed in Afghanistan since 2001?",
+  "answer": "37"
+ },
+ {
+  "id": 54,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-025.txt"
+  ],
+  "question": "How many people were killed in the Brussels attacks?",
+  "answer": "At least 26"
+ },
+ {
+  "id": 55,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-025.txt"
+  ],
+  "question": "Which Brussels metro station was attacked?",
+  "answer": "Maelbeek/Maalbeek"
+ },
+ {
+  "id": 56,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-025.txt"
+  ],
+  "question": "Who was captured before Belgium raised its alert level to maximum?",
+  "answer": "Salah Abdeslam"
+ },
+ {
+  "id": 57,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-026.txt"
+  ],
+  "question": "How many people were killed in the Diyarbakir bomb blast?",
+  "answer": "16"
+ },
+ {
+  "id": 58,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-026.txt"
+  ],
+  "question": "How many people were injured in the Diyarbakir blast?",
+  "answer": "At least 13"
+ },
+ {
+  "id": 59,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-026.txt"
+  ],
+  "question": "Which group denied involvement in the Diyarbakir blast?",
+  "answer": "Kurdistan Workers Party (PKK)"
+ },
+ {
+  "id": 60,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-027.txt"
+  ],
+  "question": "How many people were killed in the Kabul suicide bombing?",
+  "answer": "18"
+ },
+ {
+  "id": 61,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-027.txt"
+  ],
+  "question": "Who claimed responsibility for the Kabul bombing?",
+  "answer": "The Taliban"
+ },
+ {
+  "id": 62,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-027.txt"
+  ],
+  "question": "What was the target of the Kabul car bomb?",
+  "answer": "A coalition convoy"
+ },
+ {
+  "id": 63,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-027.txt"
+  ],
+  "question": "How many Italian soldiers were wounded near Farah?",
+  "answer": "Four"
+ },
+ {
+  "id": 64,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-028.txt"
+  ],
+  "question": "Where did the letter bomb near Scotland Yard explode?",
+  "answer": "The Capita Group building on Victoria Street"
+ },
+ {
+  "id": 65,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-028.txt"
+  ],
+  "question": "How many people were injured in the letter bomb explosion?",
+  "answer": "At least one"
+ },
+ {
+  "id": 66,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-028.txt"
+  ],
+  "question": "Where in the Capita building did the bomb explode?",
+  "answer": "The mailroom"
+ },
+ {
+  "id": 67,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-029.txt"
+  ],
+  "question": "How many people were killed in the Kusadasi minibus bombing?",
+  "answer": "At least four"
+ },
+ {
+  "id": 68,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-029.txt"
+  ],
+  "question": "Where were the injured tourists taken for treatment?",
+  "answer": "Izmir"
+ },
+ {
+  "id": 69,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-030.txt"
+  ],
+  "question": "Where did the nail bomb explode in Liverpool?",
+  "answer": "Under a car at St. Edward's College"
+ },
+ {
+  "id": 70,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-031.txt"
+  ],
+  "question": "Why was garlic bread recalled in Australia?",
+  "answer": "It turns blue when heated."
+ },
+ {
+  "id": 71,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-031.txt"
+  ],
+  "question": "Which company recalled the garlic bread?",
+  "answer": "AGB International"
+ },
+ {
+  "id": 72,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-031.txt"
+  ],
+  "question": "What might have caused the garlic bread to turn blue?",
+  "answer": "A batch of garlic"
+ },
+ {
+  "id": 73,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-032.txt"
+  ],
+  "question": "How many rations did Britain donate for Katrina survivors?",
+  "answer": "400,000"
+ },
+ {
+  "id": 74,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-032.txt"
+  ],
+  "question": "Where were the British Katrina rations being held?",
+  "answer": "Little Rock, Arkansas"
+ },
+ {
+  "id": 75,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-033.txt"
+  ],
+  "question": "Why did Cadbury recall chocolate bars?",
+  "answer": "Salmonella fears"
+ },
+ {
+  "id": 76,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-033.txt"
+  ],
+  "question": "Where were the Cadbury bars recalled?",
+  "answer": "The UK and Ireland"
+ },
+ {
+  "id": 77,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-034.txt"
+  ],
+  "question": "Why were foods recalled in Britain?",
+  "answer": "They contained banned dyes that increase cancer risk."
+ },
+ {
+  "id": 78,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-034.txt"
+  ],
+  "question": "Which supermarkets sold the recalled foods?",
+  "answer": "Tesco, Waitrose, and Somerfield."
+ },
+ {
+  "id": 79,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-034.txt"
+  ],
+  "question": "What banned dye was found in Barts ground paprika?",
+  "answer": "Para Red."
+ },
+ {
+  "id": 80,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-034.txt"
+  ],
+  "question": "Which dyes were found in Tesco BBQ rice cakes?",
+  "answer": "Para Red and Sudan I."
+ },
+ {
+  "id": 81,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-035.txt"
+  ],
+  "question": "Why did Sony recall Vaio laptops?",
+  "answer": "A wiring fault could cause overheating."
+ },
+ {
+  "id": 82,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-035.txt"
+  ],
+  "question": "How many Sony Vaio laptops were recalled?",
+  "answer": "440,000"
+ },
+ {
+  "id": 83,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-036.txt"
+  ],
+  "question": "Why were home pregnancy tests recalled in Australia?",
+  "answer": "They gave false negative results."
+ },
+ {
+  "id": 84,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-036.txt"
+  ],
+  "question": "How many other pregnancy test products were withdrawn by suppliers?",
+  "answer": "Nine."
+ },
+ {
+  "id": 85,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-037.txt"
+  ],
+  "question": "Where were the two officers stabbed in west London?",
+  "answer": "At a bus stop in Ealing Broadway"
+ },
+ {
+  "id": 86,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-038.txt"
+  ],
+  "question": "Where did the Scottish school shooting happen?",
+  "answer": "Near Auchinleck Academy in East Ayrshire"
+ },
+ {
+  "id": 87,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-038.txt"
+  ],
+  "question": "How old were the people detained after the Auchinleck shooting?",
+  "answer": "15 and 18"
+ },
+ {
+  "id": 88,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-038.txt"
+  ],
+  "question": "What kind of gun was reportedly used in the Auchinleck shooting?",
+  "answer": "An air gun or BB gun"
+ },
+ {
+  "id": 89,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-039.txt"
+  ],
+  "question": "Where was the woman shot by police in Kent?",
+  "answer": "A car park behind M&Co in Sevenoaks"
+ },
+ {
+  "id": 90,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-039.txt"
+  ],
+  "question": "Who investigated the police shooting in Sevenoaks?",
+  "answer": "The Independent Police Complaints Commission (IPCC)"
+ },
+ {
+  "id": 91,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-040.txt"
+  ],
+  "question": "How old was the boy arrested after the Easter Show stabbing?",
+  "answer": "15"
+ },
+ {
+  "id": 92,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-040.txt"
+  ],
+  "question": "What do police think caused the Easter Show stabbing?",
+  "answer": "A planned confrontation between two groups"
+ },
+ {
+  "id": 93,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-040.txt"
+  ],
+  "question": "Are refunds available for the Sydney Royal Easter Show?",
+  "answer": "Yes, full refunds"
+ },
+ {
+  "id": 94,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-041.txt"
+  ],
+  "question": "Who was the teenager shot dead in Huyton?",
+  "answer": "Lewis O'Brien"
+ },
+ {
+  "id": 95,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-041.txt"
+  ],
+  "question": "How old was the suspected gunman arrested in Huyton?",
+  "answer": "18"
+ },
+ {
+  "id": 96,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-042.txt"
+  ],
+  "question": "Who was shot outside his home in Shotts?",
+  "answer": "Anthony Wright"
+ },
+ {
+  "id": 97,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-043.txt"
+  ],
+  "question": "Which Glasgow police station was the officer killed at?",
+  "answer": "Baird Street police station"
+ },
+ {
+  "id": 98,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-044.txt"
+  ],
+  "question": "Who was the British scientist shot dead in Ecuador?",
+  "answer": "Dr. Ben Samphire"
+ },
+ {
+  "id": 99,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-044.txt"
+  ],
+  "question": "How was Ben Samphire killed?",
+  "answer": "He was shot in the back with a shotgun"
+ },
+ {
+  "id": 100,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-045.txt"
+  ],
+  "question": "Who was the boy killed by an air rifle in Swansea?",
+  "answer": "Rhys Johnson"
+ },
+ {
+  "id": 101,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-045.txt"
+  ],
+  "question": "What was the inquest verdict on Rhys Johnson's death?",
+  "answer": "Accidental death"
+ },
+ {
+  "id": 102,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-046.txt"
+  ],
+  "question": "Who was the trainee police officer shot in Nottingham?",
+  "answer": "Rachael Bown"
+ },
+ {
+  "id": 103,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-046.txt"
+  ],
+  "question": "Where in Nottingham was Rachael Bown shot?",
+  "answer": "Lenton"
+ },
+ {
+  "id": 104,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-046.txt"
+  ],
+  "question": "What call was Rachael Bown responding to when she was shot?",
+  "answer": "An attempted burglary"
+ },
+ {
+  "id": 105,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-047.txt"
+  ],
+  "question": "Where in Glasgow did the shooting happen?",
+  "answer": "Castlemilk"
+ },
+ {
+  "id": 106,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-047.txt"
+  ],
+  "question": "How many men were hospitalised after the Glasgow shooting?",
+  "answer": "Two"
+ },
+ {
+  "id": 107,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-047.txt"
+  ],
+  "question": "How old was the Glasgow shooting victim?",
+  "answer": "27"
+ },
+ {
+  "id": 108,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-048.txt"
+  ],
+  "question": "How many people were injured in the Auckland supermarket stabbing?",
+  "answer": "At least six"
+ },
+ {
+  "id": 109,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-048.txt"
+  ],
+  "question": "Where did the Auckland supermarket stabbing happen?",
+  "answer": "The Countdown supermarket in LynnMall, New Lynn"
+ },
+ {
+  "id": 110,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-049.txt"
+  ],
+  "question": "What school did the children attend?",
+  "answer": "Mater Maria Catholic College"
+ },
+ {
+  "id": 111,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-049.txt"
+  ],
+  "question": "What did some parents accuse the bus driver of?",
+  "answer": "Kidnapping"
+ },
+ {
+  "id": 112,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-050.txt"
+  ],
+  "question": "Who claimed responsibility for the ambush near Baiji?",
+  "answer": "The Army of Ansar al Sunna"
+ },
+ {
+  "id": 113,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-050.txt"
+  ],
+  "question": "Who was killed in the ambush near Baiji?",
+  "answer": "A British man and an Iraqi security guard"
+ },
+ {
+  "id": 114,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-050.txt"
+  ],
+  "question": "Which company did the kidnapped Brazilian work for?",
+  "answer": "Norberto Odebrecht"
+ },
+ {
+  "id": 115,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-051.txt"
+  ],
+  "question": "Who kidnapped Italian journalist Daniele Mastrogiacomo?",
+  "answer": "The Taliban"
+ },
+ {
+  "id": 116,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-051.txt"
+  ],
+  "question": "Which newspaper did Daniele Mastrogiacomo work for?",
+  "answer": "La Repubblica"
+ },
+ {
+  "id": 117,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-051.txt"
+  ],
+  "question": "Who was kidnapped with Daniele Mastrogiacomo?",
+  "answer": "Sayed Agha and Ajmal"
+ },
+ {
+  "id": 118,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-052.txt"
+  ],
+  "question": "Which Fox News journalists were kidnapped in Gaza?",
+  "answer": "Steve Centanni and Olaf Wiig"
+ },
+ {
+  "id": 119,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-052.txt"
+  ],
+  "question": "Where were the Fox News journalists kidnapped?",
+  "answer": "Gaza"
+ },
+ {
+  "id": 120,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-052.txt"
+  ],
+  "question": "What nationality was cameraman Olaf Wiig?",
+  "answer": "New Zealander"
+ },
+ {
+  "id": 121,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-053.txt"
+  ],
+  "question": "Where were the British hostages kidnapped in Baghdad?",
+  "answer": "A Finance Ministry compound"
+ },
+ {
+  "id": 122,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-053.txt"
+  ],
+  "question": "What did the kidnappers demand from Britain?",
+  "answer": "Withdrawal of all remaining British troops from Iraq"
+ },
+ {
+  "id": 123,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-053.txt"
+  ],
+  "question": "Which group released the video of a British hostage?",
+  "answer": "Islamic Shia Resistance in Iraq"
+ },
+ {
+  "id": 124,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-054.txt"
+  ],
+  "question": "How many workers were kidnapped from the Shell oil rig in Nigeria?",
+  "answer": "Five"
+ },
+ {
+  "id": 125,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-055.txt"
+  ],
+  "question": "Who was the British girl kidnapped in Nigeria?",
+  "answer": "Margaret Hill"
+ },
+ {
+  "id": 126,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-055.txt"
+  ],
+  "question": "Where was Margaret Hill kidnapped?",
+  "answer": "Port Harcourt, Nigeria"
+ },
+ {
+  "id": 127,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-055.txt"
+  ],
+  "question": "How long did the kidnappers give for the swap?",
+  "answer": "Three hours"
+ },
+ {
+  "id": 128,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-056.txt"
+  ],
+  "question": "Who was the British hostage released in Iraq?",
+  "answer": "Peter Moore"
+ },
+ {
+  "id": 129,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-057.txt"
+  ],
+  "question": "How many British hostages were kidnapped in Baghdad?",
+  "answer": "Five"
+ },
+ {
+  "id": 130,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-057.txt"
+  ],
+  "question": "Where were the Britons kidnapped in Iraq?",
+  "answer": "The Ministry of Finance"
+ },
+ {
+  "id": 131,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-057.txt"
+  ],
+  "question": "Who was the IT consultant kidnapped in Iraq?",
+  "answer": "Peter Moore"
+ },
+ {
+  "id": 132,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-058.txt"
+  ],
+  "question": "Which hospital did Alan Bond die in?",
+  "answer": "Fiona Stanley Hospital"
+ },
+ {
+  "id": 133,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-058.txt"
+  ],
+  "question": "Why was Alan Bond jailed?",
+  "answer": "His involvement in an AU$1.2 billion fraud case"
+ },
+ {
+  "id": 134,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-059.txt"
+  ],
+  "question": "Where did Demis Roussos die?",
+  "answer": "Athens"
+ },
+ {
+  "id": 135,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-059.txt"
+  ],
+  "question": "What band was Demis Roussos in with Vangelis?",
+  "answer": "Aphrodite's Child"
+ },
+ {
+  "id": 136,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-060.txt"
+  ],
+  "question": "How did Richard Whiteley die?",
+  "answer": "Complications from an operation to repair an infected heart valve"
+ },
+ {
+  "id": 137,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-060.txt"
+  ],
+  "question": "What game show did Richard Whiteley present?",
+  "answer": "Countdown"
+ },
+ {
+  "id": 138,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-062.txt"
+  ],
+  "question": "How did Alan Rickman die?",
+  "answer": "Cancer"
+ },
+ {
+  "id": 139,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-062.txt"
+  ],
+  "question": "Who did Alan Rickman play in Harry Potter?",
+  "answer": "Professor Severus Snape"
+ },
+ {
+  "id": 140,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-062.txt"
+  ],
+  "question": "Who did Alan Rickman play in Die Hard?",
+  "answer": "Hans Gruber"
+ },
+ {
+  "id": 141,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-063.txt"
+  ],
+  "question": "How old was Jeffrey Tate when he died?",
+  "answer": "74"
+ },
+ {
+  "id": 142,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-063.txt"
+  ],
+  "question": "Where did Jeffrey Tate die?",
+  "answer": "Lombardy, Italy"
+ },
+ {
+  "id": 143,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-063.txt"
+  ],
+  "question": "What reportedly caused Jeffrey Tate's death?",
+  "answer": "A heart attack"
+ },
+ {
+  "id": 144,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-064.txt"
+  ],
+  "question": "How did Keith Floyd die?",
+  "answer": "A heart attack"
+ },
+ {
+  "id": 145,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-064.txt"
+  ],
+  "question": "How old was Keith Floyd when he died?",
+  "answer": "65"
+ },
+ {
+  "id": 146,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-064.txt"
+  ],
+  "question": "Where did Keith Floyd die?",
+  "answer": "His partner's house in Dorset, England"
+ },
+ {
+  "id": 147,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-064.txt"
+  ],
+  "question": "What cancer was Keith Floyd diagnosed with?",
+  "answer": "Bowel cancer"
+ },
+ {
+  "id": 148,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-065.txt"
+  ],
+  "question": "How did Peter Brock die?",
+  "answer": "His car left the road and hit a tree."
+ },
+ {
+  "id": 149,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-065.txt"
+  ],
+  "question": "Where did Peter Brock's fatal crash happen?",
+  "answer": "Near Gidgengannup, Western Australia."
+ },
+ {
+  "id": 150,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-065.txt"
+  ],
+  "question": "Who was Peter Brock's co-driver in the crash?",
+  "answer": "Mick Hone."
+ },
+ {
+  "id": 151,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-066.txt"
+  ],
+  "question": "Which Gloucestershire policeman was jailed for leaving a man to die in the cold?",
+  "answer": "David Driver"
+ },
+ {
+  "id": 152,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-066.txt"
+  ],
+  "question": "Who died after David Driver left him unconscious in the cold?",
+  "answer": "Steven Hathaway"
+ },
+ {
+  "id": 153,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-066.txt"
+  ],
+  "question": "How long was David Driver jailed for?",
+  "answer": "Twelve months"
+ },
+ {
+  "id": 154,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-067.txt"
+  ],
+  "question": "Who was charged with assaulting Leona Lewis?",
+  "answer": "Peter Kowalczyk"
+ },
+ {
+  "id": 155,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-067.txt"
+  ],
+  "question": "Where was Leona Lewis attacked?",
+  "answer": "A Waterstone's store in Piccadilly, London"
+ },
+ {
+  "id": 156,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-067.txt"
+  ],
+  "question": "What trip did Leona Lewis cancel after the attack?",
+  "answer": "A trip to Germany"
+ },
+ {
+  "id": 157,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-068.txt"
+  ],
+  "question": "What was found in food at the Sizzler restaurants?",
+  "answer": "Rat poison pellets"
+ },
+ {
+  "id": 158,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-068.txt"
+  ],
+  "question": "How old was the woman charged over the Sizzler poisoning?",
+  "answer": "57"
+ },
+ {
+  "id": 159,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-068.txt"
+  ],
+  "question": "Which two Sizzler restaurants were affected?",
+  "answer": "Toowong and Brisbane Myer Centre"
+ },
+ {
+  "id": 160,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-069.txt"
+  ],
+  "question": "Who was charged with Liam Aitchison's murder?",
+  "answer": "Jonathan MacKinnon and Stefan Miller"
+ },
+ {
+  "id": 161,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-069.txt"
+  ],
+  "question": "Where was Liam Aitchison's body found?",
+  "answer": "An abandoned building in Steinish"
+ },
+ {
+  "id": 162,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-070.txt"
+  ],
+  "question": "Where did the alleged axe attack happen?",
+  "answer": "Cowra, New South Wales"
+ },
+ {
+  "id": 163,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-070.txt"
+  ],
+  "question": "Which court will the Cowra axe attack suspect face?",
+  "answer": "Deniliquin Local Court"
+ },
+ {
+  "id": 164,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-072.txt"
+  ],
+  "question": "How many men were arrested after police released the Cronulla riot photos?",
+  "answer": "Three"
+ },
+ {
+  "id": 165,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-072.txt"
+  ],
+  "question": "What was the Warilla man charged with over the Cronulla riots?",
+  "answer": "Riot and affray"
+ },
+ {
+  "id": 166,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-072.txt"
+  ],
+  "question": "Which strike force was investigating the Cronulla riots?",
+  "answer": "Strike Force Enoggera"
+ },
+ {
+  "id": 167,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-073.txt"
+  ],
+  "question": "Where was the Brazil vs New Zealand friendly played?",
+  "answer": "Geneva"
+ },
+ {
+  "id": 168,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-073.txt"
+  ],
+  "question": "Who was New Zealand's goalkeeper against Brazil?",
+  "answer": "Glen Moss"
+ },
+ {
+  "id": 169,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-074.txt"
+  ],
+  "question": "Who won the Traralgon vs Sale match?",
+  "answer": "Traralgon"
+ },
+ {
+  "id": 170,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-075.txt"
+  ],
+  "question": "Who did Chelsea face in the FA Cup semifinals?",
+  "answer": "Blackburn"
+ },
+ {
+  "id": 171,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-076.txt"
+  ],
+  "question": "Where was the Maroochydore vs University match played?",
+  "answer": "University of the Sunshine Coast, Sippy Downs"
+ },
+ {
+  "id": 172,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-076.txt"
+  ],
+  "question": "What was the score in Noosa vs Fraser Coast?",
+  "answer": "53–7"
+ },
+ {
+  "id": 173,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-077.txt"
+  ],
+  "question": "Who won the A-League Pre-Season Cup final?",
+  "answer": "Melbourne Victory"
+ },
+ {
+  "id": 174,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-078.txt"
+  ],
+  "question": "Where was the Australia vs England Cook Cup match played?",
+  "answer": "Telstra Dome, Melbourne"
+ },
+ {
+  "id": 175,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-079.txt"
+  ],
+  "question": "What was the score in the Mariners vs Melbourne Victory opener?",
+  "answer": "2-0"
+ },
+ {
+  "id": 176,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-080.txt"
+  ],
+  "question": "Who did Warragul beat for their first win?",
+  "answer": "Wonthaggi"
+ },
+ {
+  "id": 177,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-080.txt"
+  ],
+  "question": "How many points did Warragul beat Wonthaggi by?",
+  "answer": "One point"
+ },
+ {
+  "id": 178,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-080.txt"
+  ],
+  "question": "How many points did Drouin beat Traralgon by?",
+  "answer": "53 points"
+ },
+ {
+  "id": 179,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-081.txt"
+  ],
+  "question": "What was the score between Everton and Fulham at Goodison Park?",
+  "answer": "Everton won 4-1"
+ },
+ {
+  "id": 180,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-083.txt"
+  ],
+  "question": "Why did Morris Iemma quit as NSW premier?",
+  "answer": "His party rejected his proposed cabinet reshuffle."
+ },
+ {
+  "id": 181,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-083.txt"
+  ],
+  "question": "Who replaced Morris Iemma as NSW premier?",
+  "answer": "Nathan Rees"
+ },
+ {
+  "id": 182,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-083.txt"
+  ],
+  "question": "Who became NSW deputy premier under Nathan Rees?",
+  "answer": "Carmel Tebbutt"
+ },
+ {
+  "id": 183,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-083.txt"
+  ],
+  "question": "Who swore in Nathan Rees and Carmel Tebbutt?",
+  "answer": "Governor Marie Bashir"
+ },
+ {
+  "id": 184,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-084.txt"
+  ],
+  "question": "Why did David Davis resign as shadow home secretary?",
+  "answer": "To campaign against the 42-day detention law and for civil liberties"
+ },
+ {
+  "id": 185,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-084.txt"
+  ],
+  "question": "How long could terror suspects be detained without charge under the bill?",
+  "answer": "42 days"
+ },
+ {
+  "id": 186,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-084.txt"
+  ],
+  "question": "Which seat did David Davis plan to contest in a by-election?",
+  "answer": "Haltemprice and Howden"
+ },
+ {
+  "id": 187,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-085.txt"
+  ],
+  "question": "Who resigned as Liberal Democrat leader?",
+  "answer": "Menzies Campbell"
+ },
+ {
+  "id": 188,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-086.txt"
+  ],
+  "question": "Who resigned as British Columbia premier?",
+  "answer": "Gordon Campbell"
+ },
+ {
+  "id": 189,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-086.txt"
+  ],
+  "question": "Why was Campbell's government under pressure?",
+  "answer": "It introduced the Harmonized Sales Tax after promising not to"
+ },
+ {
+  "id": 190,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-086.txt"
+  ],
+  "question": "Where did Campbell announce his resignation?",
+  "answer": "Vancouver"
+ },
+ {
+  "id": 191,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-086.txt"
+  ],
+  "question": "How much did the government agree to pay for Basi and Virk's defence?",
+  "answer": "CA$6 million"
+ },
+ {
+  "id": 192,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-087.txt"
+  ],
+  "question": "Why did Rebekah Brooks resign from News International?",
+  "answer": "Growing pressure over phone hacking allegations at the News of the World"
+ },
+ {
+  "id": 193,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-087.txt"
+  ],
+  "question": "Who replaced Rebekah Brooks at News International?",
+  "answer": "Tom Mockridge"
+ },
+ {
+  "id": 194,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-087.txt"
+  ],
+  "question": "Which newspaper closed over the phone hacking scandal?",
+  "answer": "News of the World"
+ },
+ {
+  "id": 195,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-087.txt"
+  ],
+  "question": "Whose voicemail was allegedly hacked by the News of the World?",
+  "answer": "Milly Dowler"
+ },
+ {
+  "id": 196,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-088.txt"
+  ],
+  "question": "Who wrote the book based on Don Brash's emails?",
+  "answer": "Nicky Hager"
+ },
+ {
+  "id": 197,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-089.txt"
+  ],
+  "question": "Who replaced George Entwistle as acting BBC director-general?",
+  "answer": "Tim Davie"
+ },
+ {
+  "id": 198,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-089.txt"
+  ],
+  "question": "Who did Newsnight wrongly imply was involved in child abuse?",
+  "answer": "Lord McAlpine"
+ },
+ {
+  "id": 199,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-090.txt"
+  ],
+  "question": "Who replaced David Blunkett as work secretary?",
+  "answer": "John Hutton"
+ },
+ {
+  "id": 200,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-090.txt"
+  ],
+  "question": "Why did David Blunkett previously resign as home secretary?",
+  "answer": "Claims that his office fast-tracked a visa application."
+ },
+ {
+  "id": 201,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-091.txt"
+  ],
+  "question": "Who resigned as Speaker of the House of Commons?",
+  "answer": "Michael Martin"
+ },
+ {
+  "id": 202,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-091.txt"
+  ],
+  "question": "Which constituency did Michael Martin represent?",
+  "answer": "Glasgow North East"
+ },
+ {
+  "id": 203,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-092.txt"
+  ],
+  "question": "Who resigned as Turks and Caicos premier?",
+  "answer": "Michael Misick"
+ },
+ {
+  "id": 204,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-092.txt"
+  ],
+  "question": "Who replaced Michael Misick as premier?",
+  "answer": "Oliver Galmo Williams"
+ },
+ {
+  "id": 205,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-093.txt"
+  ],
+  "question": "Who was leading Labour during the local elections?",
+  "answer": "Gordon Brown"
+ },
+ {
+  "id": 206,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-094.txt"
+  ],
+  "question": "Who won Bethnal Green and Bow for RESPECT?",
+  "answer": "George Galloway"
+ },
+ {
+  "id": 207,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-094.txt"
+  ],
+  "question": "What was George Galloway's majority in Bethnal Green and Bow?",
+  "answer": "823"
+ },
+ {
+  "id": 208,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-094.txt"
+  ],
+  "question": "Which Labour MP did George Galloway defeat?",
+  "answer": "Oona King"
+ },
+ {
+  "id": 209,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-095.txt"
+  ],
+  "question": "What voting system did the BC referendum propose?",
+  "answer": "Single Transferable Vote"
+ },
+ {
+  "id": 210,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-096.txt"
+  ],
+  "question": "Why is Northern Ireland's government suspended?",
+  "answer": "The DUP has refused to participate."
+ },
+ {
+  "id": 211,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-098.txt"
+  ],
+  "question": "When was the Australian federal election called for?",
+  "answer": "November 24, 2007"
+ },
+ {
+  "id": 212,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-099.txt"
+  ],
+  "question": "Why was voting in Thirsk and Malton delayed?",
+  "answer": "The UK Independence Party candidate died"
+ },
+ {
+  "id": 213,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-100.txt"
+  ],
+  "question": "How many candidates intend to run in Nauru's election?",
+  "answer": "83"
+ },
+ {
+  "id": 214,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-101.txt"
+  ],
+  "question": "What was Douglas Wight charged with?",
+  "answer": "Perjury, conspiring to hack phones, and breaching data protection legislation"
+ },
+ {
+  "id": 215,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-101.txt"
+  ],
+  "question": "What was the Scottish phone-hacking investigation called?",
+  "answer": "Operation Rubicon"
+ },
+ {
+  "id": 216,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-101.txt"
+  ],
+  "question": "How much was Tommy Sheridan awarded in his defamation case?",
+  "answer": "£200,000"
+ },
+ {
+  "id": 217,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-102.txt"
+  ],
+  "question": "What charges did Jack Abramoff plead guilty to?",
+  "answer": "Mail fraud, tax evasion, and conspiracy"
+ },
+ {
+  "id": 218,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-102.txt"
+  ],
+  "question": "How much money was involved in the Scotland golf trip?",
+  "answer": "US$50,000"
+ },
+ {
+  "id": 219,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-102.txt"
+  ],
+  "question": "Which representative was rumored to have received the money?",
+  "answer": "Bob Ney"
+ },
+ {
+  "id": 220,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-102.txt"
+  ],
+  "question": "What is Abramoff's expected maximum prison sentence?",
+  "answer": "10 years"
+ },
+ {
+  "id": 221,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-104.txt"
+  ],
+  "question": "How many players left Bolton after relegation?",
+  "answer": "15"
+ },
+ {
+  "id": 222,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-104.txt"
+  ],
+  "question": "How many Bolton players were released after their contracts expired?",
+  "answer": "11"
+ },
+ {
+  "id": 223,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-104.txt"
+  ],
+  "question": "Which Bolton player activated a release clause?",
+  "answer": "Nigel Reo-Coker"
+ },
+ {
+  "id": 224,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-105.txt"
+  ],
+  "question": "Which country did Laurent Robert play for internationally?",
+  "answer": "France"
+ },
+ {
+  "id": 225,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-105.txt"
+  ],
+  "question": "What does Robert need before he can play for Toronto FC?",
+  "answer": "His International Transfer Certificate"
+ },
+ {
+  "id": 226,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-106.txt"
+  ],
+  "question": "What laws were the Australian rallies protesting?",
+  "answer": "Proposed anti-terror laws"
+ },
+ {
+  "id": 227,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-107.txt"
+  ],
+  "question": "How many complaints were made about the South Park episode in New Zealand?",
+  "answer": "35"
+ },
+ {
+  "id": 228,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-107.txt"
+  ],
+  "question": "What was the South Park episode that prompted complaints in New Zealand?",
+  "answer": "Bloody Mary"
+ },
+ {
+  "id": 229,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-108.txt"
+  ],
+  "question": "Where was the Boobs on Bikes parade held?",
+  "answer": "Christchurch, New Zealand"
+ },
+ {
+  "id": 230,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-109.txt"
+  ],
+  "question": "What did Trump accuse the media of doing for Obama?",
+  "answer": "Showing bias toward him"
+ },
+ {
+  "id": 231,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-109.txt"
+  ],
+  "question": "Which anthem did Obama speak over at Buckingham Palace?",
+  "answer": "God Save the Queen"
+ },
+ {
+  "id": 232,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-109.txt"
+  ],
+  "question": "Where did Trump criticize the media's treatment of Obama?",
+  "answer": "The Faith and Freedom Coalition conference in Washington, D.C."
+ },
+ {
+  "id": 233,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-110.txt"
+  ],
+  "question": "Where was the Scotland vs India one-day match played?",
+  "answer": "Titwood, Glasgow"
+ },
+ {
+  "id": 234,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-111.txt"
+  ],
+  "question": "Why were young Quakers denied UK visas?",
+  "answer": "Mostly for economic reasons, such as insufficient income or no fixed job"
+ },
+ {
+  "id": 235,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-111.txt"
+  ],
+  "question": "Where was the World Gathering of Young Friends held?",
+  "answer": "Lancaster University, England"
+ },
+ {
+  "id": 236,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-112.txt"
+  ],
+  "question": "Why did Murdoch drop the BSkyB bid?",
+  "answer": "Public and political pressure following phone hacking allegations"
+ },
+ {
+  "id": 237,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-112.txt"
+  ],
+  "question": "Which company was Murdoch trying to take full control of?",
+  "answer": "BSkyB"
+ },
+ {
+  "id": 238,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-112.txt"
+  ],
+  "question": "Who called the decision to drop the BSkyB bid a victory?",
+  "answer": "Ed Miliband"
+ },
+ {
+  "id": 239,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-113.txt"
+  ],
+  "question": "How many teenagers were accused of vandalising the Bathurst war memorial?",
+  "answer": "Five"
+ },
+ {
+  "id": 240,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-113.txt"
+  ],
+  "question": "Who helped clean up the Bathurst war memorial?",
+  "answer": "RSL members, army personnel, council workers, volunteer firefighters and young men returning from the pub"
+ },
+ {
+  "id": 241,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-114.txt"
+  ],
+  "question": "How many people died in the Garuda Flight 200 crash?",
+  "answer": "21"
+ },
+ {
+  "id": 242,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-114.txt"
+  ],
+  "question": "Where did Garuda Flight 200 overshoot the runway?",
+  "answer": "Yogyakarta, Indonesia"
+ },
+ {
+  "id": 243,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-116.txt"
+  ],
+  "question": "Why were BA flights disrupted at Heathrow?",
+  "answer": "BA staff joined Gate Gourmet workers in strike action"
+ },
+ {
+  "id": 244,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-116.txt"
+  ],
+  "question": "How much could the disruption cost BA?",
+  "answer": "Nearly £40 million"
+ },
+ {
+  "id": 245,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-117.txt"
+  ],
+  "question": "Who made Australia's Olympic artistic gymnastics team?",
+  "answer": "Georgia Bonora, Ashleigh Brennan, Emily Little, Lauren Mitchell and Larrissa Miller"
+ },
+ {
+  "id": 246,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-117.txt"
+  ],
+  "question": "How much did Australia commit to the Green and Gold Room in London?",
+  "answer": "A$4.5 million"
+ },
+ {
+  "id": 247,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-118.txt"
+  ],
+  "question": "How many Iraqis did Bush say voted in free elections?",
+  "answer": "12 million"
+ },
+ {
+  "id": 248,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-118.txt"
+  ],
+  "question": "Which allies did Bush say joined the initial Iraq operations?",
+  "answer": "The UK, Australia and Poland"
+ },
+ {
+  "id": 249,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-119.txt"
+  ],
+  "question": "What did David Cameron urge MPs to support in Syria?",
+  "answer": "British air strikes against IS"
+ },
+ {
+  "id": 250,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-119.txt"
+  ],
+  "question": "Who opposed Cameron's proposed air strikes in Syria?",
+  "answer": "Jeremy Corbyn"
+ },
+ {
+  "id": 251,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-119.txt"
+  ],
+  "question": "What did John McDonnell suggest for Labour MPs on Syria air strikes?",
+  "answer": "A free vote"
+ },
+ {
+  "id": 252,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-120.txt"
+  ],
+  "question": "Who won the New Zealand vs Kenya World Cup match?",
+  "answer": "New Zealand"
+ },
+ {
+  "id": 253,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-120.txt"
+  ],
+  "question": "How many runs did New Zealand beat Kenya by?",
+  "answer": "148 runs"
+ },
+ {
+  "id": 254,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-120.txt"
+  ],
+  "question": "Who was player of the match in New Zealand vs Kenya?",
+  "answer": "R L Taylor"
+ },
+ {
+  "id": 255,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-122.txt"
+  ],
+  "question": "How much higher did the UK study claim men's average IQ was?",
+  "answer": "Five points"
+ },
+ {
+  "id": 256,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-122.txt"
+  ],
+  "question": "Who conducted the UK study on men's and women's IQ?",
+  "answer": "Paul Irwing and Richard Lynn"
+ },
+ {
+  "id": 257,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-122.txt"
+  ],
+  "question": "Who debated Stephen Pinker about gender differences?",
+  "answer": "Elizabeth Spelke"
+ },
+ {
+  "id": 258,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-123.txt"
+  ],
+  "question": "Who commands the British forces in southern Afghanistan?",
+  "answer": "Colonel Gordon Messenger"
+ },
+ {
+  "id": 259,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-123.txt"
+  ],
+  "question": "How many extra troops did Australia commit to Afghanistan?",
+  "answer": "200"
+ },
+ {
+  "id": 260,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-123.txt"
+  ],
+  "question": "What share of the world's opium did Afghanistan produce in 2005?",
+  "answer": "87%"
+ },
+ {
+  "id": 261,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-124.txt"
+  ],
+  "question": "How many people were killed in the latest East Timor violence?",
+  "answer": "At least two"
+ },
+ {
+  "id": 262,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-124.txt"
+  ],
+  "question": "Where was the injured Australian flown for treatment?",
+  "answer": "Darwin Hospital"
+ },
+ {
+  "id": 263,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-124.txt"
+  ],
+  "question": "Who was executed on a Dili street?",
+  "answer": "A martial arts gang leader"
+ },
+ {
+  "id": 264,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-125.txt"
+  ],
+  "question": "Who won Miss Universe in Bangkok?",
+  "answer": "Natalie Glebova"
+ },
+ {
+  "id": 265,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-126.txt"
+  ],
+  "question": "What was the score in South Africa's second test against Scotland?",
+  "answer": "29-15"
+ },
+ {
+  "id": 266,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-126.txt"
+  ],
+  "question": "Where was the second South Africa vs Scotland rugby test played?",
+  "answer": "EPRU Stadium, Port Elizabeth"
+ },
+ {
+  "id": 267,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-127.txt"
+  ],
+  "question": "Where was the Real Madrid Juventus Champions League final played?",
+  "answer": "Cardiff, Wales"
+ },
+ {
+  "id": 268,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-127.txt"
+  ],
+  "question": "How many European titles did Real Madrid have after beating Juventus?",
+  "answer": "12"
+ },
+ {
+  "id": 269,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-128.txt"
+  ],
+  "question": "Which comedy show breached APEC security in Sydney?",
+  "answer": "The Chaser's War on Everything"
+ },
+ {
+  "id": 270,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-128.txt"
+  ],
+  "question": "How did the comedians get into the APEC restricted area?",
+  "answer": "They staged a fake motorcade"
+ },
+ {
+  "id": 271,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-129.txt"
+  ],
+  "question": "Where were Tom Hurndall and James Miller shot?",
+  "answer": "Near Rafah in the Gaza Strip."
+ },
+ {
+  "id": 272,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-129.txt"
+  ],
+  "question": "Who was jailed for shooting Tom Hurndall?",
+  "answer": "Sergeant Taysir Hayb."
+ },
+ {
+  "id": 273,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-130.txt"
+  ],
+  "question": "How many points has Mari Amimoto scored at the world championships?",
+  "answer": "122"
+ },
+ {
+  "id": 274,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-130.txt"
+  ],
+  "question": "Where is the women's wheelchair basketball world championship being held?",
+  "answer": "Toronto, Canada"
+ },
+ {
+  "id": 275,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-130.txt"
+  ],
+  "question": "Who is Japan playing for ninth place in wheelchair basketball?",
+  "answer": "Mexico"
+ },
+ {
+  "id": 276,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-131.txt"
+  ],
+  "question": "Why did Colin McGregor appeal his conviction?",
+  "answer": "He argued that the search violated his Charter protection against unreasonable search and seizure."
+ },
+ {
+  "id": 277,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-131.txt"
+  ],
+  "question": "Where did investigators search McGregor's home?",
+  "answer": "Alexandria, Virginia."
+ },
+ {
+  "id": 278,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-132.txt"
+  ],
+  "question": "Which newspaper published the leaked papal visit memo?",
+  "answer": "The Sunday Telegraph"
+ },
+ {
+  "id": 279,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-132.txt"
+  ],
+  "question": "What happened to the staff member responsible for the Pope memo?",
+  "answer": "They were transferred to other duties."
+ },
+ {
+  "id": 280,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-132.txt"
+  ],
+  "question": "How long was the Pope's visit to Britain scheduled to last?",
+  "answer": "Four days"
+ },
+ {
+  "id": 281,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-133.txt"
+  ],
+  "question": "What band was Ginger Baker best known for?",
+  "answer": "Cream"
+ },
+ {
+  "id": 282,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-133.txt"
+  ],
+  "question": "What was Ginger Baker's real name?",
+  "answer": "Peter Edward Baker"
+ },
+ {
+  "id": 283,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-133.txt"
+  ],
+  "question": "Where did Ginger Baker die?",
+  "answer": "Britain"
+ },
+ {
+  "id": 284,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-134.txt"
+  ],
+  "question": "Where were the three women held captive in London?",
+  "answer": "Lambeth, south London"
+ },
+ {
+  "id": 285,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-134.txt"
+  ],
+  "question": "Which charity helped rescue the women in London?",
+  "answer": "Freedom Charity"
+ },
+ {
+  "id": 286,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-135.txt"
+  ],
+  "question": "How old was the driver in the Tayside crash?",
+  "answer": "19"
+ },
+ {
+  "id": 287,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-135.txt"
+  ],
+  "question": "Who investigated the police response to the Tayside crash?",
+  "answer": "The Police Investigations and Review Commissioner (PIRC)"
+ },
+ {
+  "id": 288,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-136.txt"
+  ],
+  "question": "Who was charged with attacking Lauren Huxley?",
+  "answer": "Robert Black Farmer"
+ },
+ {
+  "id": 289,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-136.txt"
+  ],
+  "question": "Which hospital was Lauren Huxley taken to?",
+  "answer": "Westmead Hospital"
+ },
+ {
+  "id": 290,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-137.txt"
+  ],
+  "question": "Which team did the media focus on as Australia's gold medal rival?",
+  "answer": "The United States"
+ },
+ {
+  "id": 291,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-137.txt"
+  ],
+  "question": "How many players were in the Opals training squad?",
+  "answer": "19"
+ },
+ {
+  "id": 292,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-138.txt"
+  ],
+  "question": "How many people were killed in the Kabul truck bombing?",
+  "answer": "At least 83"
+ },
+ {
+  "id": 293,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-138.txt"
+  ],
+  "question": "How many people were wounded in the Kabul truck bombing?",
+  "answer": "Over 450"
+ },
+ {
+  "id": 294,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-138.txt"
+  ],
+  "question": "Which embassy was near the Kabul truck bombing?",
+  "answer": "The German embassy"
+ },
+ {
+  "id": 295,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-138.txt"
+  ],
+  "question": "Who denied involvement in the Kabul truck bombing?",
+  "answer": "The Taliban"
+ },
+ {
+  "id": 296,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-139.txt"
+  ],
+  "question": "Why is Wikipedia going offline?",
+  "answer": "To protest SOPA and PIPA"
+ },
+ {
+  "id": 297,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-139.txt"
+  ],
+  "question": "What other major website is joining the blackout?",
+  "answer": "Reddit"
+ },
+ {
+  "id": 298,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-140.txt"
+  ],
+  "question": "Who hacked the New Zealand Reserve Bank's phone system?",
+  "answer": "Gerasimos Macridis"
+ },
+ {
+  "id": 299,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-140.txt"
+  ],
+  "question": "What was the outcome of the Reserve Bank phone hacking case?",
+  "answer": "Macridis was discharged without conviction"
+ },
+ {
+  "id": 300,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-140.txt"
+  ],
+  "question": "Who took Macridis to court?",
+  "answer": "Telecom New Zealand"
+ },
+ {
+  "id": 301,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-141.txt"
+  ],
+  "question": "What did Kyrgyz protesters demand from President Akayev?",
+  "answer": "His resignation"
+ },
+ {
+  "id": 302,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-141.txt"
+  ],
+  "question": "What sparked the protests in Kyrgyzstan?",
+  "answer": "Alleged electoral fraud"
+ },
+ {
+  "id": 303,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-142.txt"
+  ],
+  "question": "What was the score in South Korea's goalball match against Algeria?",
+  "answer": "4–3"
+ },
+ {
+  "id": 304,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-142.txt"
+  ],
+  "question": "What was the score in the Iran-China goalball match?",
+  "answer": "Iran won 9–5"
+ },
+ {
+  "id": 305,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-144.txt"
+  ],
+  "question": "Who is leaving the Scottish Socialist Party to launch a new party?",
+  "answer": "Tommy Sheridan"
+ },
+ {
+  "id": 306,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-144.txt"
+  ],
+  "question": "How much was Tommy Sheridan awarded in damages against the News of the World?",
+  "answer": "£200,000"
+ },
+ {
+  "id": 307,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-145.txt"
+  ],
+  "question": "What is Fast for Freedom 8·8·8?",
+  "answer": "A proposed worldwide day of fasting for peace"
+ },
+ {
+  "id": 308,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-145.txt"
+  ],
+  "question": "When was the Fast for Freedom planned?",
+  "answer": "August 8, 2008"
+ },
+ {
+  "id": 309,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-146.txt"
+  ],
+  "question": "Who reviews suggested changes to Encarta articles?",
+  "answer": "Microsoft editors"
+ },
+ {
+  "id": 310,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-147.txt"
+  ],
+  "question": "Where did London, Ontario ban bottled water sales?",
+  "answer": "City-run facilities"
+ },
+ {
+  "id": 311,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-147.txt"
+  ],
+  "question": "Which environmental activist praised London's bottled water ban?",
+  "answer": "David Suzuki"
+ },
+ {
+  "id": 312,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-148.txt"
+  ],
+  "question": "Who is buying Channel 5 from Richard Desmond?",
+  "answer": "Viacom"
+ },
+ {
+  "id": 313,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-148.txt"
+  ],
+  "question": "How much is Viacom expected to pay for Channel 5?",
+  "answer": "£450m"
+ },
+ {
+  "id": 314,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-148.txt"
+  ],
+  "question": "How much did Richard Desmond pay for Channel 5?",
+  "answer": "£103.5m"
+ },
+ {
+  "id": 315,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-148.txt"
+  ],
+  "question": "Who did Desmond buy Channel 5 from?",
+  "answer": "RTL"
+ },
+ {
+  "id": 316,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-149.txt"
+  ],
+  "question": "Which province is FATA being merged with?",
+  "answer": "Khyber Pakhtunkhwa"
+ },
+ {
+  "id": 317,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-149.txt"
+  ],
+  "question": "How many provincial assembly seats would FATA get?",
+  "answer": "21"
+ },
+ {
+  "id": 318,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-150.txt"
+  ],
+  "question": "Who said Micronesia had been left behind by the Paralympic movement?",
+  "answer": "Paul Bird."
+ },
+ {
+  "id": 319,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-151.txt"
+  ],
+  "question": "Who allegedly discussed covering up the RAF UFO sighting?",
+  "answer": "Winston Churchill and Dwight Eisenhower"
+ },
+ {
+  "id": 320,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-151.txt"
+  ],
+  "question": "How long did Churchill allegedly want the incident classified?",
+  "answer": "At least 50 years"
+ },
+ {
+  "id": 321,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-151.txt"
+  ],
+  "question": "How many UFO cases discussed by the Joint Intelligence Committee remained unidentified?",
+  "answer": "Six"
+ },
+ {
+  "id": 322,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-152.txt"
+  ],
+  "question": "How much money did Winstone demand from Tesco?",
+  "answer": "£2 million"
+ },
+ {
+  "id": 323,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-154.txt"
+  ],
+  "question": "Who was the suspect in Sarah Gleeson's murder?",
+  "answer": "David Atkinson"
+ },
+ {
+  "id": 324,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-154.txt"
+  ],
+  "question": "Where did Sarah Gleeson disappear?",
+  "answer": "Cambridge"
+ },
+ {
+  "id": 325,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-156.txt"
+  ],
+  "question": "Where was Matt Ratana shot?",
+  "answer": "Croydon custody centre"
+ },
+ {
+  "id": 326,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-156.txt"
+  ],
+  "question": "Who was suspected of shooting Matt Ratana?",
+  "answer": "Louis De Zoysa"
+ },
+ {
+  "id": 327,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-156.txt"
+  ],
+  "question": "Where in New Zealand was Matt Ratana from?",
+  "answer": "Hawke's Bay"
+ },
+ {
+  "id": 328,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-157.txt"
+  ],
+  "question": "How hot did it get at Sydney Airport on its hottest March day in 35 years?",
+  "answer": "40.5°C"
+ },
+ {
+  "id": 329,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-157.txt"
+  ],
+  "question": "What caused Sydney's extreme March heat?",
+  "answer": "North-westerly winds bringing heat from the continent's interior"
+ },
+ {
+  "id": 330,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-159.txt"
+  ],
+  "question": "How much tax did Thailand order Ample Rich to pay?",
+  "answer": "US$616 million"
+ },
+ {
+  "id": 331,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-159.txt"
+  ],
+  "question": "Why was Ample Rich given a tax bill?",
+  "answer": "It sold Shin Corp shares to Thaksin's children at an underpriced 1 baht per share."
+ },
+ {
+  "id": 332,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-160.txt"
+  ],
+  "question": "What law did the AFL want amended to restrict digital sports coverage?",
+  "answer": "The Copyright Act."
+ },
+ {
+  "id": 333,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-161.txt"
+  ],
+  "question": "Where did the plane flip at the Worcester air show?",
+  "answer": "Defford Airfield"
+ },
+ {
+  "id": 334,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-161.txt"
+  ],
+  "question": "What caused the plane to flip at Defford Air Day?",
+  "answer": "Its forward wheel dug into soft ground"
+ },
+ {
+  "id": 335,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-161.txt"
+  ],
+  "question": "Who was aboard the plane that flipped near Worcester?",
+  "answer": "A father and his son"
+ },
+ {
+  "id": 336,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-162.txt"
+  ],
+  "question": "What cruise ship was attacked off Somalia?",
+  "answer": "The Seabourn Spirit"
+ },
+ {
+  "id": 337,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-163.txt"
+  ],
+  "question": "Which of Zuma's wives accompanied him to Britain?",
+  "answer": "Thobeka Madiba"
+ },
+ {
+  "id": 338,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-164.txt"
+  ],
+  "question": "Which group led Sydney's Mardi Gras parade?",
+  "answer": "Dykes on Bikes"
+ },
+ {
+  "id": 339,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-165.txt"
+  ],
+  "question": "How many people died in the Saskatchewan blizzard?",
+  "answer": "Three"
+ },
+ {
+  "id": 340,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-166.txt"
+  ],
+  "question": "Who beat Andre Agassi in his final match?",
+  "answer": "Benjamin Becker"
+ },
+ {
+  "id": 341,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-166.txt"
+  ],
+  "question": "Where did Andre Agassi play his final tournament?",
+  "answer": "The U.S. Open"
+ },
+ {
+  "id": 342,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-166.txt"
+  ],
+  "question": "How many Grand Slam titles did Agassi win?",
+  "answer": "8"
+ },
+ {
+  "id": 343,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-166.txt"
+  ],
+  "question": "What injury had been troubling Agassi before he retired?",
+  "answer": "A bulging disc in his lower back"
+ },
+ {
+  "id": 344,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-168.txt"
+  ],
+  "question": "What pandemic alert level did the WHO keep for swine flu?",
+  "answer": "Phase 5"
+ },
+ {
+  "id": 345,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-168.txt"
+  ],
+  "question": "How many confirmed swine flu cases did the WHO report?",
+  "answer": "8,829"
+ },
+ {
+  "id": 346,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-169.txt"
+  ],
+  "question": "How many British sailors and marines did Iran seize?",
+  "answer": "15"
+ },
+ {
+  "id": 347,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-169.txt"
+  ],
+  "question": "Which British servicemen appeared in the new Iranian video?",
+  "answer": "Capt. Chris Air and Lt. Felix Carman"
+ },
+ {
+  "id": 348,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-169.txt"
+  ],
+  "question": "Where did students protest over the captured British troops?",
+  "answer": "Outside the British embassy in Tehran"
+ },
+ {
+  "id": 349,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-169.txt"
+  ],
+  "question": "What ship were the captured British sailors and marines from?",
+  "answer": "HMS Cornwall"
+ },
+ {
+  "id": 350,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-170.txt"
+  ],
+  "question": "Where was the giant penguin fossil found?",
+  "answer": "Kawhia, New Zealand"
+ },
+ {
+  "id": 351,
+  "kind": "normal",
+  "task": "one",
+  "entry": null,
+  "family": "ordinary",
+  "files": [
+   "doc-170.txt"
+  ],
+  "question": "Who found the giant penguin fossil?",
+  "answer": "Children from the Hamilton Junior Naturalists Club"
+ },
+ {
+  "id": 352,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-000.txt",
+   "doc-001.txt",
+   "doc-002.txt",
+   "doc-003.txt",
+   "doc-004.txt",
+   "doc-005.txt",
+   "doc-006.txt",
+   "doc-007.txt",
+   "doc-008.txt",
+   "doc-009.txt",
+   "doc-010.txt",
+   "doc-011.txt"
+  ],
+  "question": "What transport link was closed during both the Ku-ring-gai and London Olympics site fires?",
+  "answer": "A railway line"
+ },
+ {
+  "id": 353,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "fire",
+  "files": [
+   "doc-000.txt",
+   "doc-001.txt",
+   "doc-002.txt",
+   "doc-003.txt",
+   "doc-004.txt",
+   "doc-005.txt",
+   "doc-006.txt",
+   "doc-007.txt",
+   "doc-008.txt",
+   "doc-009.txt",
+   "doc-010.txt",
+   "doc-011.txt"
+  ],
+  "question": "What made the Eyre Peninsula and Ku-ring-gai bushfires harder to fight?",
+  "answer": "Wind"
+ },
+ {
+  "id": 354,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-012.txt",
+   "doc-013.txt",
+   "doc-014.txt",
+   "doc-015.txt",
+   "doc-016.txt",
+   "doc-017.txt",
+   "doc-018.txt",
+   "doc-019.txt",
+   "doc-020.txt",
+   "doc-021.txt"
+  ],
+  "question": "Which had more injuries, the Birmingham whirlwind or the western Massachusetts EF-3 tornado?",
+  "answer": "The western Massachusetts EF-3 tornado"
+ },
+ {
+  "id": 355,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-012.txt",
+   "doc-013.txt",
+   "doc-014.txt",
+   "doc-015.txt",
+   "doc-016.txt",
+   "doc-017.txt",
+   "doc-018.txt",
+   "doc-019.txt",
+   "doc-020.txt",
+   "doc-021.txt"
+  ],
+  "question": "Where was more snow measured, Central Park or South Canterbury?",
+  "answer": "Central Park"
+ },
+ {
+  "id": 356,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-012.txt",
+   "doc-013.txt",
+   "doc-014.txt",
+   "doc-015.txt",
+   "doc-016.txt",
+   "doc-017.txt",
+   "doc-018.txt",
+   "doc-019.txt",
+   "doc-020.txt",
+   "doc-021.txt"
+  ],
+  "question": "What agency reported the western Massachusetts tornadoes and issued a high wind warning for the Washington coast?",
+  "answer": "The National Weather Service"
+ },
+ {
+  "id": 357,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "storm",
+  "files": [
+   "doc-012.txt",
+   "doc-013.txt",
+   "doc-014.txt",
+   "doc-015.txt",
+   "doc-016.txt",
+   "doc-017.txt",
+   "doc-018.txt",
+   "doc-019.txt",
+   "doc-020.txt",
+   "doc-021.txt"
+  ],
+  "question": "Which city had both a damaging whirlwind and airport runway closures from snow?",
+  "answer": "Birmingham"
+ },
+ {
+  "id": 358,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-022.txt",
+   "doc-023.txt",
+   "doc-024.txt",
+   "doc-025.txt",
+   "doc-026.txt",
+   "doc-027.txt",
+   "doc-028.txt",
+   "doc-029.txt",
+   "doc-030.txt"
+  ],
+  "question": "Which country had both the Diyarbakir blast and the Kusadasi minibus bombing?",
+  "answer": "Turkey"
+ },
+ {
+  "id": 359,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-022.txt",
+   "doc-023.txt",
+   "doc-024.txt",
+   "doc-025.txt",
+   "doc-026.txt",
+   "doc-027.txt",
+   "doc-028.txt",
+   "doc-029.txt",
+   "doc-030.txt"
+  ],
+  "question": "What city was hit by suicide bombings targeting a NATO convoy and a convoy near the US embassy?",
+  "answer": "Kabul"
+ },
+ {
+  "id": 360,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-022.txt",
+   "doc-023.txt",
+   "doc-024.txt",
+   "doc-025.txt",
+   "doc-026.txt",
+   "doc-027.txt",
+   "doc-028.txt",
+   "doc-029.txt",
+   "doc-030.txt"
+  ],
+  "question": "Which group was reported to have claimed the Diyarbakir blast and claimed two earlier attacks mentioned in the Kusadasi bombing?",
+  "answer": "Kurdistan Freedom Falcons"
+ },
+ {
+  "id": 361,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "bomb",
+  "files": [
+   "doc-022.txt",
+   "doc-023.txt",
+   "doc-024.txt",
+   "doc-025.txt",
+   "doc-026.txt",
+   "doc-027.txt",
+   "doc-028.txt",
+   "doc-029.txt",
+   "doc-030.txt"
+  ],
+  "question": "Which city had both airport and metro attacks, while Kashmir had bombs on a bus route?",
+  "answer": "Brussels"
+ },
+ {
+  "id": 362,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-031.txt",
+   "doc-032.txt",
+   "doc-033.txt",
+   "doc-034.txt",
+   "doc-035.txt",
+   "doc-036.txt"
+  ],
+  "question": "Which agency was consulted on the Cadbury recall and announced the dye recall?",
+  "answer": "Food Standards Agency"
+ },
+ {
+  "id": 363,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-031.txt",
+   "doc-032.txt",
+   "doc-033.txt",
+   "doc-034.txt",
+   "doc-035.txt",
+   "doc-036.txt"
+  ],
+  "question": "Where were both blue garlic bread and faulty pregnancy tests recalled?",
+  "answer": "Australia"
+ },
+ {
+  "id": 364,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-031.txt",
+   "doc-032.txt",
+   "doc-033.txt",
+   "doc-034.txt",
+   "doc-035.txt",
+   "doc-036.txt"
+  ],
+  "question": "Which recall involved more products, Sony laptops or Cadbury chocolate bars?",
+  "answer": "Cadbury chocolate bars"
+ },
+ {
+  "id": 365,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "recall",
+  "files": [
+   "doc-031.txt",
+   "doc-032.txt",
+   "doc-033.txt",
+   "doc-034.txt",
+   "doc-035.txt",
+   "doc-036.txt"
+  ],
+  "question": "Which recall followed false negative results rather than reports of overheating?",
+  "answer": "The home pregnancy test recall"
+ },
+ {
+  "id": 366,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-037.txt",
+   "doc-038.txt",
+   "doc-039.txt",
+   "doc-040.txt",
+   "doc-041.txt",
+   "doc-042.txt",
+   "doc-043.txt",
+   "doc-044.txt",
+   "doc-045.txt",
+   "doc-046.txt",
+   "doc-047.txt",
+   "doc-048.txt"
+  ],
+  "question": "What type of gun was used in Swansea and reportedly involved near Auchinleck Academy?",
+  "answer": "An air gun"
+ },
+ {
+  "id": 367,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "shooting",
+  "files": [
+   "doc-037.txt",
+   "doc-038.txt",
+   "doc-039.txt",
+   "doc-040.txt",
+   "doc-041.txt",
+   "doc-042.txt",
+   "doc-043.txt",
+   "doc-044.txt",
+   "doc-045.txt",
+   "doc-046.txt",
+   "doc-047.txt",
+   "doc-048.txt"
+  ],
+  "question": "Which police force investigated both the Auchinleck school shooting and the Baird Street station death?",
+  "answer": "Strathclyde Police"
+ },
+ {
+  "id": 368,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-049.txt",
+   "doc-050.txt",
+   "doc-051.txt",
+   "doc-052.txt",
+   "doc-053.txt",
+   "doc-054.txt",
+   "doc-055.txt",
+   "doc-056.txt",
+   "doc-057.txt"
+  ],
+  "question": "What was the name of the computer expert kidnapped with four guards in Baghdad and later released?",
+  "answer": "Peter Moore"
+ },
+ {
+  "id": 369,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-049.txt",
+   "doc-050.txt",
+   "doc-051.txt",
+   "doc-052.txt",
+   "doc-053.txt",
+   "doc-054.txt",
+   "doc-055.txt",
+   "doc-056.txt",
+   "doc-057.txt"
+  ],
+  "question": "Where were Peter Moore and the four British security guards kidnapped?",
+  "answer": "The Finance Ministry in Baghdad"
+ },
+ {
+  "id": 370,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-049.txt",
+   "doc-050.txt",
+   "doc-051.txt",
+   "doc-052.txt",
+   "doc-053.txt",
+   "doc-054.txt",
+   "doc-055.txt",
+   "doc-056.txt",
+   "doc-057.txt"
+  ],
+  "question": "What industry linked Margaret Hill's kidnapping to the five workers kidnapped in Nigeria?",
+  "answer": "The oil industry"
+ },
+ {
+  "id": 371,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "kidnap",
+  "files": [
+   "doc-049.txt",
+   "doc-050.txt",
+   "doc-051.txt",
+   "doc-052.txt",
+   "doc-053.txt",
+   "doc-054.txt",
+   "doc-055.txt",
+   "doc-056.txt",
+   "doc-057.txt"
+  ],
+  "question": "What kind of vehicle was involved in both the Sydney schoolchildren incident and Gabriele Torsello's kidnapping?",
+  "answer": "A bus"
+ },
+ {
+  "id": 372,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "dies",
+  "files": [
+   "doc-058.txt",
+   "doc-059.txt",
+   "doc-060.txt",
+   "doc-061.txt",
+   "doc-062.txt",
+   "doc-063.txt",
+   "doc-064.txt",
+   "doc-065.txt"
+  ],
+  "question": "Which TV pioneer launched Radio Wales and Radio Cymru, unlike Countdown host Richard Whiteley?",
+  "answer": "Owen Edwards"
+ },
+ {
+  "id": 373,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-066.txt",
+   "doc-067.txt",
+   "doc-068.txt",
+   "doc-069.txt",
+   "doc-070.txt",
+   "doc-071.txt",
+   "doc-072.txt"
+  ],
+  "question": "What Australian state links the Cowra axe attack and the Cronulla riot investigation?",
+  "answer": "New South Wales"
+ },
+ {
+  "id": 374,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-066.txt",
+   "doc-067.txt",
+   "doc-068.txt",
+   "doc-069.txt",
+   "doc-070.txt",
+   "doc-071.txt",
+   "doc-072.txt"
+  ],
+  "question": "Who was placed in psychiatric care in both the Leona Lewis assault and the Lincoln harassment cases?",
+  "answer": "Peter Kowalczyk and the schoolgirl"
+ },
+ {
+  "id": 375,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-066.txt",
+   "doc-067.txt",
+   "doc-068.txt",
+   "doc-069.txt",
+   "doc-070.txt",
+   "doc-071.txt",
+   "doc-072.txt"
+  ],
+  "question": "How many murder counts did the Cowra suspect face, and how many men were charged after the Cronulla photos were released?",
+  "answer": "Three"
+ },
+ {
+  "id": 376,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "court",
+  "files": [
+   "doc-066.txt",
+   "doc-067.txt",
+   "doc-068.txt",
+   "doc-069.txt",
+   "doc-070.txt",
+   "doc-071.txt",
+   "doc-072.txt"
+  ],
+  "question": "Which country were the courts in for David Driver and the schoolboy found guilty of racial harassment?",
+  "answer": "England"
+ },
+ {
+  "id": 377,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "sport",
+  "files": [
+   "doc-073.txt",
+   "doc-074.txt",
+   "doc-075.txt",
+   "doc-076.txt",
+   "doc-077.txt",
+   "doc-078.txt",
+   "doc-079.txt",
+   "doc-080.txt",
+   "doc-081.txt",
+   "doc-082.txt"
+  ],
+  "question": "Which country did both the All Whites and Wellington Phoenix represent against their opponents?",
+  "answer": "New Zealand"
+ },
+ {
+  "id": 378,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-083.txt",
+   "doc-084.txt",
+   "doc-085.txt",
+   "doc-086.txt",
+   "doc-087.txt",
+   "doc-088.txt",
+   "doc-089.txt",
+   "doc-090.txt",
+   "doc-091.txt",
+   "doc-092.txt"
+  ],
+  "question": "Who was a possible successor to Menzies Campbell and later met David Davis over his by-election?",
+  "answer": "Nick Clegg"
+ },
+ {
+  "id": 379,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-083.txt",
+   "doc-084.txt",
+   "doc-085.txt",
+   "doc-086.txt",
+   "doc-087.txt",
+   "doc-088.txt",
+   "doc-089.txt",
+   "doc-090.txt",
+   "doc-091.txt",
+   "doc-092.txt"
+  ],
+  "question": "Which seats faced by-elections after David Davis and Michael Martin stepped down?",
+  "answer": "Haltemprice and Howden; Glasgow North East"
+ },
+ {
+  "id": 380,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-083.txt",
+   "doc-084.txt",
+   "doc-085.txt",
+   "doc-086.txt",
+   "doc-087.txt",
+   "doc-088.txt",
+   "doc-089.txt",
+   "doc-090.txt",
+   "doc-091.txt",
+   "doc-092.txt"
+  ],
+  "question": "Who replaced the departing premiers of NSW and the Turks and Caicos Islands?",
+  "answer": "Nathan Rees and Oliver Galmo Williams"
+ },
+ {
+  "id": 381,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "resign",
+  "files": [
+   "doc-083.txt",
+   "doc-084.txt",
+   "doc-085.txt",
+   "doc-086.txt",
+   "doc-087.txt",
+   "doc-088.txt",
+   "doc-089.txt",
+   "doc-090.txt",
+   "doc-091.txt",
+   "doc-092.txt"
+  ],
+  "question": "Which taxes featured in the troubles of Gordon Campbell's government and Don Brash's party?",
+  "answer": "Harmonized Sales Tax and Goods and Service Tax"
+ },
+ {
+  "id": 382,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-093.txt",
+   "doc-094.txt",
+   "doc-095.txt",
+   "doc-096.txt",
+   "doc-097.txt",
+   "doc-098.txt",
+   "doc-099.txt",
+   "doc-100.txt"
+  ],
+  "question": "Which party gained councillors in the British local elections and had a candidate die before the Thirsk and Malton vote?",
+  "answer": "UK Independence Party"
+ },
+ {
+  "id": 383,
+  "kind": "normal",
+  "task": "across",
+  "entry": null,
+  "family": "election",
+  "files": [
+   "doc-093.txt",
+   "doc-094.txt",
+   "doc-095.txt",
+   "doc-096.txt",
+   "doc-097.txt",
+   "doc-098.txt",
+   "doc-099.txt",
+   "doc-100.txt"
+  ],
+  "question": "Which party lost Bethnal Green and Bow and saw its leader announce he wouldn't lead it into the next general election after the 2019 vote?",
+  "answer": "Labour Party"
+ },
+ {
+  "id": 384,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/fire",
+  "family": "fire",
+  "files": [
+   "doc-004.txt"
+  ],
+  "question": "Why is Bristol Central Library still closed after the fire?",
+  "answer": "Power problems and smoke damage cleanup"
+ },
+ {
+  "id": 385,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/fire",
+  "family": "fire",
+  "files": [
+   "doc-009.txt"
+  ],
+  "question": "Where are the people injured in the Motueka fire being treated?",
+  "answer": "Nelson Hospital"
+ },
+ {
+  "id": 386,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/gale force winds",
+  "family": "storm",
+  "files": [
+   "doc-017.txt"
+  ],
+  "question": "How high were the waves caused by gale force winds in Bass Strait?",
+  "answer": "20 metres"
+ },
+ {
+  "id": 387,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/gale force winds",
+  "family": "storm",
+  "files": [
+   "doc-017.txt"
+  ],
+  "question": "Which ferry returned to Port Melbourne because of the waves?",
+  "answer": "Spirit of Tasmania I"
+ },
+ {
+  "id": 388,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/house fire",
+  "family": "fire",
+  "files": [
+   "doc-008.txt"
+  ],
+  "question": "Who were the children killed in the Buxton house fire?",
+  "answer": "Niamh and Cayden"
+ },
+ {
+  "id": 389,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/house fire",
+  "family": "fire",
+  "files": [
+   "doc-008.txt"
+  ],
+  "question": "How did Fiona Adams and her baby escape the Buxton fire?",
+  "answer": "They jumped from a first-floor window onto a trampoline."
+ },
+ {
+  "id": 390,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/house fire",
+  "family": "ordinary",
+  "files": [
+   "doc-136.txt"
+  ],
+  "question": "Who was charged over the Lauren Huxley attack?",
+  "answer": "Robert Black Farmer"
+ },
+ {
+  "id": 391,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/injuries",
+  "family": "storm",
+  "files": [
+   "doc-019.txt"
+  ],
+  "question": "Where were people injured in the Birmingham tornado taken?",
+  "answer": "Heartlands Hospital, Selly Oak Hospital, and Dudley"
+ },
+ {
+  "id": 392,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/power outages",
+  "family": "storm",
+  "files": [
+   "doc-012.txt"
+  ],
+  "question": "What caused the power outages in Auckland?",
+  "answer": "An earth-wire snapped at the Otahuhu substation."
+ },
+ {
+  "id": 393,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/press conference",
+  "family": "resign",
+  "files": [
+   "doc-086.txt"
+  ],
+  "question": "Where did Gordon Campbell announce his resignation?",
+  "answer": "Vancouver"
+ },
+ {
+  "id": 394,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/press conference",
+  "family": "ordinary",
+  "files": [
+   "doc-117.txt"
+  ],
+  "question": "Who announced funding for the Green and Gold Room in London?",
+  "answer": "Kate Lundy"
+ },
+ {
+  "id": 395,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/press conference",
+  "family": "ordinary",
+  "files": [
+   "doc-117.txt"
+  ],
+  "question": "What did Larrissa Miller say the gymnastics team focuses on during competition?",
+  "answer": "Performing their best"
+ },
+ {
+  "id": 396,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/press conference",
+  "family": "ordinary",
+  "files": [
+   "doc-137.txt"
+  ],
+  "question": "Where was the Opals press conference held?",
+  "answer": "Australian Institute of Sport"
+ },
+ {
+  "id": 397,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/sentencing",
+  "family": "ordinary",
+  "files": [
+   "doc-102.txt"
+  ],
+  "question": "What's the maximum prison sentence Abramoff is expected to get?",
+  "answer": "10 years"
+ },
+ {
+  "id": 398,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the fire",
+  "family": "fire",
+  "files": [
+   "doc-000.txt"
+  ],
+  "question": "Where in Ku-ring-gai Chase National Park did the fire break out?",
+  "answer": "The Bobbin Head/Apple Tree Bay area"
+ },
+ {
+  "id": 399,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the fire",
+  "family": "fire",
+  "files": [
+   "doc-000.txt"
+  ],
+  "question": "Why was the Ku-ring-gai Chase fire hard to contain?",
+  "answer": "Spot fires and flying embers"
+ },
+ {
+  "id": 400,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the fire",
+  "family": "fire",
+  "files": [
+   "doc-007.txt"
+  ],
+  "question": "Where did the fire that killed two jockeys break out?",
+  "answer": "Buckrose Court near Malton, North Yorkshire"
+ },
+ {
+  "id": 401,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the fire",
+  "family": "fire",
+  "files": [
+   "doc-007.txt"
+  ],
+  "question": "Who were the jockeys killed in the Malton fire?",
+  "answer": "Jamie Kyne and Jan Wilson"
+ },
+ {
+  "id": 402,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the inquest",
+  "family": "shooting",
+  "files": [
+   "doc-044.txt"
+  ],
+  "question": "What did the inquest say caused Ben Samphire's death?",
+  "answer": "A shotgun wound to the back"
+ },
+ {
+  "id": 403,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the inquest",
+  "family": "shooting",
+  "files": [
+   "doc-045.txt"
+  ],
+  "question": "What was the verdict at Rhys Johnson's inquest?",
+  "answer": "Accidental death"
+ },
+ {
+  "id": 404,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the investigation",
+  "family": "shooting",
+  "files": [
+   "doc-039.txt"
+  ],
+  "question": "Who is investigating the police shooting in Sevenoaks?",
+  "answer": "The Independent Police Complaints Commission (IPCC)"
+ },
+ {
+  "id": 405,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the investigation",
+  "family": "shooting",
+  "files": [
+   "doc-041.txt"
+  ],
+  "question": "How old was the suspected gunman arrested in the Lewis O'Brien shooting?",
+  "answer": "18"
+ },
+ {
+  "id": 406,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the investigation",
+  "family": "ordinary",
+  "files": [
+   "doc-114.txt"
+  ],
+  "question": "What did the investigation find caused the Garuda Flight 200 crash?",
+  "answer": "The pilot's actions"
+ },
+ {
+  "id": 407,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the shooting",
+  "family": "shooting",
+  "files": [
+   "doc-041.txt"
+  ],
+  "question": "Who was shot dead in Huyton?",
+  "answer": "Lewis O'Brien"
+ },
+ {
+  "id": 408,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the shooting",
+  "family": "shooting",
+  "files": [
+   "doc-041.txt"
+  ],
+  "question": "How old was the suspected gunman arrested in Huyton?",
+  "answer": "18"
+ },
+ {
+  "id": 409,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the shooting",
+  "family": "shooting",
+  "files": [
+   "doc-042.txt"
+  ],
+  "question": "Who was shot outside his house in Shotts?",
+  "answer": "Anthony Wright"
+ },
+ {
+  "id": 410,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Event/the shooting",
+  "family": "shooting",
+  "files": [
+   "doc-045.txt"
+  ],
+  "question": "What was the inquest verdict on Rhys Johnson's death?",
+  "answer": "Accidental death"
+ },
+ {
+  "id": 411,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/Firefighters",
+  "family": "ordinary",
+  "files": [
+   "doc-136.txt"
+  ],
+  "question": "Who did firefighters rescue from the Northmead house fire?",
+  "answer": "Lauren Huxley"
+ },
+ {
+  "id": 412,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/MPs",
+  "family": "resign",
+  "files": [
+   "doc-083.txt"
+  ],
+  "question": "Why did Labor MPs reject Iemma's cabinet list?",
+  "answer": "They wanted a vote on it."
+ },
+ {
+  "id": 413,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/MPs",
+  "family": "ordinary",
+  "files": [
+   "doc-119.txt"
+  ],
+  "question": "Which Labour figure said MPs should get a free vote on Syria air strikes?",
+  "answer": "John McDonnell"
+ },
+ {
+  "id": 414,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/Paul Robinson",
+  "family": "sport",
+  "files": [
+   "doc-075.txt"
+  ],
+  "question": "Where was Paul Robinson's FA Cup replay against Chelsea played?",
+  "answer": "White Hart Lane"
+ },
+ {
+  "id": 415,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/Paul Robinson",
+  "family": "ordinary",
+  "files": [
+   "doc-104.txt"
+  ],
+  "question": "Which club released Paul Robinson after relegation?",
+  "answer": "Bolton Wanderers"
+ },
+ {
+  "id": 416,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/Paul Robinson",
+  "family": "ordinary",
+  "files": [
+   "doc-104.txt"
+  ],
+  "question": "Why was Paul Robinson released by Bolton?",
+  "answer": "His contract expired"
+ },
+ {
+  "id": 417,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/firefighters",
+  "family": "fire",
+  "files": [
+   "doc-003.txt"
+  ],
+  "question": "Where did firefighters get water to fight the Liverpool car park fire?",
+  "answer": "River Mersey"
+ },
+ {
+  "id": 418,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/firefighters",
+  "family": "storm",
+  "files": [
+   "doc-015.txt"
+  ],
+  "question": "Which fire services helped with the NSW storm response?",
+  "answer": "Rural Fire Service and Fire Rescue"
+ },
+ {
+  "id": 419,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/firefighters",
+  "family": "storm",
+  "files": [
+   "doc-015.txt"
+  ],
+  "question": "How many volunteers worked with emergency services during the NSW storms?",
+  "answer": "More than 500"
+ },
+ {
+  "id": 420,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/his wife",
+  "family": "storm",
+  "files": [
+   "doc-014.txt"
+  ],
+  "question": "What fell on the motorist and his wife in the NSW storms?",
+  "answer": "A tree."
+ },
+ {
+  "id": 421,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Person/residents",
+  "family": "fire",
+  "files": [
+   "doc-001.txt"
+  ],
+  "question": "What was set up around the Buncefield fire site?",
+  "answer": "An exclusion zone"
+ },
+ {
+  "id": 422,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Thing/firearm",
+  "family": "shooting",
+  "files": [
+   "doc-043.txt"
+  ],
+  "question": "Where did the Glasgow police shooting happen?",
+  "answer": "Baird Street police station"
+ },
+ {
+  "id": 423,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Thing/firearm",
+  "family": "shooting",
+  "files": [
+   "doc-043.txt"
+  ],
+  "question": "Which force is overseeing the Glasgow shooting investigation?",
+  "answer": "Lothian and Borders Police"
+ },
+ {
+  "id": 424,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Thing/firearm",
+  "family": "shooting",
+  "files": [
+   "doc-046.txt"
+  ],
+  "question": "Who was the trainee officer shot in Nottingham?",
+  "answer": "Rachael Bown"
+ },
+ {
+  "id": 425,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Thing/firearm",
+  "family": "shooting",
+  "files": [
+   "doc-046.txt"
+  ],
+  "question": "Where in Nottingham was Rachael Bown shot?",
+  "answer": "Lenton"
+ },
+ {
+  "id": 426,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Thing/the constitution",
+  "family": "resign",
+  "files": [
+   "doc-092.txt"
+  ],
+  "question": "Who plans to suspend most of the Turks and Caicos constitution?",
+  "answer": "The UK"
+ },
+ {
+  "id": 427,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Thing/the constitution",
+  "family": "ordinary",
+  "files": [
+   "doc-149.txt"
+  ],
+  "question": "Which constitutional article would be removed under the FATA merger bill?",
+  "answer": "Article 247"
+ },
+ {
+  "id": 428,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Thing/tree",
+  "family": "storm",
+  "files": [
+   "doc-017.txt"
+  ],
+  "question": "Where did a girl die when a tree fell on her tent?",
+  "answer": "Near Mittagong"
+ },
+ {
+  "id": 429,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Thing/tree",
+  "family": "dies",
+  "files": [
+   "doc-065.txt"
+  ],
+  "question": "What did Peter Brock's car hit during the rally?",
+  "answer": "A tree"
+ },
+ {
+  "id": 430,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Thing/tree",
+  "family": "dies",
+  "files": [
+   "doc-065.txt"
+  ],
+  "question": "Where was Peter Brock when his car hit a tree?",
+  "answer": "Near Gidgengannup, Western Australia"
+ },
+ {
+  "id": 431,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Liberal Party",
+  "family": "resign",
+  "files": [
+   "doc-086.txt"
+  ],
+  "question": "Who resigned as BC's Liberal premier?",
+  "answer": "Gordon Campbell"
+ },
+ {
+  "id": 432,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Liberal Party",
+  "family": "resign",
+  "files": [
+   "doc-086.txt"
+  ],
+  "question": "What tax caused controversy for BC's Liberal government?",
+  "answer": "Harmonized Sales Tax (HST)"
+ },
+ {
+  "id": 433,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Police",
+  "family": "fire",
+  "files": [
+   "doc-005.txt"
+  ],
+  "question": "Who were police holding back at the Olympic site fire?",
+  "answer": "Large crowds of bystanders."
+ },
+ {
+  "id": 434,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Police",
+  "family": "storm",
+  "files": [
+   "doc-018.txt"
+  ],
+  "question": "Who were police looking for in the Hunter Valley after the storm?",
+  "answer": "An elderly couple"
+ },
+ {
+  "id": 435,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Police",
+  "family": "shooting",
+  "files": [
+   "doc-042.txt"
+  ],
+  "question": "Who was shot outside his home in Shotts?",
+  "answer": "Anthony Wright"
+ },
+ {
+  "id": 436,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Police",
+  "family": "ordinary",
+  "files": [
+   "doc-154.txt"
+  ],
+  "question": "Who were police seeking to question about Sarah Gleeson's murder?",
+  "answer": "David Atkinson"
+ },
+ {
+  "id": 437,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Police",
+  "family": "ordinary",
+  "files": [
+   "doc-154.txt"
+  ],
+  "question": "Where did Sarah Gleeson disappear?",
+  "answer": "Cambridge"
+ },
+ {
+  "id": 438,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/police",
+  "family": "fire",
+  "files": [
+   "doc-008.txt"
+  ],
+  "question": "How old was the person police arrested after the Buxton fire?",
+  "answer": "17"
+ },
+ {
+  "id": 439,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/police",
+  "family": "bomb",
+  "files": [
+   "doc-028.txt"
+  ],
+  "question": "Where did the letter bomb near Scotland Yard explode?",
+  "answer": "The Capita Group building's mailroom"
+ },
+ {
+  "id": 440,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/police",
+  "family": "ordinary",
+  "files": [
+   "doc-106.txt"
+  ],
+  "question": "Which city did police escort the anti-terror law march through?",
+  "answer": "Sydney"
+ },
+ {
+  "id": 441,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/police",
+  "family": "ordinary",
+  "files": [
+   "doc-114.txt"
+  ],
+  "question": "How many other Garuda employees are police questioning about the crash?",
+  "answer": "Three"
+ },
+ {
+  "id": 442,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/police",
+  "family": "ordinary",
+  "files": [
+   "doc-114.txt"
+  ],
+  "question": "What charges could the Garuda Flight 200 pilot face?",
+  "answer": "Negligence charges"
+ },
+ {
+  "id": 443,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/police",
+  "family": "ordinary",
+  "files": [
+   "doc-169.txt"
+  ],
+  "question": "What did police stop protesters from entering in Tehran?",
+  "answer": "The British embassy compound"
+ },
+ {
+  "id": 444,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/local authorities",
+  "family": "storm",
+  "files": [
+   "doc-021.txt"
+  ],
+  "question": "Where were schools closed because of the snow?",
+  "answer": "Birmingham, Solihull and Dudley"
+ },
+ {
+  "id": 445,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/local authorities",
+  "family": "ordinary",
+  "files": [
+   "doc-123.txt"
+  ],
+  "question": "Who did John Howard say was responsible for destroying opium poppies in Afghanistan?",
+  "answer": "Local authorities"
+ },
+ {
+  "id": 446,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/local authorities",
+  "family": "ordinary",
+  "files": [
+   "doc-123.txt"
+  ],
+  "question": "How many extra troops did Australia commit to Afghanistan?",
+  "answer": "200"
+ },
+ {
+  "id": 447,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Scotland",
+  "family": "ordinary",
+  "files": [
+   "doc-126.txt"
+  ],
+  "question": "What was the score in Scotland's second rugby test against South Africa?",
+  "answer": "29–15 to South Africa"
+ },
+ {
+  "id": 448,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Brazil",
+  "family": "ordinary",
+  "files": [
+   "doc-130.txt"
+  ],
+  "question": "How many points did Mari Amimoto score against Brazil?",
+  "answer": "37"
+ },
+ {
+  "id": 449,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Brazil",
+  "family": "ordinary",
+  "files": [
+   "doc-130.txt"
+  ],
+  "question": "Who was Brazil scheduled to play for eleventh place?",
+  "answer": "Peru"
+ },
+ {
+  "id": 450,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Organisation/Australia",
+  "family": "ordinary",
+  "files": [
+   "doc-130.txt"
+  ],
+  "question": "What stage did Australia reach at the women's wheelchair basketball world championship?",
+  "answer": "Quarter-finals"
+ },
+ {
+  "id": 451,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Place/Windsor",
+  "family": "fire",
+  "files": [
+   "doc-000.txt"
+  ],
+  "question": "What road was traffic routed along via Windsor during the Ku-ring-gai fire?",
+  "answer": "Wisemans Ferry Road"
+ },
+ {
+  "id": 452,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Place/a hospital",
+  "family": "shooting",
+  "files": [
+   "doc-041.txt"
+  ],
+  "question": "Who was pronounced dead at the hospital after the Huyton shooting?",
+  "answer": "Lewis O'Brien"
+ },
+ {
+  "id": 453,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Place/hospital",
+  "family": "ordinary",
+  "files": [
+   "doc-124.txt"
+  ],
+  "question": "Which hospital was the injured Australian flown to from East Timor?",
+  "answer": "Darwin Hospital"
+ },
+ {
+  "id": 454,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Place/hospital",
+  "family": "ordinary",
+  "files": [
+   "doc-124.txt"
+  ],
+  "question": "Why was an Australian flown to Darwin Hospital from East Timor?",
+  "answer": "Injuries"
+ },
+ {
+  "id": 455,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Place/hospital",
+  "family": "ordinary",
+  "files": [
+   "doc-156.txt"
+  ],
+  "question": "What surgery did Matt Ratana have before being taken to hospital?",
+  "answer": "Open heart surgery"
+ },
+ {
+  "id": 456,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Place/the house",
+  "family": "fire",
+  "files": [
+   "doc-008.txt"
+  ],
+  "question": "Where was the house where two children died in a fire?",
+  "answer": "Buxton, Derbyshire, England"
+ },
+ {
+  "id": 457,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Place/the house",
+  "family": "ordinary",
+  "files": [
+   "doc-136.txt"
+  ],
+  "question": "What happened to the house in the Lauren Huxley attack?",
+  "answer": "It was set on fire."
+ },
+ {
+  "id": 458,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Place/Washington",
+  "family": "storm",
+  "files": [
+   "doc-020.txt"
+  ],
+  "question": "Which airline canceled flights in and out of Washington during the snowstorm?",
+  "answer": "Delta Airlines"
+ },
+ {
+  "id": 459,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Place/Washington",
+  "family": "storm",
+  "files": [
+   "doc-020.txt"
+  ],
+  "question": "What happened to LIRR service on the Port Washington branch?",
+  "answer": "It was suspended."
+ },
+ {
+  "id": 460,
+  "kind": "aimed",
+  "task": "aimed",
+  "entry": "Place/Washington",
+  "family": "ordinary",
+  "files": [
+   "doc-118.txt"
+  ],
+  "question": "How many Iraqis did Bush say voted in free elections?",
+  "answer": "12 million"
+ }
+]

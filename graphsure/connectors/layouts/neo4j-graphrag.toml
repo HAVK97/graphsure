@@ -1,0 +1,14 @@
+# Graphs made by Neo4j's own neo4j-graphrag package.
+[things]
+match = "(thing:__Entity__)-[:FROM_CHUNK]->(chunk:Chunk)-[:FROM_DOCUMENT]->(doc:Document)"
+name = "thing.name"
+source = "coalesce(chunk.trust_source, doc.path)"
+text = "chunk.text"
+order = "doc.path, chunk.index"
+
+[links]
+# trust_from is only there if our check ran during the build. It holds the documents that a link came from.
+match = "(thing:__Entity__)-[link]->(other:__Entity__) UNWIND coalesce([x IN link.trust_from | split(x, '\\n')[0]], ['']) AS came"
+source = "came"
+thing = "thing.name"
+other = "other.name"

@@ -1,0 +1,768 @@
+{
+ "fixed": [
+  [
+   "Car Crash",
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt",
+   "Car Crash [salvage-crew-boards-grounded-ship-in-newcastle-australia.txt]"
+  ],
+  [
+   "US Geological Survey",
+   "heavy-earthquake-hits-sumatra-indonesia.txt",
+   "U.S. Geological Survey"
+  ],
+  [
+   "US Geological Survey",
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt",
+   "U.S. Geological Survey"
+  ],
+  [
+   "BBC",
+   "heavy-earthquake-hits-sumatra-indonesia.txt",
+   "British Broadcasting Corporation"
+  ],
+  [
+   "BBC",
+   "former-head-of-comedy-for-the-bbc-geoffrey-perkins-dies-in-a.txt",
+   "British Broadcasting Corporation"
+  ],
+  [
+   "BBC",
+   "uk-media-apparently-conflict-with-scots-law-in-mikaeel-kular.txt",
+   "British Broadcasting Corporation"
+  ],
+  [
+   "BBC",
+   "kofi-annan-iraq-situation-much-worse-than-civil-war.txt",
+   "British Broadcasting Corporation"
+  ],
+  [
+   "BBC",
+   "historian-beckett-names-thatcher-attlee-greatest-brit-pms.txt",
+   "British Broadcasting Corporation"
+  ],
+  [
+   "BBC",
+   "british-jazz-musician-john-dankworth-dies-aged-82.txt",
+   "British Broadcasting Corporation"
+  ],
+  [
+   "BBC",
+   "as-the-eurovision-entrants-return-home-the-home-crowds-weigh.txt",
+   "British Broadcasting Corporation"
+  ],
+  [
+   "Vanuatu Earthquake",
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt",
+   "Vanuatu Earthquake [vanuatu-hit-by-7-2-magnitude-earthquake.txt]"
+  ],
+  [
+   "Tsunami Warning",
+   "massive-earthquake-hits-indonesia-no-tsunami-risk.txt",
+   "Tsunami Warning [massive-earthquake-hits-indonesia-no-tsunami-risk.txt]"
+  ],
+  [
+   "Aftershocks",
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt",
+   "Aftershocks [magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt]"
+  ],
+  [
+   "Port-Vila",
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt",
+   "Port Vila"
+  ],
+  [
+   "USGS",
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt",
+   "United States Geological Survey"
+  ],
+  [
+   "Earthquake",
+   "australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt",
+   "Earthquake [australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt]"
+  ],
+  [
+   "Earthquake",
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt",
+   "Earthquake [strong-earthquake-near-solomon-islands-tsunami-reported.txt]"
+  ],
+  [
+   "Victoria",
+   "major-rallies-escalate-teacher-strike-in-bc.txt",
+   "Victoria [major-rallies-escalate-teacher-strike-in-bc.txt]"
+  ],
+  [
+   "Driver",
+   "driver-hits-median-strip-rolls-vehicle-in-nsw-australia.txt",
+   "Driver [driver-hits-median-strip-rolls-vehicle-in-nsw-australia.txt]"
+  ],
+  [
+   "2005 Formula 1 season",
+   "fisichella-wins-australian-formula-1-grand-prix.txt",
+   "2005 Formula 1 Season"
+  ],
+  [
+   "Shiv Chanderpaul",
+   "2007-twenty20-world-championship-west-indies-vs-south-africa.txt",
+   "Shivnarine Chanderpaul"
+  ],
+  [
+   "Super 8 stage",
+   "2007-twenty20-world-championship-west-indies-vs-bangladesh.txt",
+   "Super 8 Stage"
+  ],
+  [
+   "Super 8",
+   "2007-cricket-world-cup-bangladesh-vs-australia.txt",
+   "Super 8 [2007-cricket-world-cup-bangladesh-vs-australia.txt]"
+  ],
+  [
+   "Strike Ballot",
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt",
+   "Strike Ballot [bbc-drops-programmes-as-third-of-staff-join-strike.txt]"
+  ],
+  [
+   "High Court",
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt",
+   "High Court [judge-jails-two-men-for-life-over-liam-aitchison-murder.txt]"
+  ],
+  [
+   "UK",
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "United Kingdom"
+  ],
+  [
+   "Government",
+   "major-rallies-escalate-teacher-strike-in-bc.txt",
+   "Government [major-rallies-escalate-teacher-strike-in-bc.txt]"
+  ],
+  [
+   "NUJ",
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "National Union of Journalists"
+  ],
+  [
+   "Teachers",
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "Teachers<|"
+  ],
+  [
+   "BC Teachers' Federation",
+   "major-rallies-escalate-teacher-strike-in-bc.txt",
+   "BC Teacher's Federation"
+  ],
+  [
+   "Children",
+   "two-children-killed-after-eating-poisonous-cake-in-iraq-nine.txt",
+   "Children [two-children-killed-after-eating-poisonous-cake-in-iraq-nine.txt]"
+  ],
+  [
+   "Court Trial",
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt",
+   "Court Trial [judge-jails-two-men-for-life-over-liam-aitchison-murder.txt]"
+  ],
+  [
+   "Jury",
+   "teenager-sentenced-to-four-years-for-manslaughter.txt",
+   "Jury [teenager-sentenced-to-four-years-for-manslaughter.txt]"
+  ],
+  [
+   "Jury",
+   "man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt",
+   "Jury [man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt]"
+  ],
+  [
+   "Jury",
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt",
+   "Jury [tonga-four-guilty-over-ferry-disaster-that-killed-74.txt]"
+  ],
+  [
+   "Hospital",
+   "two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt",
+   "Hospital [two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt]"
+  ],
+  [
+   "Court of Appeal",
+   "scottish-criminal-cases-review-commission-to-review-pan-am-f.txt",
+   "Court of Appeal [scottish-criminal-cases-review-commission-to-review-pan-am-f.txt]"
+  ],
+  [
+   "Amicus",
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt",
+   "AMICUS"
+  ],
+  [
+   "Breakfast",
+   "television-new-zealand-announces-job-losses-news-worst-hit.txt",
+   "Breakfast [television-new-zealand-announces-job-losses-news-worst-hit.txt]"
+  ],
+  [
+   "Passengers",
+   "plane-makes-emergency-water-landing-in-darwin-harbour.txt",
+   "Passengers [plane-makes-emergency-water-landing-in-darwin-harbour.txt]"
+  ],
+  [
+   "Passengers",
+   "kenya-airways-jet-with-at-least-114-on-board-crashes.txt",
+   "Passengers [kenya-airways-jet-with-at-least-114-on-board-crashes.txt]"
+  ],
+  [
+   "Passengers",
+   "passengers-evacuated-at-prague-airport-after-drawing-of-bomb.txt",
+   "Passengers [passengers-evacuated-at-prague-airport-after-drawing-of-bomb.txt]"
+  ],
+  [
+   "Aircraft",
+   "passengers-evacuated-at-prague-airport-after-drawing-of-bomb.txt",
+   "Aircraft [passengers-evacuated-at-prague-airport-after-drawing-of-bomb.txt]"
+  ],
+  [
+   "Storm",
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt",
+   "Storm [tonga-four-guilty-over-ferry-disaster-that-killed-74.txt]"
+  ],
+  [
+   "Helicopter",
+   "search-for-brazilian-plane-with-four-uk-passengers-called-of.txt",
+   "Helicopter [search-for-brazilian-plane-with-four-uk-passengers-called-of.txt]"
+  ],
+  [
+   "Helicopter",
+   "police-retrieve-body-of-american-tourist-on-hunting-holiday.txt",
+   "Helicopter [police-retrieve-body-of-american-tourist-on-hunting-holiday.txt]"
+  ],
+  [
+   "Daily Telegraph",
+   "u-s-fighter-jet-crashes-in-libya.txt",
+   "The Daily Telegraph"
+  ],
+  [
+   "Local Residents",
+   "gibraltar-police-investigate-suspicious-death.txt",
+   "Local Residents [gibraltar-police-investigate-suspicious-death.txt]"
+  ],
+  [
+   "AFP",
+   "kenya-airways-jet-with-at-least-114-on-board-crashes.txt",
+   "Agence France-Presse"
+  ],
+  [
+   "Weather Conditions",
+   "third-day-of-2007-nsw-fire-season-sees-46-fires-burning.txt",
+   "Weather Conditions [third-day-of-2007-nsw-fire-season-sees-46-fires-burning.txt]"
+  ],
+  [
+   "Government Forces",
+   "libya-rebels-edge-closer-to-tripoli.txt",
+   "Government Forces [libya-rebels-edge-closer-to-tripoli.txt]"
+  ],
+  [
+   "Daily Mail",
+   "as-the-eurovision-entrants-return-home-the-home-crowds-weigh.txt",
+   "The Daily Mail"
+  ]
+ ],
+ "perfect": [
+  [
+   "Car Crash",
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt",
+   "Car Crash [salvage-crew-boards-grounded-ship-in-newcastle-australia.txt]"
+  ],
+  [
+   "Fire Service",
+   "two-dead-after-car-crash-in-inverness-scotland.txt",
+   "Fire Service [two-dead-after-car-crash-in-inverness-scotland.txt]"
+  ],
+  [
+   "Emergency Services",
+   "two-dead-after-car-crash-in-inverness-scotland.txt",
+   "Emergency Services [two-dead-after-car-crash-in-inverness-scotland.txt]"
+  ],
+  [
+   "Emergency Services",
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt",
+   "Emergency Services [magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt]"
+  ],
+  [
+   "Emergency Services",
+   "british-airport-closed-after-small-jet-transporting-transpla.txt",
+   "Emergency Services [british-airport-closed-after-small-jet-transporting-transpla.txt]"
+  ],
+  [
+   "Emergency Services",
+   "red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt",
+   "Emergency Services [red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt]"
+  ],
+  [
+   "Emergency Services",
+   "boy-dies-after-falling-into-river-in-north-yorkshire-england.txt",
+   "Emergency Services [boy-dies-after-falling-into-river-in-north-yorkshire-england.txt]"
+  ],
+  [
+   "Emergency Services",
+   "baby-dies-after-being-found-abandoned-behind-shop-in-gwent-w.txt",
+   "Emergency Services [baby-dies-after-being-found-abandoned-behind-shop-in-gwent-w.txt]"
+  ],
+  [
+   "Vauxhall Vectra",
+   "two-die-in-two-car-crash-near-connel-scotland.txt",
+   "Vauxhall Vectra [two-die-in-two-car-crash-near-connel-scotland.txt]"
+  ],
+  [
+   "Pacific Tsunami Warning Centre",
+   "heavy-earthquake-hits-sumatra-indonesia.txt",
+   "Pacific Tsunami Warning Center"
+  ],
+  [
+   "Pacific Tsunami Warning Centre",
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt",
+   "Pacific Tsunami Warning Center"
+  ],
+  [
+   "Tsunami",
+   "two-strong-earthquakes-jolt-japan.txt",
+   "Tsunami [two-strong-earthquakes-jolt-japan.txt]"
+  ],
+  [
+   "Tsunami",
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt",
+   "Tsunami [strong-earthquake-near-solomon-islands-tsunami-reported.txt]"
+  ],
+  [
+   "Tsunami",
+   "massive-earthquake-hits-indonesia-no-tsunami-risk.txt",
+   "Tsunami [massive-earthquake-hits-indonesia-no-tsunami-risk.txt]"
+  ],
+  [
+   "Power Outages",
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt",
+   "Power Outages [vanuatu-hit-by-7-2-magnitude-earthquake.txt]"
+  ],
+  [
+   "Vanuatu Earthquake",
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt",
+   "Vanuatu Earthquake [vanuatu-hit-by-7-2-magnitude-earthquake.txt]"
+  ],
+  [
+   "Tsunami Warning",
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt",
+   "Tsunami Warning [powerful-earthquake-rocks-vanuatu-archipelago.txt]"
+  ],
+  [
+   "Tsunami Warning",
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt",
+   "Tsunami Warning [vanuatu-hit-by-7-2-magnitude-earthquake.txt]"
+  ],
+  [
+   "United States Geological Survey",
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt",
+   "US Geological Survey"
+  ],
+  [
+   "United States Geological Survey",
+   "two-strong-earthquakes-jolt-japan.txt",
+   "US Geological Survey"
+  ],
+  [
+   "United States Geological Survey",
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt",
+   "US Geological Survey"
+  ],
+  [
+   "Port Vila",
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt",
+   "Port-Vila"
+  ],
+  [
+   "Espiritu Santo",
+   "powerful-earthquake-rocks-vanuatu-archipelago.txt",
+   "Espíritu Santo"
+  ],
+  [
+   "Police",
+   "two-die-in-two-car-crash-near-connel-scotland.txt",
+   "Police [two-die-in-two-car-crash-near-connel-scotland.txt]"
+  ],
+  [
+   "Police",
+   "ferry-mv-suilven-sinks-in-suva-fiji.txt",
+   "Police [ferry-mv-suilven-sinks-in-suva-fiji.txt]"
+  ],
+  [
+   "Police",
+   "uk-media-apparently-conflict-with-scots-law-in-mikaeel-kular.txt",
+   "Police [uk-media-apparently-conflict-with-scots-law-in-mikaeel-kular.txt]"
+  ],
+  [
+   "Police",
+   "europe-marks-second-iraq-invasion-anniversary.txt",
+   "Police [europe-marks-second-iraq-invasion-anniversary.txt]"
+  ],
+  [
+   "Police",
+   "police-retrieve-body-of-american-tourist-on-hunting-holiday.txt",
+   "Police [police-retrieve-body-of-american-tourist-on-hunting-holiday.txt]"
+  ],
+  [
+   "U.S. Geological Survey",
+   "earthquake-kills-thousands-in-indonesia.txt",
+   "US Geological Survey"
+  ],
+  [
+   "U.S. Geological Survey",
+   "massive-earthquake-hits-indonesia-no-tsunami-risk.txt",
+   "US Geological Survey"
+  ],
+  [
+   "Aftershocks",
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt",
+   "Aftershocks [magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt]"
+  ],
+  [
+   "USGS",
+   "vanuatu-hit-by-7-2-magnitude-earthquake.txt",
+   "US Geological Survey"
+  ],
+  [
+   "Earthquake",
+   "magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt",
+   "Earthquake [magnitude-6-3-earthquake-hits-new-zealand-s-south-island-doz.txt]"
+  ],
+  [
+   "Earthquake",
+   "strong-earthquake-near-solomon-islands-tsunami-reported.txt",
+   "Earthquake [strong-earthquake-near-solomon-islands-tsunami-reported.txt]"
+  ],
+  [
+   "Victoria",
+   "major-rallies-escalate-teacher-strike-in-bc.txt",
+   "Victoria [major-rallies-escalate-teacher-strike-in-bc.txt]"
+  ],
+  [
+   "Australian Federal Government",
+   "australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt",
+   "Australian Government"
+  ],
+  [
+   "ABC News",
+   "australia-magnitude-5-9-earthquake-detected-in-north-east-vi.txt",
+   "Australian Broadcasting Corporation"
+  ],
+  [
+   "ABC News",
+   "stores-in-australia-lower-toilet-paper-limits-per-transactio.txt",
+   "Australian Broadcasting Corporation"
+  ],
+  [
+   "Driver",
+   "eight-children-taken-to-hospital-after-being-hit-by-car-in-s.txt",
+   "Driver [eight-children-taken-to-hospital-after-being-hit-by-car-in-s.txt]"
+  ],
+  [
+   "A Flintoff",
+   "2007-twenty20-world-championship-england-vs-zimbabwe.txt",
+   "Andrew Flintoff"
+  ],
+  [
+   "Red Bull",
+   "mark-webber-wins-2009-german-formula-one-grand-prix.txt",
+   "Red Bull Racing"
+  ],
+  [
+   "Red Bull",
+   "lewis-hamilton-wins-2008-british-grand-prix.txt",
+   "Red Bull Racing"
+  ],
+  [
+   "Red Bull",
+   "jenson-button-wins-2010-australian-grand-prix.txt",
+   "Red Bull Racing"
+  ],
+  [
+   "Red Bull",
+   "jenson-button-wins-2009-spanish-grand-prix.txt",
+   "Red Bull Racing"
+  ],
+  [
+   "Vodafone McLaren Mercedes",
+   "lewis-hamilton-wins-2008-british-grand-prix.txt",
+   "McLaren"
+  ],
+  [
+   "Vodafone McLaren Mercedes",
+   "lewis-hamilton-wins-2008-australian-grand-prix.txt",
+   "McLaren"
+  ],
+  [
+   "Silverstone",
+   "mark-webber-wins-2012-british-grand-prix.txt",
+   "Silverstone Circuit"
+  ],
+  [
+   "Silverstone",
+   "kimi-r-ikk-nen-wins-2007-british-grand-prix.txt",
+   "Silverstone Circuit"
+  ],
+  [
+   "M E Hussey",
+   "2007-twenty20-world-championship-england-vs-australia.txt",
+   "M E K Hussey"
+  ],
+  [
+   "Super 8 stage",
+   "2007-twenty20-world-championship-west-indies-vs-bangladesh.txt",
+   "Super 8 Stage"
+  ],
+  [
+   "Super 8",
+   "2007-twenty20-world-championship-india-vs-pakistan.txt",
+   "Super 8 [2007-twenty20-world-championship-india-vs-pakistan.txt]"
+  ],
+  [
+   "Melbourne Grand Prix Circuit",
+   "jenson-button-wins-2010-australian-grand-prix.txt",
+   "Albert Park Circuit"
+  ],
+  [
+   "Melbourne Grand Prix Circuit",
+   "jenson-button-wins-2009-australian-grand-prix-brawn-teammate.txt",
+   "Albert Park Circuit"
+  ],
+  [
+   "BrawnGP",
+   "jenson-button-wins-2009-spanish-grand-prix.txt",
+   "Brawn GP"
+  ],
+  [
+   "Drivers' Championship",
+   "kimi-r-ikk-nen-wins-2007-british-grand-prix.txt",
+   "Drivers' Championship [kimi-r-ikk-nen-wins-2007-british-grand-prix.txt]"
+  ],
+  [
+   "McLaren-Mercedes",
+   "kimi-r-ikk-nen-wins-2007-australian-grand-prix.txt",
+   "McLaren"
+  ],
+  [
+   "McLaren-Mercedes",
+   "kimi-r-ikk-nen-wins-2007-british-grand-prix.txt",
+   "McLaren"
+  ],
+  [
+   "Giancarlo Fisicella",
+   "kimi-r-ikk-nen-wins-2007-australian-grand-prix.txt",
+   "Giancarlo Fisichella"
+  ],
+  [
+   "Strike Ballot",
+   "uk-royal-mail-workers-vote-in-favour-of-strike-action.txt",
+   "Strike Ballot [uk-royal-mail-workers-vote-in-favour-of-strike-action.txt]"
+  ],
+  [
+   "High Court",
+   "prison-officers-strike-ends-in-england-and-wales.txt",
+   "High Court [prison-officers-strike-ends-in-england-and-wales.txt]"
+  ],
+  [
+   "UK",
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "United Kingdom"
+  ],
+  [
+   "Local Councils",
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "Local Councils [uk-public-sector-workers-strike-over-pension-rights.txt]"
+  ],
+  [
+   "Government",
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "Government [uk-public-sector-workers-strike-over-pension-rights.txt]"
+  ],
+  [
+   "AMICUS",
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "Amicus"
+  ],
+  [
+   "NUJ",
+   "uk-public-sector-workers-strike-over-pension-rights.txt",
+   "National Union of Journalists"
+  ],
+  [
+   "Britain",
+   "uk-border-officers-go-on-olympic-strike.txt",
+   "United Kingdom"
+  ],
+  [
+   "Britain",
+   "obituaries-january-28-february-3-2008.txt",
+   "United Kingdom"
+  ],
+  [
+   "Britain",
+   "kofi-annan-iraq-situation-much-worse-than-civil-war.txt",
+   "United Kingdom"
+  ],
+  [
+   "BC Teacher's Federation",
+   "major-rallies-escalate-teacher-strike-in-bc.txt",
+   "BC Teachers' Federation"
+  ],
+  [
+   "Children",
+   "two-children-killed-after-eating-poisonous-cake-in-iraq-nine.txt",
+   "Children [two-children-killed-after-eating-poisonous-cake-in-iraq-nine.txt]"
+  ],
+  [
+   "Court Trial",
+   "judge-jails-two-men-for-life-over-liam-aitchison-murder.txt",
+   "Court Trial [judge-jails-two-men-for-life-over-liam-aitchison-murder.txt]"
+  ],
+  [
+   "Jury",
+   "teenager-sentenced-to-four-years-for-manslaughter.txt",
+   "Jury [teenager-sentenced-to-four-years-for-manslaughter.txt]"
+  ],
+  [
+   "Jury",
+   "man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt",
+   "Jury [man-jailed-for-murder-of-doctor-in-south-yorkshire-england.txt]"
+  ],
+  [
+   "Jury",
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt",
+   "Jury [tonga-four-guilty-over-ferry-disaster-that-killed-74.txt]"
+  ],
+  [
+   "Hospital",
+   "two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt",
+   "Hospital [two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt]"
+  ],
+  [
+   "Court of Appeal",
+   "uk-serial-killer-joanne-dennehy-jailed-for-life.txt",
+   "Court of Appeal [uk-serial-killer-joanne-dennehy-jailed-for-life.txt]"
+  ],
+  [
+   "Crown",
+   "teenager-sentenced-to-four-years-for-manslaughter.txt",
+   "Crown [teenager-sentenced-to-four-years-for-manslaughter.txt]"
+  ],
+  [
+   "British Broadcasting Corporation",
+   "bbc-drops-programmes-as-third-of-staff-join-strike.txt",
+   "BBC"
+  ],
+  [
+   "Breakfast",
+   "television-new-zealand-announces-job-losses-news-worst-hit.txt",
+   "Breakfast [television-new-zealand-announces-job-losses-news-worst-hit.txt]"
+  ],
+  [
+   "Passengers",
+   "plane-makes-emergency-water-landing-in-darwin-harbour.txt",
+   "Passengers [plane-makes-emergency-water-landing-in-darwin-harbour.txt]"
+  ],
+  [
+   "Passengers",
+   "kenya-airways-jet-with-at-least-114-on-board-crashes.txt",
+   "Passengers [kenya-airways-jet-with-at-least-114-on-board-crashes.txt]"
+  ],
+  [
+   "Passengers",
+   "passengers-evacuated-at-prague-airport-after-drawing-of-bomb.txt",
+   "Passengers [passengers-evacuated-at-prague-airport-after-drawing-of-bomb.txt]"
+  ],
+  [
+   "Aircraft",
+   "salvage-crew-boards-grounded-ship-in-newcastle-australia.txt",
+   "Aircraft [salvage-crew-boards-grounded-ship-in-newcastle-australia.txt]"
+  ],
+  [
+   "Storm",
+   "tonga-four-guilty-over-ferry-disaster-that-killed-74.txt",
+   "Storm [tonga-four-guilty-over-ferry-disaster-that-killed-74.txt]"
+  ],
+  [
+   "British Royal Air Force",
+   "tornado-jet-crashes-in-scotland.txt",
+   "Royal Air Force"
+  ],
+  [
+   "Helicopter",
+   "tornado-jet-crashes-in-scotland.txt",
+   "Helicopter [tornado-jet-crashes-in-scotland.txt]"
+  ],
+  [
+   "Helicopter",
+   "search-for-brazilian-plane-with-four-uk-passengers-called-of.txt",
+   "Helicopter [search-for-brazilian-plane-with-four-uk-passengers-called-of.txt]"
+  ],
+  [
+   "Daily Telegraph",
+   "u-s-fighter-jet-crashes-in-libya.txt",
+   "The Daily Telegraph"
+  ],
+  [
+   "United Kingdom Ministry of Defence",
+   "two-separate-fighter-jet-crashes-kill-two-injure-two-in-afgh.txt",
+   "Ministry of Defence"
+  ],
+  [
+   "Local Residents",
+   "red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt",
+   "Local Residents [red-arrows-pilot-killed-at-2011-bournemouth-air-display.txt]"
+  ],
+  [
+   "Weather Conditions",
+   "third-day-of-2007-nsw-fire-season-sees-46-fires-burning.txt",
+   "Weather Conditions [third-day-of-2007-nsw-fire-season-sees-46-fires-burning.txt]"
+  ],
+  [
+   "Australian Bureau of Meteorology",
+   "queensland-braces-for-category-5-cyclone.txt",
+   "Bureau of Meteorology"
+  ],
+  [
+   "Radio 4",
+   "uk-media-apparently-conflict-with-scots-law-in-mikaeel-kular.txt",
+   "BBC Radio 4"
+  ],
+  [
+   "High Court in London",
+   "uk-media-apparently-conflict-with-scots-law-in-mikaeel-kular.txt",
+   "High Court of England and Wales"
+  ],
+  [
+   "Government Forces",
+   "libya-rebels-edge-closer-to-tripoli.txt",
+   "Government Forces [libya-rebels-edge-closer-to-tripoli.txt]"
+  ],
+  [
+   "Woolworths",
+   "stornoway-scotland-shop-wee-w-announces-imminent-closure.txt",
+   "Woolworths [stornoway-scotland-shop-wee-w-announces-imminent-closure.txt]"
+  ],
+  [
+   "International Criminal Tribunal for Yugoslavia",
+   "milo-evi-may-be-jailed-in-russia.txt",
+   "International Criminal Tribunal for the Former Yugoslavia"
+  ],
+  [
+   "ABC Australia",
+   "stores-in-australia-lower-toilet-paper-limits-per-transactio.txt",
+   "Australian Broadcasting Corporation"
+  ],
+  [
+   "British Ministry of Defence",
+   "15-royal-navy-sailors-captured-at-gunpoint-by-iranian-guards.txt",
+   "Ministry of Defence"
+  ],
+  [
+   "Daily Mail",
+   "as-the-eurovision-entrants-return-home-the-home-crowds-weigh.txt",
+   "The Daily Mail"
+  ]
+ ],
+ "comparisons": 726,
+ "tokens": 1652536
+}

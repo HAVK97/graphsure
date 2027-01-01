@@ -1,0 +1,316 @@
+{
+ "asked": [
+  [
+   "HMPPS",
+   "Her Majestys Prison and Probation Service"
+  ]
+ ],
+ "joins": [
+  {
+   "kept": "Energy Company Obligation",
+   "names": [
+    "ECO",
+    "Energy Company Obligation"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Climate Change Levy",
+   "names": [
+    "CCL",
+    "Climate Change Levy"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Renewables Obligation (RO)",
+   "names": [
+    "RO",
+    "Renewables Obligation (RO)"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Renewables Obligation (RO)",
+   "names": [
+    "RO",
+    "Renewables Obligation"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Statutory Nature Conservation Bodies (SNCBs)",
+   "names": [
+    "SNCBs",
+    "Statutory Nature Conservation Bodies (SNCBs)"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Natural Resources Wales (NRW)",
+   "names": [
+    "NRW",
+    "Natural Resources Wales (NRW)"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Sites of Special Scientific Interest (SSSIs)",
+   "names": [
+    "SSSI",
+    "Sites of Special Scientific Interest (SSSIs)"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Maritime and Coastguard Agency",
+   "names": [
+    "MCA",
+    "Maritime and Coastguard Agency"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Mycology Reference Laboratory",
+   "names": [
+    "MRL",
+    "Mycology Reference Laboratory"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Department of Energy & Climate Change",
+   "names": [
+    "DECC",
+    "Department of Energy & Climate Change"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Natural Resources Wales (NRW)",
+   "names": [
+    "NRW",
+    "Natural Resources Wales"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Sites of Special Scientific Interest (SSSIs)",
+   "names": [
+    "SSSI",
+    "Sites of Special Scientific Interest"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Sites of Special Scientific Interest (SSSIs)",
+   "names": [
+    "SSSI",
+    "Site of Special Scientific Interest"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Maritime and Coastguard Agency",
+   "names": [
+    "MCA",
+    "Maritime and Coastguard Agency (MCA)"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Department for Environment, Food and Rural Affairs",
+   "names": [
+    "Defra",
+    "Department for Environment, Food and Rural Affairs"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Ministry of Defence",
+   "names": [
+    "MOD",
+    "Ministry of Defence"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Department of Energy & Climate Change",
+   "names": [
+    "DECC",
+    "Department of Energy and Climate Change"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Ministry of Defence",
+   "names": [
+    "MOD",
+    "Ministry of Defence (MOD)"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "United Kingdom",
+   "names": [
+    "UK",
+    "United Kingdom"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Carbon Price Floor",
+   "names": [
+    "CPF",
+    "Carbon Price Floor"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Department for Work and Pensions",
+   "names": [
+    "DWP",
+    "Department for Work and Pensions"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "National Health Service",
+   "names": [
+    "NHS",
+    "National Health Service"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "European Union",
+   "names": [
+    "European Union",
+    "European Union (EU)"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "The Prosecutors Convention",
+   "names": [
+    "Prosecutors Convention",
+    "The Prosecutors Convention"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Energy-Intensive Industries (EIIs)",
+   "names": [
+    "Energy Intensive Industries",
+    "Energy-Intensive Industries (EIIs)"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Energy-Intensive Industries (EIIs)",
+   "names": [
+    "Energy Intensive Industries",
+    "Energy-Intensive Industries"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Information Commissioners Office",
+   "names": [
+    "Information Commissioner's Office",
+    "Information Commissioners Office"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Citizen's Advice",
+   "names": [
+    "Citizen's Advice",
+    "Citizens Advice"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "European Space Agency",
+   "names": [
+    "European Space Agency",
+    "European Space Agency (ESA)"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Habitats Regulations Assessment",
+   "names": [
+    "Habitats Regulations Assessment",
+    "Habitats Regulations Assessment (HRA)"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Health Research Authority (HRA)",
+   "names": [
+    "Health Research Authority",
+    "Health Research Authority (HRA)"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Statutory Maternity Pay (SMP)",
+   "names": [
+    "Statutory Maternity Pay",
+    "Statutory Maternity Pay (SMP)"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Magnox Ltd",
+   "names": [
+    "Magnox",
+    "Magnox Ltd"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Windsor and Maidenhead",
+   "names": [
+    "Windsor & Maidenhead",
+    "Windsor and Maidenhead"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "National Health Service",
+   "names": [
+    "National Health Service",
+    "National Health Service (NHS)"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "New Psychoactive Substances (NPS)",
+   "names": [
+    "New Psychoactive Substances",
+    "New Psychoactive Substances (NPS)"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Average Weekly Earnings (AWE)",
+   "names": [
+    "Average Weekly Earnings",
+    "Average Weekly Earnings (AWE)"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Qualifying Week (QW)",
+   "names": [
+    "Qualifying Week",
+    "Qualifying Week (QW)"
+   ],
+   "who": "check"
+  }
+ ],
+ "comparisons": 257,
+ "tokens": 832869
+}

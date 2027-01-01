@@ -1,0 +1,27 @@
+# Graphs made by Graphiti, in Neo4j or FalkorDB. Each episode counts as a document.
+[things]
+match = "(thing:Entity)<-[:MENTIONS]-(episode:Episodic)"
+name = "thing.name"
+type = "[label IN labels(thing) WHERE label <> 'Entity'][0]"
+source = "episode.uuid"
+text = "episode.content"
+order = "episode.valid_at, episode.uuid"
+
+[links]
+match = "(thing:Entity)-[link:RELATES_TO]->(other:Entity)"
+link = "link.name"
+thing = "thing.name"
+other = "other.name"
+texts = "link.episodes"
+
+[texts]
+match = "(episode:Episodic)"
+id = "episode.uuid"
+source = "episode.uuid"
+text = "episode.content"
+
+[documents]
+match = "(episode:Episodic)"
+id = "episode.uuid"
+name = "episode.name"
+text = "episode.content"

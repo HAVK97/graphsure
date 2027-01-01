@@ -1,0 +1,580 @@
+{
+ "asked": [
+  [
+   "DPA",
+   "Data Protection Act"
+  ],
+  [
+   "GDPR",
+   "General Data Protection Regulation"
+  ],
+  [
+   "DPA",
+   "Deferred Prosecution Agreement"
+  ],
+  [
+   "HRA",
+   "Habitats Regulations Assessment"
+  ],
+  [
+   "PCC",
+   "Police and Crime Commissioner"
+  ],
+  [
+   "SPA",
+   "Special Protection Area"
+  ],
+  [
+   "NPS",
+   "National Probation Service"
+  ]
+ ],
+ "joins": [
+  {
+   "kept": "British Ports Association",
+   "names": [
+    "BPA",
+    "British Ports Association"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "British Paralympic Association",
+   "names": [
+    "BPA",
+    "British Paralympic Association"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Department of Energy & Climate Change",
+   "names": [
+    "DECC",
+    "Department of Energy & Climate Change"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Energy Company Obligation",
+   "names": [
+    "ECO",
+    "Energy Company Obligation"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Carbon Price Support",
+   "names": [
+    "CPS",
+    "Carbon Price Support"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Climate Change Levy",
+   "names": [
+    "CCL",
+    "Climate Change Levy"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Combined Heat and Power",
+   "names": [
+    "CHP",
+    "Combined Heat and Power"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Renewables Obligation",
+   "names": [
+    "RO",
+    "Renewables Obligation"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Crown Prosecution Service",
+   "names": [
+    "CPS",
+    "Crown Prosecution Service"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Serious Fraud Office",
+   "names": [
+    "SFO",
+    "Serious Fraud Office"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Deferred Prosecution Agreement",
+   "names": [
+    "DPA",
+    "Deferred Prosecution Agreement"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Deferred Prosecution Agreement [dpa-prosecution-2.md]",
+   "names": [
+    "DPA",
+    "Deferred Prosecution Agreement"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Deferred Prosecution Agreement",
+   "names": [
+    "DPA",
+    "Deferred Prosecution Agreements"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Employment and Support Allowance",
+   "names": [
+    "ESA",
+    "Employment and Support Allowance"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "European Space Agency",
+   "names": [
+    "ESA",
+    "European Space Agency"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "International Space Station",
+   "names": [
+    "ISS",
+    "International Space Station"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Natural Resources Wales",
+   "names": [
+    "NRW",
+    "Natural Resources Wales"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Special Protection Areas",
+   "names": [
+    "SPA",
+    "Special Protection Areas"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Special Areas of Conservation",
+   "names": [
+    "SAC",
+    "Special Areas of Conservation"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Sites of Special Scientific Interest",
+   "names": [
+    "SSSI",
+    "Sites of Special Scientific Interest"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Habitats Regulations Assessment",
+   "names": [
+    "HRA",
+    "Habitats Regulations Assessment"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Office for Nuclear Regulation",
+   "names": [
+    "ONR",
+    "Office for Nuclear Regulation"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Habitats Regulation Assessment",
+   "names": [
+    "HRA",
+    "Habitats Regulation Assessment"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Housing Revenue Account",
+   "names": [
+    "HRA",
+    "Housing Revenue Account"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Health Research Authority",
+   "names": [
+    "HRA",
+    "Health Research Authority"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Human Rights Act",
+   "names": [
+    "HRA",
+    "Human Rights Act"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "European Convention on Human Rights",
+   "names": [
+    "ECHR",
+    "European Convention on Human Rights"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Lasting Power of Attorney",
+   "names": [
+    "LPA",
+    "Lasting Power of Attorney"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Office of the Public Guardian",
+   "names": [
+    "OPG",
+    "Office of the Public Guardian"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Special Areas of Conservation",
+   "names": [
+    "SAC",
+    "Special Area of Conservation"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Special Protection Areas",
+   "names": [
+    "SPA",
+    "Special Protection Area"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Sites of Special Scientific Interest",
+   "names": [
+    "SSSI",
+    "Site of Special Scientific Interest"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Marine Conservation Zone",
+   "names": [
+    "MCZ",
+    "Marine Conservation Zone"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Mental Capacity Act",
+   "names": [
+    "MCA",
+    "Mental Capacity Act"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Maritime and Coastguard Agency",
+   "names": [
+    "MCA",
+    "Maritime and Coastguard Agency"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Maritime and Coastguard Agency",
+   "names": [
+    "MCA",
+    "Maritime & Coastguard Agency"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Civil Hydrography Programme",
+   "names": [
+    "CHP",
+    "Civil Hydrography Programme"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Memorandum of Understanding",
+   "names": [
+    "Memorandum of Understanding",
+    "MoU"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Joint Nature Conservation Committee",
+   "names": [
+    "JNCC",
+    "Joint Nature Conservation Committee"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Ministry of Defence",
+   "names": [
+    "Ministry of Defence",
+    "MoD"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Public Health England",
+   "names": [
+    "PHE",
+    "Public Health England"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "New Psychoactive Substances",
+   "names": [
+    "NPS",
+    "New Psychoactive Substances"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "National Policy Statements",
+   "names": [
+    "NPS",
+    "National Policy Statements"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Department of Energy & Climate Change",
+   "names": [
+    "DECC",
+    "Department of Energy and Climate Change"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "National Policy Statement [nps-planning-3.md]",
+   "names": [
+    "NPS",
+    "National Policy Statement"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "National Probation Service",
+   "names": [
+    "NPS",
+    "National Probation Service"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "National Offender Management Service",
+   "names": [
+    "NOMS",
+    "National Offender Management Service"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Detention for Public Protection",
+   "names": [
+    "DPP",
+    "Detention for Public Protection"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Public Contracts Regulations",
+   "names": [
+    "PCR",
+    "Public Contracts Regulations"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Public Contracts Regulations",
+   "names": [
+    "PCR",
+    "Public Contract Regulations"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Competition and Markets Authority",
+   "names": [
+    "CMA",
+    "Competition and Markets Authority"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Polymerase Chain Reaction",
+   "names": [
+    "PCR",
+    "Polymerase Chain Reaction"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Mycology Reference Laboratory",
+   "names": [
+    "MRL",
+    "Mycology Reference Laboratory"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Statutory Maternity Pay",
+   "names": [
+    "SMP",
+    "Statutory Maternity Pay"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Shoreline Management Plan",
+   "names": [
+    "SMP",
+    "Shoreline Management Plan"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Special Protection Area [smp-3.md]",
+   "names": [
+    "SPA",
+    "Special Protection Area"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Shoreline Management Plan [smp-3.md]",
+   "names": [
+    "SMP",
+    "Shoreline Management Plan"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "Ministry of Defence",
+   "names": [
+    "MOD",
+    "Ministry of Defence"
+   ],
+   "who": "document"
+  },
+  {
+   "kept": "British Parking Association",
+   "names": [
+    "BPA",
+    "British Parking Association"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "United Kingdom",
+   "names": [
+    "UK",
+    "United Kingdom"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "European Union",
+   "names": [
+    "EU",
+    "European Union"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Carbon Price Floor",
+   "names": [
+    "CPF",
+    "Carbon Price Floor"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Emissions Trading System",
+   "names": [
+    "ETS",
+    "Emissions Trading System"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Department for Work and Pensions",
+   "names": [
+    "DWP",
+    "Department for Work and Pensions"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Data Protection Act",
+   "names": [
+    "DPA",
+    "Data Protection Act"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Independent Human Rights Act Review",
+   "names": [
+    "IHRAR",
+    "Independent Human Rights Act Review"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "National Policy Statement",
+   "names": [
+    "NPS",
+    "National Policy Statement"
+   ],
+   "who": "check"
+  },
+  {
+   "kept": "Community Rehabilitation Companies",
+   "names": [
+    "CRC",
+    "Community Rehabilitation Companies"
+   ],
+   "who": "check"
+  }
+ ],
+ "comparisons": 296,
+ "tokens": 891093
+}

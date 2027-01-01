@@ -1,0 +1,554 @@
+{
+ "news": {
+  "names": {
+   "Government": [
+    [
+     "news-1164",
+     "news-1883",
+     "news-3264",
+     "news-3289"
+    ],
+    [
+     "news-2224",
+     "news-2544"
+    ],
+    [
+     "news-2695",
+     "news-3153",
+     "news-3605",
+     "news-4191"
+    ],
+    [
+     "news-1161"
+    ],
+    [
+     "news-1620"
+    ],
+    [
+     "news-3658"
+    ]
+   ],
+   "Parliament": [
+    [
+     "news-1013",
+     "news-1164",
+     "news-1344",
+     "news-2124",
+     "news-2995",
+     "news-3217",
+     "news-3488",
+     "news-3566",
+     "news-3879",
+     "news-4021",
+     "news-4025",
+     "news-4295"
+    ],
+    [
+     "news-2218",
+     "news-4191",
+     "news-4208",
+     "news-4409",
+     "news-4920"
+    ],
+    [
+     "news-3384",
+     "news-3530",
+     "news-3724"
+    ]
+   ],
+   "Police": [
+    [
+     "news-2322"
+    ],
+    [
+     "news-2339"
+    ],
+    [
+     "news-3675"
+    ],
+    [
+     "news-4247"
+    ],
+    [
+     "news-4620"
+    ],
+    [
+     "news-4641"
+    ],
+    [
+     "news-4732"
+    ],
+    [
+     "news-4831"
+    ]
+   ],
+   "Prime Minister": [
+    [
+     "news-1877",
+     "news-2078"
+    ],
+    [
+     "news-2150"
+    ]
+   ],
+   "Senate": [
+    [
+     "news-3014",
+     "news-3259",
+     "news-3605",
+     "news-4620"
+    ],
+    [
+     "news-3862"
+    ]
+   ],
+   "Cabinet": [
+    [
+     "news-2248",
+     "news-4802"
+    ],
+    [
+     "news-1873"
+    ],
+    [
+     "news-2124"
+    ],
+    [
+     "news-2954"
+    ]
+   ],
+   "Opposition": [
+    [
+     "news-1376",
+     "news-4409"
+    ],
+    [
+     "news-3122"
+    ]
+   ],
+   "Coalition": [
+    [
+     "news-2435",
+     "news-3166",
+     "news-4171"
+    ],
+    [
+     "news-1820"
+    ],
+    [
+     "news-3149"
+    ]
+   ],
+   "Coalition Government": [
+    [
+     "news-1459",
+     "news-2218"
+    ],
+    [
+     "news-2124",
+     "news-3540",
+     "news-4231"
+    ]
+   ],
+   "Members of Parliament": [
+    [
+     "news-2169",
+     "news-3488"
+    ],
+    [
+     "news-1036"
+    ]
+   ],
+   "Labour Party": [
+    [
+     "news-1164",
+     "news-1344",
+     "news-1557",
+     "news-1883",
+     "news-2078",
+     "news-2124",
+     "news-3225",
+     "news-3244",
+     "news-3540",
+     "news-3879",
+     "news-3979",
+     "news-4025",
+     "news-4338",
+     "news-4464",
+     "news-4497"
+    ],
+    [
+     "news-1036",
+     "news-1109",
+     "news-3808",
+     "news-4609"
+    ]
+   ],
+   "Labour": [
+    [
+     "news-1013",
+     "news-2169",
+     "news-3566",
+     "news-4021",
+     "news-4231"
+    ],
+    [
+     "news-2544",
+     "news-3530",
+     "news-4100"
+    ]
+   ],
+   "Labor Party": [
+    [
+     "news-2025",
+     "news-2338",
+     "news-3061",
+     "news-3733",
+     "news-4620"
+    ],
+    [
+     "news-1344"
+    ]
+   ],
+   "Conservative Party": [
+    [
+     "news-1164",
+     "news-1344",
+     "news-1557",
+     "news-1877",
+     "news-1883",
+     "news-2012",
+     "news-2124",
+     "news-3244",
+     "news-3398",
+     "news-3488",
+     "news-3540",
+     "news-3566",
+     "news-4025",
+     "news-4295",
+     "news-4338",
+     "news-4464"
+    ],
+    [
+     "news-4060"
+    ]
+   ],
+   "Liberal Party": [
+    [
+     "news-2122",
+     "news-3061",
+     "news-4171"
+    ],
+    [
+     "news-4060"
+    ]
+   ],
+   "National Party": [
+    [
+     "news-1036",
+     "news-1109",
+     "news-1311",
+     "news-1538",
+     "news-3381",
+     "news-3384"
+    ],
+    [
+     "news-2435",
+     "news-4171",
+     "news-4191"
+    ]
+   ],
+   "Green Party": [
+    [
+     "news-1008",
+     "news-2248"
+    ],
+    [
+     "news-2006",
+     "news-4060"
+    ],
+    [
+     "news-2976"
+    ],
+    [
+     "news-3164"
+    ]
+   ],
+   "The Greens": [
+    [
+     "news-1538",
+     "news-3724"
+    ],
+    [
+     "news-3061"
+    ]
+   ],
+   "Reserve Bank": [
+    [
+     "news-3381",
+     "news-3384"
+    ],
+    [
+     "news-3153"
+    ]
+   ],
+   "General Election": "different",
+   "Election": "different",
+   "Local Elections": "different",
+   "Referendum": "different",
+   "Senate Inquiry": "different",
+   "Supreme Court": "different",
+   "Shadow Cabinet": "different",
+   "Minority Government": "different",
+   "Hung Parliament": "different",
+   "Governor-General": "different",
+   "Authorities": "different",
+   "Bomb Threat": "different",
+   "Electorate": "different",
+   "Kennedy": "different",
+   "New Zealand General Election": "different",
+   "Opinion Polls": "different",
+   "Police Officers": "different",
+   "Protesters": "different",
+   "Station Street": "different",
+   "Stroke": "different",
+   "Suspects": "different",
+   "Anti-Terror Laws": "different",
+   "Assembly Suspension": "unclear",
+   "British": "unclear",
+   "Businesses": "unclear",
+   "Iraqi Officials": "unclear",
+   "Parents": "unclear",
+   "Prime Minister's Questions": "unclear",
+   "UN Peacekeepers": "unclear",
+   "Labor Government": "unclear"
+  },
+  "pairs": {
+   "ACT || Australian Capital Territory": "different",
+   "AFP || Australian Federal Parliament": "different",
+   "AFP || Australian Federal Police": "different",
+   "AM || Alan McFarland": "different",
+   "AM || Andrew Mitchell": "different",
+   "AM || Angela Merkel": "different",
+   "AM || Ayyoub Muhanna": "different",
+   "Al-Shabaab || ArcelorMittal SA": "different",
+   "Hong Kong Protest || Hong Kong Protesters": "different",
+   "ITV || Iranian TV": "different",
+   "Jefferson Lee || Jon Leyne": "different",
+   "John Kerry || John Key": "different",
+   "SC Asset || Security Assessment": "different",
+   "Sky TV || Sky Television": "different",
+   "South Africa || Southern Africa": "different",
+   "State Of Emergency || State of Emergency": "different",
+   "UNSW || Unions NSW": "different",
+   "Greens || The Greens": "unclear",
+   "MPs || Members of Parliament": "unclear"
+  }
+ },
+ "minutes": {
+  "names": {
+   "Board": "body",
+   "Chair": "body",
+   "Committee": "body",
+   "Communications Team": "body",
+   "Corporate Governance Officer": "body",
+   "Framework Agreement": "body",
+   "JB": "body",
+   "Performance Dashboard": "body",
+   "Secretariat": "body",
+   "Audit and Risk Assurance Committee": "body",
+   "Audit Risk Assurance Committee": "body",
+   "ARAC": "body",
+   "Next Committee Meeting": "different",
+   "Next DPTAC Main Meeting": "different",
+   "Next Meeting": "different",
+   "Next Scheduled Meeting": "different",
+   "Previous Board Meeting Minutes": "different",
+   "Previous Formal Meeting Minutes": "different",
+   "Previous Meeting Minutes": "different",
+   "Commission Meeting": "different",
+   "CFP Meeting": "different",
+   "DPTAC Main Committee Meeting": "different",
+   "Planning Inspectorate Board Meeting": "different",
+   "UK CVC Meeting": "different",
+   "Meeting": "different",
+   "Finance Report": "different",
+   "Veterans Roundtable": "different",
+   "Letter of Representation": "different",
+   "Draft Report": "different",
+   "Business Planning": "different",
+   "Stakeholder Survey": "different",
+   "London VAPC Report to the Minister": "different",
+   "Annual Information Assurance and Cyber Security Report": "different",
+   "Terms of Reference": "unclear",
+   "Terms Of Reference": "unclear",
+   "Strategic Risk": "unclear",
+   "Strategic Plan": "unclear",
+   "Key Performance Indicators": "unclear",
+   "CFP Annual Report": "unclear",
+   "Business Plan": "unclear",
+   "Statutory Report": "unclear",
+   "Minister": "unclear",
+   "Members": "unclear",
+   "Core Financial Controls Audit": "unclear",
+   "Whistleblowing Cases": "unclear",
+   "Video Conference": "unclear",
+   "Virtual Conference": "unclear",
+   "Veterans Network Event": "unclear",
+   "Blog": "unclear",
+   "Case Studies": "unclear",
+   "Veterans Strategy": "unclear",
+   "Management Plan": "unclear",
+   "Annual Report": [
+    [
+     "migration-02",
+     "migration-03",
+     "migration-04",
+     "migration-05"
+    ],
+    [
+     "veterans-london-09"
+    ],
+    [
+     "veterans-yorkshire-02",
+     "veterans-yorkshire-03"
+    ]
+   ],
+   "Annual Report and Accounts": [
+    [
+     "ofsted-08"
+    ],
+    [
+     "planning-02",
+     "planning-03"
+    ],
+    [
+     "planning-09"
+    ],
+    [
+     "planning-12"
+    ]
+   ],
+   "Self-Assessment": [
+    [
+     "ofsted-01"
+    ],
+    [
+     "veterans-yorkshire-07"
+    ]
+   ],
+   "Call for Evidence": [
+    [
+     "migration-04",
+     "migration-05"
+    ],
+    [
+     "migration-11",
+     "migration-12"
+    ]
+   ],
+   "Spending Review": [
+    [
+     "ofsted-08",
+     "ofsted-09",
+     "ofsted-10",
+     "ofsted-11"
+    ]
+   ],
+   "Board Effectiveness Review": [
+    [
+     "planning-05",
+     "planning-09",
+     "planning-11"
+    ],
+    [
+     "planning-01"
+    ]
+   ],
+   "Accounting Officer": [
+    [
+     "planning-03",
+     "planning-11"
+    ],
+    [
+     "ofsted-02"
+    ]
+   ],
+   "Monitoring Report": [
+    [
+     "mobility-08",
+     "mobility-11"
+    ]
+   ],
+   "State of the Nation Report": [
+    [
+     "mobility-02",
+     "mobility-04"
+    ]
+   ]
+  },
+  "pairs": {
+   "AB || Alex Baxter": "different",
+   "AB || Alex Bentley": "different",
+   "AB || Anna Baker-Cresswell": "different",
+   "AB || Appropriate Body": "different",
+   "AB || Autumn Budget": "different",
+   "AW || Alex Walmsley": "different",
+   "AW || Alex Woolgar-Toms": "different",
+   "Alpa Raja || Annual Report": "different",
+   "AI Report || Audit Report": "different",
+   "BM || Bryan Matthews": "different",
+   "CL || Central Location": "different",
+   "CL || Childs Life": "different",
+   "CL || Christine Landess": "different",
+   "Co-Production || Copilot Pro": "different",
+   "FW || Fallon Wilkinson": "different",
+   "HS || Heads of Service": "different",
+   "HS || Health & Safety": "different",
+   "HS || Health Sub-group": "different",
+   "HS || Helen Singleton": "different",
+   "HS || Home Secretary": "different",
+   "HS || Horizon-Scanning": "different",
+   "IT Sector || Independent Sector": "different",
+   "Jim Blake || Joanne Butcher": "different",
+   "MC || Mark Cann": "different",
+   "MC || Mark Cutter": "different",
+   "MC || Matthew Campbell-Hill": "different",
+   "MC || Matthew Coffey": "different",
+   "MC || Messum Clive": "different",
+   "MC || Mike Chambers": "different",
+   "MC || Military Charities": "different",
+   "MCH || Matthew Campbell-Hill": "different",
+   "MP || Management Plan": "different",
+   "MP || Matthew Purves": "different",
+   "MP || Metropolitan Police": "different",
+   "MP || Military Personnel": "different",
+   "MP || Military Problems": "different",
+   "NP || Non-Disabled People": "different",
+   "SH || Sam Humphris": "different",
+   "SH || Social Housing": "different",
+   "SM || Sasha Morgan": "different",
+   "SM || Service Model": "different",
+   "SM || Social Media": "different",
+   "SM || Social Mobility": "different",
+   "SM || Stakeholder Meetings": "different",
+   "SM || Steve McCabe": "different",
+   "SM || Survey Monkey": "different",
+   "SMC || Social Mobility Charities": "different",
+   "Service Owners || SoS": "different",
+   "Veterans Can || Veterans Champion": "different",
+   "Veterans Can || Veterans Champions": "different",
+   "Veterans Can || Veterans Covenant": "different",
+   "2026/27 Business Plan || 2026/27 Business Planning": "unclear",
+   "Business Plan || Business Planning": "unclear",
+   "Business Plan 2025/26 || Business Planning 2025/26": "unclear",
+   "ARAC || Audit and Risk Assurance Committee": "unclear",
+   "Annual Report And Accounts || Annual Report and Accounts": "unclear",
+   "Committee || The Committee": "unclear",
+   "JB || Joanne Butcher": "unclear",
+   "Asbestos Risk || Asbestosis Risk": "unclear",
+   "Terms Of Reference || Terms of Reference": "unclear",
+   "VAPC || Veterans Advisory and Pensions Committees": "unclear"
+  }
+ }
+}

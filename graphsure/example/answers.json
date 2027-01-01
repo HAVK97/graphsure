@@ -1,0 +1,102 @@
+{
+ "model": "jev-1.16.0",
+ "asked": "2026-12-31",
+ "answers": [
+  {
+   "a": {
+    "name": "Harbour wall",
+    "passage": "19 November 2025. The new harbour wall in Westhaven has opened two months early. Anna Clarke and her team of engineers handed it over on Monday, after the Regional Flood Agency passed it."
+   },
+   "b": {
+    "name": "Harbour wall",
+    "passage": "4 March 2025. Westhaven will spend £12 million on a new harbour wall. Anna Clarke, the civil engineer leading the work, said it would hold back the worst winter storms. David Moss, the harbour master, said boats could stay while it was built."
+   },
+   "simple": 1.0,
+   "definition": 1.0
+  },
+  {
+   "a": {
+    "name": "Westhaven",
+    "passage": "19 November 2025. The new harbour wall in Westhaven has opened two months early. Anna Clarke and her team of engineers handed it over on Monday, after the Regional Flood Agency passed it."
+   },
+   "b": {
+    "name": "Westhaven",
+    "passage": "4 March 2025. Westhaven will spend £12 million on a new harbour wall. Anna Clarke, the civil engineer leading the work, said it would hold back the worst winter storms. David Moss, the harbour master, said boats could stay while it was built."
+   },
+   "simple": 0.99,
+   "definition": 1.0
+  },
+  {
+   "a": {
+    "name": "David Moss",
+    "passage": "David Moss opened the harvest fair on Saturday and thanked the volunteers. The fair raised £2,300 for the library roof."
+   },
+   "b": {
+    "name": "David Moss",
+    "passage": "4 March 2025. Westhaven will spend £12 million on a new harbour wall. Anna Clarke, the civil engineer leading the work, said it would hold back the worst winter storms. David Moss, the harbour master, said boats could stay while it was built."
+   },
+   "simple": 0.22,
+   "definition": 0.28
+  },
+  {
+   "a": {
+    "name": "Regional Flood Agency",
+    "passage": "19 November 2025. The new harbour wall in Westhaven has opened two months early. Anna Clarke and her team of engineers handed it over on Monday, after the Regional Flood Agency passed it."
+   },
+   "b": {
+    "name": "Regional Flood Agency",
+    "passage": "The Regional Flood Agency (RFA) will inspect the wall before it opens."
+   },
+   "simple": 0.99,
+   "definition": 1.0
+  },
+  {
+   "a": {
+    "name": "Riverside",
+    "passage": "Riverside, the town's only theatre, reopened on Friday after a year of repairs. Its first show sold all 220 seats."
+   },
+   "b": {
+    "name": "Riverside",
+    "passage": "8 September 2025. Riverside, an estate of 90 new homes on the old mill site, can go ahead. The RFA approved it after the builder raised the ground by a metre."
+   },
+   "simple": 0.01,
+   "definition": 0.01
+  },
+  {
+   "a": {
+    "name": "Anna Clarke",
+    "passage": "19 November 2025. The new harbour wall in Westhaven has opened two months early. Anna Clarke and her team of engineers handed it over on Monday, after the Regional Flood Agency passed it."
+   },
+   "b": {
+    "name": "Anna Clarke",
+    "passage": "4 March 2025. Westhaven will spend £12 million on a new harbour wall. Anna Clarke, the civil engineer leading the work, said it would hold back the worst winter storms. David Moss, the harbour master, said boats could stay while it was built."
+   },
+   "simple": 1.0,
+   "definition": 1.0
+  },
+  {
+   "a": {
+    "name": "Anna Clarke",
+    "passage": "2 June 2025. Anna Clarke, a heart surgeon at Westhaven General since 2009, has started a study of 400 patients. It will follow them for five years after their operations."
+   },
+   "b": {
+    "name": "Anna Clarke",
+    "passage": "4 March 2025. Westhaven will spend £12 million on a new harbour wall. Anna Clarke, the civil engineer leading the work, said it would hold back the worst winter storms. David Moss, the harbour master, said boats could stay while it was built."
+   },
+   "simple": 0.02,
+   "definition": 0.04
+  },
+  {
+   "a": {
+    "name": "RFA",
+    "passage": "# Westhaven to get a new harbour wall\n 4 March 2025. Westhaven will spend £12 million on a new harbour wall. Anna Clarke, the civil engineer leading the work, said it would hold back the worst winter storms. David Moss, the harbour master, said boats could stay while it was built.\n The Regional Flood Agency (RFA) will inspect the wall before it opens."
+   },
+   "b": {
+    "name": "RFA",
+    "passage": "8 September 2025. Riverside, an estate of 90 new homes on the old mill site, can go ahead. The RFA approved it after the builder raised the ground by a metre."
+   },
+   "simple": 0.97,
+   "definition": 0.97
+  }
+ ]
+}

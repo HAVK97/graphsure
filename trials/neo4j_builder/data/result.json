@@ -1,0 +1,9456 @@
+{
+"entries": [
+[
+"Event",
+"BBC News's report that the arrested man followed Islam",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Event",
+"Derek Simpson's statement about Staythorpe Power Station",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"Gordon Brown's statement about the review",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"Gordon Brown's statement expressing sympathy",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Event",
+"Kevin Rudd's visit to Charleville",
+[
+"flood-1639.txt"
+]
+],
+[
+"Event",
+"Lord Mandelson's statement about European law",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"Michelle Lang's death",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Event",
+"Neil Bennet's gust report",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Event",
+"Nita Gill's emergency-preparedness advice",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Event",
+"Phil Whitehurst's statement about the decision",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"Philip Coburn's wounding",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Event",
+"Prime Minister's Questions",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"Rupert Hamer's death",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Event",
+"Scotland's GDP fell by 0.8% in the last quarter",
+[
+"budget-2139.txt"
+]
+],
+[
+"Event",
+"Scotland's referendum on political independence",
+[
+"referendum-2873.txt"
+]
+],
+[
+"Event",
+"Under 16's match",
+[
+"final-4160.txt"
+]
+],
+[
+"Event",
+"Under 18's match",
+[
+"final-4160.txt"
+]
+],
+[
+"Event",
+"Wayne Swan's last budget before the 2013 Federal election",
+[
+"budget-3026.txt"
+]
+],
+[
+"Event",
+"the US Marine's death",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Event",
+"today's events",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Event",
+"vote to elect Romania's 35 representatives to the European Parliament",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Event",
+"108 people killed",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Event",
+"173 people killed in fires",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Event",
+"1939 fires",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Event",
+"2006 Southern Hemisphere cyclone season",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Event",
+"2008 budget",
+[
+"budget-2419.txt"
+]
+],
+[
+"Event",
+"2009 budget",
+[
+"budget-4543.txt"
+]
+],
+[
+"Event",
+"2010 Australian Football League (AFL) Grand Final",
+[
+"final-4819.txt"
+]
+],
+[
+"Event",
+"2010 Budget",
+[
+"budget-3398.txt"
+]
+],
+[
+"Event",
+"2010 Gippsland Football League grand final",
+[
+"final-4010.txt"
+]
+],
+[
+"Event",
+"2010 Gippsland League season",
+[
+"final-4010.txt"
+]
+],
+[
+"Event",
+"2010 budget",
+[
+"budget-4543.txt"
+]
+],
+[
+"Event",
+"2013 Federal election",
+[
+"budget-3026.txt"
+]
+],
+[
+"Event",
+"2013 Sunshine Coast Rugby Union Grand Final",
+[
+"final-1448.txt"
+]
+],
+[
+"Event",
+"2014 Sunshine Coast Rugby Union grand final",
+[
+"final-4752.txt"
+]
+],
+[
+"Event",
+"A-grade game against Caboolture",
+[
+"final-1448.txt"
+]
+],
+[
+"Event",
+"AFL finals series",
+[
+"final-4819.txt"
+]
+],
+[
+"Event",
+"AV referendum",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"Afghan conflict",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Event",
+"Ammonia leak",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Event",
+"Application to make Bontddu Hall a residence",
+[
+"fire-1708.txt"
+]
+],
+[
+"Event",
+"Ash Wednesday fires",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Event",
+"Australian Budget for 2006-2007",
+[
+"budget-4079.txt"
+]
+],
+[
+"Event",
+"BA announced plans to reduce crew on many flights and institute a two-year pay freeze",
+[
+"strike-2118.txt"
+]
+],
+[
+"Event",
+"British Airways cabin crew strike",
+[
+"strike-2118.txt"
+]
+],
+[
+"Event",
+"Building work at Bontddu Hall",
+[
+"fire-1708.txt"
+]
+],
+[
+"Event",
+"Bureau of Meteorology warnings",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Event",
+"Bush fire burning near Dwellingup",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Event",
+"Bushfires across Victoria",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Event",
+"Cabinet Office review of the flooding events",
+[
+"flood-1223.txt"
+]
+],
+[
+"Event",
+"Canberra-Newcastle Jets match",
+[
+"final-2048.txt"
+]
+],
+[
+"Event",
+"Car rolled while fleeing the fire near Toodyay",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Event",
+"Chemical explosions",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Event",
+"Christmas decorations submerged",
+[
+"flood-4248.txt"
+]
+],
+[
+"Event",
+"Christmas pageant",
+[
+"flood-4248.txt"
+]
+],
+[
+"Event",
+"Closure of Bontddu Hall hotel",
+[
+"fire-1708.txt"
+]
+],
+[
+"Event",
+"Closure of the Kwinana Freeway and Thomas Road intersection",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Conservative Party call for Labour Party to sever financial ties with Unite",
+[
+"strike-2118.txt"
+]
+],
+[
+"Event",
+"Cyclone Clare",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Event",
+"Cyclone Floyd",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Event",
+"Cyclone Ingrid",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Event",
+"Cyclone Larry",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Event",
+"Cyclone Monica",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Event",
+"Cyclone Tracy",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Event",
+"Death of a woman in her mid 20s",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Event",
+"Death of the rescued woman",
+[
+"fire-1708.txt"
+]
+],
+[
+"Event",
+"December 2009 pre-Budget report",
+[
+"budget-3398.txt"
+]
+],
+[
+"Event",
+"East Kilbride election result",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"Establishment of an evacuation point",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Evacuation of residents east of the fire",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Family Payment system reshuffle",
+[
+"budget-3026.txt"
+]
+],
+[
+"Event",
+"Federal Australian Labor Party Opposition right-of-reply",
+[
+"budget-4079.txt"
+]
+],
+[
+"Event",
+"Fire at Bontddu Hall",
+[
+"fire-1708.txt"
+]
+],
+[
+"Event",
+"Fire in Forrestdale",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Event",
+"Fire involving mixed gases",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Event",
+"Fire near Toodyay",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Event",
+"Fire near Williams",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Event",
+"Fire near the Marangaroo Golf Course",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Fire threatened a number of properties",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Gippsland League annual general meeting in December",
+[
+"final-4010.txt"
+]
+],
+[
+"Event",
+"Glenda",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Event",
+"Grand Final replay next week",
+[
+"final-4819.txt"
+]
+],
+[
+"Event",
+"Great Depression",
+[
+"budget-3026.txt"
+]
+],
+[
+"Event",
+"Hamer accompanying Marines on patrol",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Event",
+"Hampered efforts to fight the Orelia fire",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Infrastructure spending",
+[
+"budget-3026.txt"
+]
+],
+[
+"Event",
+"Investigation into the fire",
+[
+"fire-1708.txt"
+]
+],
+[
+"Event",
+"Leicester South by-election",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"Llandeilo polling station closure after escaped dogs bit four people",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"Major Semi Final",
+[
+"final-1448.txt"
+]
+],
+[
+"Event",
+"Mayoral elections",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"Minor Semi Final",
+[
+"final-1448.txt"
+]
+],
+[
+"Event",
+"More than 120 blazes across Perth since Monday",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Negotiations with the Westminster parties",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Event",
+"Noosa\u2013University match",
+[
+"final-4752.txt"
+]
+],
+[
+"Event",
+"Northern Irish Assembly elections",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"One-in-100-year flood event",
+[
+"flood-2464.txt"
+]
+],
+[
+"Event",
+"Orelia fire",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Plant shutdown",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Event",
+"Preliminary Final",
+[
+"final-4160.txt"
+]
+],
+[
+"Event",
+"Preparation of evacuation plans",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Processing of accompanying bills",
+[
+"budget-4079.txt"
+]
+],
+[
+"Event",
+"Qualifying Final",
+[
+"final-4160.txt"
+]
+],
+[
+"Event",
+"Record temperatures in Perth",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Reserve grade game",
+[
+"final-1448.txt"
+]
+],
+[
+"Event",
+"Reserves match",
+[
+"final-4160.txt"
+]
+],
+[
+"Event",
+"Return to surplus in 2016/2017",
+[
+"budget-3026.txt"
+]
+],
+[
+"Event",
+"Road closures",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Event",
+"Romania joining the European Union",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Event",
+"Rutherglen constituency election result",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"Scottish Parliament elections",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"Scottish budget rejected",
+[
+"budget-2139.txt"
+]
+],
+[
+"Event",
+"Scottish independence referendum",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Event",
+"Second World War",
+[
+"budget-4543.txt"
+]
+],
+[
+"Event",
+"Separate fires near North Yunderup, Greenfields and Parkland",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Event",
+"Seven bushfires near Perth, Western Australia",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Event",
+"South Guildford fire",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Stockport polling station ballot-paper error",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"Sunderland council election result",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"Sunshine Coast cricket grand final",
+[
+"final-2105.txt"
+]
+],
+[
+"Event",
+"The blast",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Event",
+"The incident being declared a major emergency",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Event",
+"Three houses damaged by the Orelia fire",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Event",
+"Tropical Cyclone Clare",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Event",
+"Tropical Cyclone Ellie",
+[
+"flood-2464.txt"
+]
+],
+[
+"Event",
+"Tropical Cyclone Glenda",
+[
+"cyclone-3622.txt"
+]
+],
+[
+"Event",
+"Two financial years of deficits",
+[
+"budget-3026.txt"
+]
+],
+[
+"Event",
+"UK holds referendum on voting system",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"Under 19s game",
+[
+"final-1448.txt"
+]
+],
+[
+"Event",
+"W-League Grand Final",
+[
+"final-2048.txt"
+]
+],
+[
+"Event",
+"W-League semi final",
+[
+"final-2048.txt"
+]
+],
+[
+"Event",
+"Welsh Assembly elections",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"West Gippsland Latrobe Football League (WGLFL) Grand Final",
+[
+"final-4160.txt"
+]
+],
+[
+"Event",
+"a European-wide review",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"a cyclone watch",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Event",
+"alcohol tax increase",
+[
+"budget-2419.txt"
+]
+],
+[
+"Event",
+"another four days of industrial action",
+[
+"strike-2118.txt"
+]
+],
+[
+"Event",
+"apartment fire",
+[
+"fire-1073.txt"
+]
+],
+[
+"Event",
+"arrest of a man on suspicion of terrorism",
+[
+"explosion-3878.txt"
+]
+],
+[
+"Event",
+"boiler tube explosion",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Event",
+"budget speech",
+[
+"budget-2419.txt"
+]
+],
+[
+"Event",
+"calling for action",
+[
+"flood-1223.txt"
+]
+],
+[
+"Event",
+"car accident",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Event",
+"closure of Dampier and Port Hedland",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Event",
+"closure of daycare centers",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Event",
+"conditions were unprecedented",
+[
+"flood-1223.txt"
+]
+],
+[
+"Event",
+"crisis",
+[
+"flood-1223.txt"
+]
+],
+[
+"Event",
+"cyclone warning",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Event",
+"cyclone watch",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Event",
+"damage to buildings and structures in Maningrida",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Event",
+"damage to houses",
+[
+"flood-4248.txt"
+]
+],
+[
+"Event",
+"death of the man",
+[
+"fire-1073.txt"
+]
+],
+[
+"Event",
+"deaths of Charlie and Mackenzie",
+[
+"fire-1989.txt"
+]
+],
+[
+"Event",
+"deaths of the three workers",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Event",
+"declaration of natural disaster areas",
+[
+"flood-3638.txt"
+]
+],
+[
+"Event",
+"declaring Emerald a disaster zone",
+[
+"flood-1639.txt"
+]
+],
+[
+"Event",
+"dispute over reductions to redundancy terms in the public sector",
+[
+"strike-1517.txt"
+]
+],
+[
+"Event",
+"disruption to major routes",
+[
+"flood-2663.txt"
+]
+],
+[
+"Event",
+"election in May last year",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"elimination final",
+[
+"final-4010.txt"
+]
+],
+[
+"Event",
+"emergency Budget",
+[
+"budget-3398.txt"
+]
+],
+[
+"Event",
+"evacuation from the Oombulgurri Aboriginal community",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Event",
+"evacuation of around 1,500 people",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Event",
+"evacuation of residents",
+[
+"flood-2663.txt"
+]
+],
+[
+"Event",
+"evacuation of several communities",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Event",
+"evacuation orders",
+[
+"flood-3638.txt"
+]
+],
+[
+"Event",
+"evacuation",
+[
+"flood-4092.txt"
+]
+],
+[
+"Event",
+"evacuations",
+[
+"flood-2464.txt"
+]
+],
+[
+"Event",
+"explosion at the Marriott",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Event",
+"explosion at the Ritz-Carlton",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Event",
+"explosion",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Event",
+"finding of a second suspicious object",
+[
+"explosion-3878.txt"
+]
+],
+[
+"Event",
+"fire response and assistance",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Event",
+"fire",
+[
+"fire-1011.txt"
+]
+],
+[
+"Event",
+"fires raging through Australia",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Event",
+"fires reignited after firefighters took control",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Event",
+"first semi final",
+[
+"final-4010.txt"
+]
+],
+[
+"Event",
+"flight cancellations",
+[
+"strike-2118.txt"
+]
+],
+[
+"Event",
+"flood watch",
+[
+"flood-3638.txt"
+]
+],
+[
+"Event",
+"flooding [cyclone-4216.txt]",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Event",
+"flooding [flood-3638.txt]",
+[
+"flood-3638.txt"
+]
+],
+[
+"Event",
+"flooding [flood-4092.txt]",
+[
+"flood-4092.txt"
+]
+],
+[
+"Event",
+"flooding [flood-4248.txt]",
+[
+"flood-4248.txt"
+]
+],
+[
+"Event",
+"flooding",
+[
+"flood-1223.txt"
+]
+],
+[
+"Event",
+"full investigation",
+[
+"fire-1989.txt"
+]
+],
+[
+"Event",
+"gales developing as Cyclone Floyd nears the coast",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Event",
+"general election",
+[
+"budget-3398.txt"
+]
+],
+[
+"Event",
+"global recession",
+[
+"budget-3398.txt"
+]
+],
+[
+"Event",
+"government efforts to crack down on illegal fishing",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Event",
+"grounding of flights and ships",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Event",
+"heat wave continuing through the weekend",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Event",
+"heavy rain",
+[
+"flood-2464.txt"
+]
+],
+[
+"Event",
+"heavy rains [flood-3638.txt]",
+[
+"flood-3638.txt"
+]
+],
+[
+"Event",
+"heavy rains",
+[
+"flood-2663.txt"
+]
+],
+[
+"Event",
+"homes burned to the ground",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Event",
+"homes destroyed by Cyclone Larry",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Event",
+"house fire",
+[
+"fire-1989.txt"
+]
+],
+[
+"Event",
+"houses evacuated",
+[
+"flood-4248.txt"
+]
+],
+[
+"Event",
+"immediate reintroduction of the budget",
+[
+"budget-2139.txt"
+]
+],
+[
+"Event",
+"increase in government debt",
+[
+"budget-2419.txt"
+]
+],
+[
+"Event",
+"industrial action",
+[
+"strike-1762.txt"
+]
+],
+[
+"Event",
+"investigation into the fire",
+[
+"fire-1073.txt"
+]
+],
+[
+"Event",
+"investigation of the fires",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Event",
+"lack of connectivity",
+[
+"flood-4248.txt"
+]
+],
+[
+"Event",
+"large bushfires in February 2009",
+[
+"fire-2351.txt"
+]
+],
+[
+"Event",
+"last-minute talks between BA and Unite collapsed",
+[
+"strike-2118.txt"
+]
+],
+[
+"Event",
+"limited overs final",
+[
+"final-2105.txt"
+]
+],
+[
+"Event",
+"local elections",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"major semi final",
+[
+"final-4160.txt"
+]
+],
+[
+"Event",
+"merger of Wonthaggi Blues and Wonthaggi Rovers",
+[
+"final-4010.txt"
+]
+],
+[
+"Event",
+"metropolitan roads closed",
+[
+"flood-4248.txt"
+]
+],
+[
+"Event",
+"minor semi final",
+[
+"final-4160.txt"
+]
+],
+[
+"Event",
+"mobilising the army in support",
+[
+"flood-1223.txt"
+]
+],
+[
+"Event",
+"months of heavy rainfall",
+[
+"flood-1223.txt"
+]
+],
+[
+"Event",
+"negotiations",
+[
+"strike-1762.txt"
+]
+],
+[
+"Event",
+"planned fuel duty increase",
+[
+"budget-2419.txt"
+]
+],
+[
+"Event",
+"possible flooding around Hexham",
+[
+"flood-4092.txt"
+]
+],
+[
+"Event",
+"possible \u00a31.8 billion cut in spending",
+[
+"budget-2139.txt"
+]
+],
+[
+"Event",
+"potential referendum regarding Scottish independence",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Event",
+"preliminary final [final-4752.txt]",
+[
+"final-4752.txt"
+]
+],
+[
+"Event",
+"preliminary final",
+[
+"final-4010.txt"
+]
+],
+[
+"Event",
+"proposed one-day strike",
+[
+"strike-1926.txt"
+]
+],
+[
+"Event",
+"public inquiry into the crisis",
+[
+"flood-1223.txt"
+]
+],
+[
+"Event",
+"racial violence in Sydney",
+[
+"fire-2365.txt"
+]
+],
+[
+"Event",
+"rain",
+[
+"flood-4248.txt"
+]
+],
+[
+"Event",
+"rainfall",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Event",
+"recent tropical storms",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Event",
+"record heat wave",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Event",
+"record-breaking major flooding",
+[
+"flood-2464.txt"
+]
+],
+[
+"Event",
+"recovery",
+[
+"budget-3398.txt"
+]
+],
+[
+"Event",
+"referendum on a unicameral parliament",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Event",
+"regular season",
+[
+"final-2048.txt"
+]
+],
+[
+"Event",
+"renewed negotiations",
+[
+"strike-1926.txt"
+]
+],
+[
+"Event",
+"rescue of the man",
+[
+"fire-1073.txt"
+]
+],
+[
+"Event",
+"reservoirs overflowing",
+[
+"flood-4248.txt"
+]
+],
+[
+"Event",
+"retraction of earlier reports",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Event",
+"road closures and diversions",
+[
+"flood-3638.txt"
+]
+],
+[
+"Event",
+"roadside bomb attack",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Event",
+"second controlled explosion",
+[
+"explosion-3878.txt"
+]
+],
+[
+"Event",
+"second explosion",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Event",
+"second semi final",
+[
+"final-4010.txt"
+]
+],
+[
+"Event",
+"severe flooding",
+[
+"flood-2663.txt"
+]
+],
+[
+"Event",
+"severe heat wave",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Event",
+"severe storm",
+[
+"flood-4092.txt"
+]
+],
+[
+"Event",
+"shutdown of the plant for a safety review",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Event",
+"six people killed when their car was set ablaze",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Event",
+"sixth cyclone of the season",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Event",
+"strike [strike-1762.txt]",
+[
+"strike-1762.txt"
+]
+],
+[
+"Event",
+"strike",
+[
+"strike-1517.txt"
+]
+],
+[
+"Event",
+"suspected arson",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Event",
+"terrorist car bomb in 2003",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Event",
+"the 1990 floods",
+[
+"flood-1639.txt"
+]
+],
+[
+"Event",
+"the 1997 floods",
+[
+"flood-1639.txt"
+]
+],
+[
+"Event",
+"the arrest",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Event",
+"the budget",
+[
+"budget-1925.txt"
+]
+],
+[
+"Event",
+"the building fire",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Event",
+"the closure of Bath Spa railway station",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Event",
+"the controlled explosion",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Event",
+"the deal to end the strike",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"the decrease in police presence around Henleaze Road",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Event",
+"the delayed opening",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Event",
+"the dispute",
+[
+"strike-2118.txt"
+]
+],
+[
+"Event",
+"the drought that has plagued the area since 2003",
+[
+"flood-1639.txt"
+]
+],
+[
+"Event",
+"the evacuation [explosion-3705.txt]",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Event",
+"the evacuation of more than 2,000 people",
+[
+"flood-1639.txt"
+]
+],
+[
+"Event",
+"the evacuation",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Event",
+"the explosion",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Event",
+"the fire [fire-2351.txt]",
+[
+"fire-2351.txt"
+]
+],
+[
+"Event",
+"the fire",
+[
+"fire-2365.txt"
+]
+],
+[
+"Event",
+"the floods",
+[
+"flood-1639.txt"
+]
+],
+[
+"Event",
+"the investigation of the fire",
+[
+"fire-2351.txt"
+]
+],
+[
+"Event",
+"the issuing of a contract to an Italian company",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"the monsoonal rains",
+[
+"flood-1639.txt"
+]
+],
+[
+"Event",
+"the pledge of federal support",
+[
+"flood-1639.txt"
+]
+],
+[
+"Event",
+"the press conference",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Event",
+"the referendum on Scottish independence",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Event",
+"the reopening of Bath Spa railway station",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Event",
+"the review of laws governing foreign workers",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"the shelter being set up",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Event",
+"the shortage of bottled water, bread, milk and baby necessities",
+[
+"flood-1639.txt"
+]
+],
+[
+"Event",
+"the signing of the deal",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Event",
+"the unofficial sympathy strikes across the country",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"the week-long strike",
+[
+"strike-2052.txt"
+]
+],
+[
+"Event",
+"the wounding of four other Marines",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Event",
+"third explosion",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Event",
+"threatened strikes",
+[
+"strike-1926.txt"
+]
+],
+[
+"Event",
+"towing to Southampton",
+[
+"fire-1011.txt"
+]
+],
+[
+"Event",
+"two explosions in Jakarta",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Event",
+"unexploded bomb found and defused at the Marriott",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Event",
+"videos of the site after the bombing",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Event",
+"vote to approve the budget",
+[
+"budget-2139.txt"
+]
+],
+[
+"Event",
+"vote",
+[
+"strike-1517.txt"
+]
+],
+[
+"Event",
+"widespread heavy rain",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Event",
+"wind gusts of up to 280km an hour",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Event",
+"winter fuel allowance increase",
+[
+"budget-2419.txt"
+]
+],
+[
+"Organisation",
+"Australia's ABC",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Organisation",
+"Britain's Defense Ministry",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Organisation",
+"Main Roads's Pilbara office",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Organisation",
+"St James's Hospital",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Organisation",
+"ABC1",
+[
+"final-2048.txt"
+]
+],
+[
+"Organisation",
+"ALAEA",
+[
+"strike-1762.txt"
+]
+],
+[
+"Organisation",
+"ASIO",
+[
+"budget-4079.txt"
+]
+],
+[
+"Organisation",
+"Aberdeenshire council",
+[
+"flood-2663.txt"
+]
+],
+[
+"Organisation",
+"Air ambulance",
+[
+"fire-1708.txt"
+]
+],
+[
+"Organisation",
+"Alberton Football League",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Ambulance service",
+[
+"fire-1708.txt"
+]
+],
+[
+"Organisation",
+"Australian Broadcasting Corporation (ABC)",
+[
+"referendum-2873.txt"
+]
+],
+[
+"Organisation",
+"Australian Broadcasting Corporation",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Organisation",
+"Australian Bureau of Meteorology",
+[
+"bushfire-4316.txt",
+"cyclone-3622.txt",
+"flood-3638.txt"
+]
+],
+[
+"Organisation",
+"Australian Capital Territory",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Organisation",
+"Australian Defence Force",
+[
+"budget-4079.txt",
+"flood-2464.txt"
+]
+],
+[
+"Organisation",
+"Australian Football League (AFL)",
+[
+"final-4819.txt"
+]
+],
+[
+"Organisation",
+"Australian Greens",
+[
+"budget-3026.txt"
+]
+],
+[
+"Organisation",
+"Australian Liberal Party-Australian National Party coalition government",
+[
+"budget-4079.txt"
+]
+],
+[
+"Organisation",
+"Authorities [bushfire-2538.txt]",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Organisation",
+"Authorities",
+[
+"flood-4092.txt"
+]
+],
+[
+"Organisation",
+"Avon Fire and Rescue Service",
+[
+"fire-1989.txt"
+]
+],
+[
+"Organisation",
+"Avon and Somerset Constabulary",
+[
+"explosion-3705.txt",
+"fire-1989.txt"
+]
+],
+[
+"Organisation",
+"Avon and Somerset Police",
+[
+"explosion-3878.txt"
+]
+],
+[
+"Organisation",
+"Avon and Somerset police",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Organisation",
+"BBC News",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Organisation",
+"BBC Scotland",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"BBC",
+[
+"budget-1925.txt",
+"explosion-3257.txt",
+"referendum-2873.txt",
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"Bank of England",
+[
+"budget-1925.txt",
+"budget-2419.txt"
+]
+],
+[
+"Organisation",
+"Barmouth Publicity",
+[
+"fire-1708.txt"
+]
+],
+[
+"Organisation",
+"Better Together campaign",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Organisation",
+"Better Together",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"Boots",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Organisation",
+"British Airways",
+[
+"strike-2118.txt"
+]
+],
+[
+"Organisation",
+"British Federation of Small Businesses",
+[
+"budget-1925.txt"
+]
+],
+[
+"Organisation",
+"Bureau of Meteorology",
+[
+"cyclone-1205.txt",
+"cyclone-4176.txt",
+"cyclone-4216.txt",
+"flood-2464.txt"
+]
+],
+[
+"Organisation",
+"Cabinet Office",
+[
+"flood-1223.txt"
+]
+],
+[
+"Organisation",
+"Caboolture",
+[
+"final-1448.txt"
+]
+],
+[
+"Organisation",
+"Caloundra [final-1448.txt]",
+[
+"final-1448.txt"
+]
+],
+[
+"Organisation",
+"Caloundra",
+[
+"final-2105.txt"
+]
+],
+[
+"Organisation",
+"Canberra United",
+[
+"final-2048.txt"
+]
+],
+[
+"Organisation",
+"Casuarina Prison",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Organisation",
+"Central Gippsland Football League",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Chamber of Deputies",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Organisation",
+"Cleveland Fire and Rescue",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Organisation",
+"Coastguard",
+[
+"flood-2663.txt"
+]
+],
+[
+"Organisation",
+"Collingwood",
+[
+"final-4819.txt"
+]
+],
+[
+"Organisation",
+"Conservative Party",
+[
+"strike-2118.txt"
+]
+],
+[
+"Organisation",
+"Conservative party",
+[
+"budget-3398.txt"
+]
+],
+[
+"Organisation",
+"Conservative",
+[
+"flood-1223.txt"
+]
+],
+[
+"Organisation",
+"Conservatives",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"Country Fire Authority",
+[
+"fire-2351.txt"
+]
+],
+[
+"Organisation",
+"Daily Mirror",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Organisation",
+"Dampier Port",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Organisation",
+"Democratic Unionist Party",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"Department of Environment and Conservation (DEC)",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Organisation",
+"Dominion Resources",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Organisation",
+"Drouin",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"EOD (Explosive Ordnance Disposal)",
+[
+"explosion-3878.txt"
+]
+],
+[
+"Organisation",
+"East Sussex Fire and Rescue Service",
+[
+"fire-1011.txt"
+]
+],
+[
+"Organisation",
+"Emergency Management NSW",
+[
+"flood-3638.txt"
+]
+],
+[
+"Organisation",
+"Environment Agency",
+[
+"flood-1223.txt"
+]
+],
+[
+"Organisation",
+"European Parliament",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Organisation",
+"European Union",
+[
+"referendum-3862.txt",
+"strike-2052.txt"
+]
+],
+[
+"Organisation",
+"Fair Work Australia",
+[
+"strike-1762.txt"
+]
+],
+[
+"Organisation",
+"Federal Australian Labor Party Opposition",
+[
+"budget-4079.txt"
+]
+],
+[
+"Organisation",
+"Federal Government",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Organisation",
+"Fire and Emergency Services Authority of Western Australia (FESA)",
+[
+"bushfire-3214.txt",
+"cyclone-4176.txt"
+]
+],
+[
+"Organisation",
+"First XV News",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"GMB",
+[
+"strike-2052.txt"
+]
+],
+[
+"Organisation",
+"Game",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Organisation",
+"Geelong",
+[
+"final-4819.txt"
+]
+],
+[
+"Organisation",
+"Gippsland Football League (Gippsland League)",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Gippsland Latrobe Valley league",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Glasshouse",
+[
+"final-2105.txt"
+]
+],
+[
+"Organisation",
+"Government",
+[
+"flood-1223.txt"
+]
+],
+[
+"Organisation",
+"Grampian Fire and Rescue",
+[
+"flood-2663.txt"
+]
+],
+[
+"Organisation",
+"Grampian Police",
+[
+"flood-2663.txt"
+]
+],
+[
+"Organisation",
+"Great Romania",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Organisation",
+"Green Party",
+[
+"budget-2139.txt"
+]
+],
+[
+"Organisation",
+"Highland Council",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Organisation",
+"House of Commons [referendum-4170.txt]",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"ICI",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Organisation",
+"IMF",
+[
+"budget-1925.txt"
+]
+],
+[
+"Organisation",
+"Indonesian security",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Organisation",
+"International Brotherhood of Electrical Workers Local 326",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Organisation",
+"International Monetary Fund",
+[
+"budget-2419.txt"
+]
+],
+[
+"Organisation",
+"Jobcentre Plus",
+[
+"strike-1517.txt"
+]
+],
+[
+"Organisation",
+"Justice and Truth Alliance",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Organisation",
+"Labour Party",
+[
+"strike-2118.txt"
+]
+],
+[
+"Organisation",
+"Labour government",
+[
+"budget-3398.txt"
+]
+],
+[
+"Organisation",
+"Labour",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"Leongatha",
+[
+"final-4010.txt",
+"final-4160.txt"
+]
+],
+[
+"Organisation",
+"Liberal Democrat",
+[
+"flood-1223.txt"
+]
+],
+[
+"Organisation",
+"Liberal Democrats",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"Lloyds",
+[
+"budget-3398.txt"
+]
+],
+[
+"Organisation",
+"Local governments",
+[
+"budget-3026.txt"
+]
+],
+[
+"Organisation",
+"Maffra",
+[
+"final-4010.txt",
+"final-4160.txt"
+]
+],
+[
+"Organisation",
+"Main Roads",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Organisation",
+"Maleny",
+[
+"final-1448.txt"
+]
+],
+[
+"Organisation",
+"Marines",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Organisation",
+"Maritime and Coastguard Agency",
+[
+"fire-1011.txt"
+]
+],
+[
+"Organisation",
+"Marks and Spencer",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Organisation",
+"Maroochydore",
+[
+"final-1448.txt"
+]
+],
+[
+"Organisation",
+"Met Office",
+[
+"flood-2663.txt"
+]
+],
+[
+"Organisation",
+"Mid Wales Tourism Partnership",
+[
+"fire-1708.txt"
+]
+],
+[
+"Organisation",
+"Moe [final-4160.txt]",
+[
+"final-4160.txt"
+]
+],
+[
+"Organisation",
+"Moe",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Morwell",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Murray-Darling Basin Commission",
+[
+"budget-4079.txt"
+]
+],
+[
+"Organisation",
+"NHMRC",
+[
+"budget-4079.txt"
+]
+],
+[
+"Organisation",
+"National Liberal Party",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Organisation",
+"Nebraska legislature",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Organisation",
+"New South Wales Police",
+[
+"fire-2365.txt"
+]
+],
+[
+"Organisation",
+"New South Wales [bushfire-2538.txt]",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Organisation",
+"New Zealand",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Organisation",
+"Newcastle Jets",
+[
+"final-2048.txt"
+]
+],
+[
+"Organisation",
+"No campaign",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Organisation",
+"Noosa",
+[
+"final-1448.txt",
+"final-4752.txt"
+]
+],
+[
+"Organisation",
+"North Wales Fire and Rescue Service",
+[
+"fire-1708.txt"
+]
+],
+[
+"Organisation",
+"North Wales Police",
+[
+"fire-1708.txt"
+]
+],
+[
+"Organisation",
+"Northern Irish Assembly",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"Northern Territory Police, Fire and Emergency Services",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Organisation",
+"OECD",
+[
+"budget-1925.txt"
+]
+],
+[
+"Organisation",
+"Office for Budget Responsibility (OBR)",
+[
+"budget-1925.txt"
+]
+],
+[
+"Organisation",
+"Organisation for Economic Co-operation and Development",
+[
+"budget-2419.txt"
+]
+],
+[
+"Organisation",
+"Pacific Gas & Electric",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Organisation",
+"Parliament",
+[
+"budget-4079.txt"
+]
+],
+[
+"Organisation",
+"Plaid Cymru",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"Police",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Organisation",
+"Public and Commercial Services Union (PCS)",
+[
+"strike-1517.txt"
+]
+],
+[
+"Organisation",
+"Qantas",
+[
+"strike-1762.txt"
+]
+],
+[
+"Organisation",
+"Queensland Roar",
+[
+"final-2048.txt"
+]
+],
+[
+"Organisation",
+"RailTrack",
+[
+"budget-4079.txt"
+]
+],
+[
+"Organisation",
+"Reuters",
+[
+"flood-2464.txt"
+]
+],
+[
+"Organisation",
+"Royal Bank of Scotland",
+[
+"budget-3398.txt"
+]
+],
+[
+"Organisation",
+"Sale",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Salem Fire Department",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Organisation",
+"Scottish Ambulance Service",
+[
+"flood-2663.txt"
+]
+],
+[
+"Organisation",
+"Scottish Conservatives",
+[
+"budget-2139.txt"
+]
+],
+[
+"Organisation",
+"Scottish Environment Agency",
+[
+"flood-2663.txt"
+]
+],
+[
+"Organisation",
+"Scottish Labour",
+[
+"referendum-2873.txt"
+]
+],
+[
+"Organisation",
+"Scottish National Party (SNP) administration",
+[
+"budget-2139.txt"
+]
+],
+[
+"Organisation",
+"Scottish National Party (SNP)",
+[
+"referendum-2873.txt",
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"Scottish National Party",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Organisation",
+"Scottish Parliament",
+[
+"budget-2139.txt",
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"Scottish government",
+[
+"budget-2139.txt"
+]
+],
+[
+"Organisation",
+"Scottish ministers",
+[
+"budget-2139.txt"
+]
+],
+[
+"Organisation",
+"Senate",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Organisation",
+"Sinn F\u00e9in",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"Social Democrats",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Organisation",
+"South Australian Brewing company",
+[
+"flood-4248.txt"
+]
+],
+[
+"Organisation",
+"South Australian State Emergency Service",
+[
+"flood-4248.txt"
+]
+],
+[
+"Organisation",
+"St. Kilda",
+[
+"final-4819.txt"
+]
+],
+[
+"Organisation",
+"Stagecoach",
+[
+"strike-1926.txt"
+]
+],
+[
+"Organisation",
+"State Emergency Service (SES) [cyclone-1205.txt]",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Organisation",
+"State Emergency Service (SES)",
+[
+"flood-3638.txt"
+]
+],
+[
+"Organisation",
+"Stony Creek",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Sunday Mirror newspaper",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Organisation",
+"Sydney FC",
+[
+"final-2048.txt"
+]
+],
+[
+"Organisation",
+"Terra Nitrogen UK chemical plant",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Organisation",
+"The Guardian",
+[
+"referendum-2873.txt"
+]
+],
+[
+"Organisation",
+"The Independent",
+[
+"budget-1925.txt"
+]
+],
+[
+"Organisation",
+"The fire brigade",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Organisation",
+"Toads",
+[
+"final-4752.txt"
+]
+],
+[
+"Organisation",
+"Total S.A.",
+[
+"strike-2052.txt"
+]
+],
+[
+"Organisation",
+"Traralgon",
+[
+"final-4010.txt",
+"final-4160.txt"
+]
+],
+[
+"Organisation",
+"UK Government",
+[
+"strike-1517.txt"
+]
+],
+[
+"Organisation",
+"UK government",
+[
+"budget-2419.txt",
+"budget-4543.txt"
+]
+],
+[
+"Organisation",
+"USGen New England",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Organisation",
+"Unite the Union",
+[
+"budget-1925.txt"
+]
+],
+[
+"Organisation",
+"Unite",
+[
+"strike-2052.txt",
+"strike-2118.txt"
+]
+],
+[
+"Organisation",
+"University",
+[
+"final-4752.txt"
+]
+],
+[
+"Organisation",
+"Victoria Country Fire Authority",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Organisation",
+"Victoria Police",
+[
+"bushfire-4316.txt",
+"fire-2351.txt"
+]
+],
+[
+"Organisation",
+"Victorian Country Football League",
+[
+"final-4010.txt",
+"final-4160.txt"
+]
+],
+[
+"Organisation",
+"WA Police Arson squad",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Organisation",
+"WalesOnline",
+[
+"fire-1708.txt"
+]
+],
+[
+"Organisation",
+"Warragul",
+[
+"final-4010.txt",
+"final-4160.txt"
+]
+],
+[
+"Organisation",
+"Weekly Times",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Welsh Assembly",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"West Gippsland Latrobe Football League (WGLFL)",
+[
+"final-4160.txt"
+]
+],
+[
+"Organisation",
+"West Gippsland Latrobe Football League",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"West Gippsland league",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Western Australian Police Arson squad",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Organisation",
+"Western Australian government",
+[
+"flood-2464.txt"
+]
+],
+[
+"Organisation",
+"Western Bulldogs",
+[
+"final-4819.txt"
+]
+],
+[
+"Organisation",
+"Westminster parties",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Organisation",
+"Wikinews",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Organisation",
+"Wonthaggi Blues",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Wonthaggi Power Football Club",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Wonthaggi Rovers",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"Yarram",
+[
+"final-4010.txt"
+]
+],
+[
+"Organisation",
+"an Italian company",
+[
+"strike-2052.txt"
+]
+],
+[
+"Organisation",
+"army",
+[
+"flood-1223.txt"
+]
+],
+[
+"Organisation",
+"businesses",
+[
+"budget-3398.txt"
+]
+],
+[
+"Organisation",
+"crime stoppers",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Organisation",
+"fire and rescue service",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Organisation",
+"fire department",
+[
+"fire-1073.txt"
+]
+],
+[
+"Organisation",
+"fire investigators",
+[
+"fire-1989.txt"
+]
+],
+[
+"Organisation",
+"local council [referendum-4170.txt]",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Organisation",
+"local council",
+[
+"flood-3638.txt"
+]
+],
+[
+"Organisation",
+"mortgage lenders",
+[
+"budget-1925.txt"
+]
+],
+[
+"Organisation",
+"police [explosion-2280.txt]",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Organisation",
+"police and ambulance services",
+[
+"fire-1989.txt"
+]
+],
+[
+"Organisation",
+"police",
+[
+"fire-1073.txt"
+]
+],
+[
+"Organisation",
+"the British government",
+[
+"strike-2052.txt"
+]
+],
+[
+"Organisation",
+"the European Commission",
+[
+"strike-2052.txt"
+]
+],
+[
+"Organisation",
+"the Polish government",
+[
+"strike-2052.txt"
+]
+],
+[
+"Organisation",
+"the Scottish Conservatives",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"the Scottish Government",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"the Scottish Green Party",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"the Scottish Labour Party",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"the Scottish Liberal Democrats",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"the Scottish National Party",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"the Scottish Parliament",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"the Sydney Morning Herald",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Organisation",
+"the U.K. parliament",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"the federal government",
+[
+"flood-1639.txt"
+]
+],
+[
+"Organisation",
+"the government",
+[
+"budget-1925.txt"
+]
+],
+[
+"Organisation",
+"the national weather bureau",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Organisation",
+"the pro-independence campaign",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Organisation",
+"uSwitch.com",
+[
+"budget-4543.txt"
+]
+],
+[
+"Organisation",
+"unions",
+[
+"strike-1926.txt"
+]
+],
+[
+"Organisation",
+"water authorities",
+[
+"flood-4248.txt"
+]
+],
+[
+"Person",
+"A spokesperson from St James's Hospital",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Person",
+"Hamer's family, friends and colleagues",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Person",
+"Harry O'Brien",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Tong Yung-soo's wife",
+[
+"fire-1708.txt"
+]
+],
+[
+"Person",
+"Workers at the UK's Lindsey Oil Refinery",
+[
+"strike-2052.txt"
+]
+],
+[
+"Person",
+"233 people evacuated",
+[
+"flood-2464.txt"
+]
+],
+[
+"Person",
+"50-year-old man",
+[
+"fire-1073.txt"
+]
+],
+[
+"Person",
+"A spokesman for the fire brigade",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Person",
+"Adam Schnider",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Alan Didak",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Alan Gale",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Person",
+"Alex Fergusson",
+[
+"budget-2139.txt"
+]
+],
+[
+"Person",
+"Alex Salmond",
+[
+"referendum-2873.txt",
+"referendum-3293.txt",
+"referendum-3586.txt"
+]
+],
+[
+"Person",
+"Alistair Darling",
+[
+"budget-2419.txt",
+"budget-3398.txt",
+"budget-4543.txt",
+"referendum-3293.txt",
+"referendum-3586.txt"
+]
+],
+[
+"Person",
+"Andrew Soumilas",
+[
+"final-4010.txt"
+]
+],
+[
+"Person",
+"Andy Kerr",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Person",
+"Another eyewitness",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Person",
+"Anthony Albanese",
+[
+"flood-2464.txt"
+]
+],
+[
+"Person",
+"Ashleigh Sykes",
+[
+"final-2048.txt"
+]
+],
+[
+"Person",
+"Assistant chief constable for Avon and Somerset police",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Person",
+"Baroness Young",
+[
+"flood-1223.txt"
+]
+],
+[
+"Person",
+"Basil Zempilas",
+[
+"flood-2464.txt"
+]
+],
+[
+"Person",
+"Blair Jenkins",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Person",
+"Bob McCallum",
+[
+"final-4010.txt"
+]
+],
+[
+"Person",
+"Brendan Goddard",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Brent Macaffer",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"British Airways cabin crew workers",
+[
+"strike-2118.txt"
+]
+],
+[
+"Person",
+"British Airways passengers",
+[
+"strike-2118.txt"
+]
+],
+[
+"Person",
+"British officials",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Person",
+"British workers",
+[
+"strike-2052.txt"
+]
+],
+[
+"Person",
+"Casuarina Prison staff",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Person",
+"Charlie",
+[
+"fire-1989.txt"
+]
+],
+[
+"Person",
+"Chris Soumilas",
+[
+"final-4010.txt"
+]
+],
+[
+"Person",
+"Christina Jeffrey",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Person",
+"Christine Milne",
+[
+"budget-3026.txt"
+]
+],
+[
+"Person",
+"Conservative shadow Environment Secretary",
+[
+"flood-1223.txt"
+]
+],
+[
+"Person",
+"C\u0103lin Popescu-T\u0103riceanu",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Person",
+"Dale Thomas",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Daniel Bedggood",
+[
+"final-4010.txt"
+]
+],
+[
+"Person",
+"Darren Jolly",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"David Blunkett",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Person",
+"David Cameron",
+[
+"budget-3398.txt",
+"flood-1223.txt",
+"referendum-3293.txt",
+"referendum-3586.txt"
+]
+],
+[
+"Person",
+"David Clay",
+[
+"fire-1708.txt"
+]
+],
+[
+"Person",
+"David Harrold",
+[
+"final-4752.txt"
+]
+],
+[
+"Person",
+"Derek Simpson",
+[
+"strike-2052.txt"
+]
+],
+[
+"Person",
+"Ed Balls",
+[
+"budget-1925.txt"
+]
+],
+[
+"Person",
+"Ed Miliband",
+[
+"budget-1925.txt"
+]
+],
+[
+"Person",
+"Emergency services personnel",
+[
+"flood-4092.txt"
+]
+],
+[
+"Person",
+"FESA spokesman",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Person",
+"Fire-fighters and crews",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Person",
+"Firefighters",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Person",
+"Five people",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Person",
+"Gary Froggatt",
+[
+"strike-1926.txt"
+]
+],
+[
+"Person",
+"Gary Jones",
+[
+"final-4010.txt"
+]
+],
+[
+"Person",
+"George Osborne",
+[
+"budget-1925.txt"
+]
+],
+[
+"Person",
+"German politicians",
+[
+"strike-2052.txt"
+]
+],
+[
+"Person",
+"Gordon Brown",
+[
+"explosion-1940.txt",
+"strike-2052.txt",
+"strike-2118.txt"
+]
+],
+[
+"Person",
+"Gordon Tiddums",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Person",
+"Graham Robbins",
+[
+"final-4160.txt"
+]
+],
+[
+"Person",
+"Greg Esnouf",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Person",
+"Hilary Benn",
+[
+"flood-1223.txt"
+]
+],
+[
+"Person",
+"Howard Archer",
+[
+"budget-4543.txt"
+]
+],
+[
+"Person",
+"Italian and Portuguese workers",
+[
+"strike-2052.txt"
+]
+],
+[
+"Person",
+"James \"Red\" Simpson",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Person",
+"James Kelly",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Person",
+"Jarryd Blair",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Jeff Hopkins",
+[
+"final-2048.txt"
+]
+],
+[
+"Person",
+"Jenny Bigwood",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Person",
+"Jobcentre Plus staff",
+[
+"strike-1517.txt"
+]
+],
+[
+"Person",
+"Johann Lamont",
+[
+"referendum-2873.txt"
+]
+],
+[
+"Person",
+"John Key",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Person",
+"John Redwood",
+[
+"flood-1223.txt"
+]
+],
+[
+"Person",
+"John Swinney",
+[
+"budget-2139.txt"
+]
+],
+[
+"Person",
+"John Walker",
+[
+"budget-1925.txt"
+]
+],
+[
+"Person",
+"Jordan Wyatt",
+[
+"final-4010.txt"
+]
+],
+[
+"Person",
+"Justin Koschitzke",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Kerry Hayes",
+[
+"flood-1639.txt"
+]
+],
+[
+"Person",
+"Kevin Rudd",
+[
+"bushfire-2538.txt",
+"flood-1639.txt"
+]
+],
+[
+"Person",
+"Kieran Walshe",
+[
+"bushfire-2538.txt",
+"bushfire-4316.txt"
+]
+],
+[
+"Person",
+"Kyle Beakey",
+[
+"final-4752.txt"
+]
+],
+[
+"Person",
+"Lanna Harch",
+[
+"final-2048.txt"
+]
+],
+[
+"Person",
+"Len McCluskey",
+[
+"budget-1925.txt"
+]
+],
+[
+"Person",
+"Lenny Hayes",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Leon Davis",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Linda Fabiani",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Person",
+"Local residents [explosion-3257.txt]",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Person",
+"Local residents",
+[
+"flood-4248.txt"
+]
+],
+[
+"Person",
+"Local tourism chiefs",
+[
+"fire-1708.txt"
+]
+],
+[
+"Person",
+"Lord Mandelson",
+[
+"strike-2052.txt"
+]
+],
+[
+"Person",
+"Lynne Nanini",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Person",
+"Mackenzie",
+[
+"fire-1989.txt"
+]
+],
+[
+"Person",
+"Maritime and Coastguard Agency spokeswoman",
+[
+"fire-1011.txt"
+]
+],
+[
+"Person",
+"Mark Mansfield",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Person",
+"Mark Serwotka",
+[
+"strike-1517.txt"
+]
+],
+[
+"Person",
+"Matthew Indeglia",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Person",
+"Mayor of Birmingham",
+[
+"fire-1708.txt"
+]
+],
+[
+"Person",
+"Menzies Campbell",
+[
+"flood-1223.txt"
+]
+],
+[
+"Person",
+"Michelle Lang",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Person",
+"Mick Phelan",
+[
+"final-4752.txt"
+]
+],
+[
+"Person",
+"Ms Jenny Farlow",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Person",
+"Neil Bennet",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Person",
+"Neil Roberts",
+[
+"flood-1639.txt"
+]
+],
+[
+"Person",
+"Neville Chamberlain",
+[
+"fire-1708.txt"
+]
+],
+[
+"Person",
+"Nicholas Horsford",
+[
+"final-4010.txt"
+]
+],
+[
+"Person",
+"Nick Clegg",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Person",
+"Nick Riewoult",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Nita Gill",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Person",
+"One of the injured",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Person",
+"Opposition leaders",
+[
+"flood-1223.txt"
+]
+],
+[
+"Person",
+"PCS members",
+[
+"strike-1517.txt"
+]
+],
+[
+"Person",
+"People living in Billingham and nearby Middlesbrough",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Person",
+"Peter Costello",
+[
+"budget-4079.txt"
+]
+],
+[
+"Person",
+"Phil Whitehurst",
+[
+"strike-2052.txt"
+]
+],
+[
+"Person",
+"Philip Coburn",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Person",
+"Phillip Robinson",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Person",
+"Politicians",
+[
+"flood-1223.txt"
+]
+],
+[
+"Person",
+"Prof John Curtice",
+[
+"referendum-2873.txt"
+]
+],
+[
+"Person",
+"Rescued woman",
+[
+"fire-1708.txt"
+]
+],
+[
+"Person",
+"Residents of Scotland",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Person",
+"Richard Burton",
+[
+"fire-1708.txt"
+]
+],
+[
+"Person",
+"Rod Gibbs",
+[
+"final-2105.txt"
+]
+],
+[
+"Person",
+"Romanians",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Person",
+"Rumina Hassam",
+[
+"budget-4543.txt"
+]
+],
+[
+"Person",
+"Rupert Hamer",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Person",
+"Sean Dempster",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Simon Chubb",
+[
+"fire-1989.txt"
+]
+],
+[
+"Person",
+"Sir Peter Soulsby",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Person",
+"Spanish contractors",
+[
+"strike-2052.txt"
+]
+],
+[
+"Person",
+"Stephen Dawson",
+[
+"flood-2464.txt"
+]
+],
+[
+"Person",
+"Stephen Milne",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"Steve Hazelman",
+[
+"final-4160.txt"
+]
+],
+[
+"Person",
+"Steve Purvinas",
+[
+"strike-1762.txt"
+]
+],
+[
+"Person",
+"Steve Slavin",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Person",
+"Steve Warrington",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Person",
+"Superintendent Innes Walker",
+[
+"flood-2663.txt"
+]
+],
+[
+"Person",
+"Tameka Butt",
+[
+"final-2048.txt"
+]
+],
+[
+"Person",
+"Thomas F. Farrell II",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Person",
+"Tong Yung-soo",
+[
+"fire-1708.txt"
+]
+],
+[
+"Person",
+"Traian B\u0103sescu",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Person",
+"Travis Cloke",
+[
+"final-4819.txt"
+]
+],
+[
+"Person",
+"United Kingdom electorate",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Person",
+"Vince Cable",
+[
+"budget-1925.txt"
+]
+],
+[
+"Person",
+"Warren Fowler",
+[
+"strike-1926.txt"
+]
+],
+[
+"Person",
+"Wayne Swan",
+[
+"budget-3026.txt"
+]
+],
+[
+"Person",
+"William Roberts",
+[
+"fire-1989.txt"
+]
+],
+[
+"Person",
+"Woman in her mid 20s",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Person",
+"a US Marine",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Person",
+"a man",
+[
+"explosion-3878.txt"
+]
+],
+[
+"Person",
+"a spokesperson for Aberdeenshire council",
+[
+"flood-2663.txt"
+]
+],
+[
+"Person",
+"a spokeswoman for the Northern Territory Police, Fire and Emergency Services",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Person",
+"airline spokesperson",
+[
+"strike-1762.txt"
+]
+],
+[
+"Person",
+"an Afghan soldier",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Person",
+"around 1,500 people",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Person",
+"around 2,760 people trapped in Coonamble",
+[
+"flood-3638.txt"
+]
+],
+[
+"Person",
+"arsonists",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Person",
+"civil servants",
+[
+"strike-1517.txt"
+]
+],
+[
+"Person",
+"coastguards",
+[
+"strike-1517.txt"
+]
+],
+[
+"Person",
+"court officials",
+[
+"strike-1517.txt"
+]
+],
+[
+"Person",
+"customs officers",
+[
+"strike-1517.txt"
+]
+],
+[
+"Person",
+"driving test examiners",
+[
+"strike-1517.txt"
+]
+],
+[
+"Person",
+"eight people killed",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Person",
+"elderly people and young children",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Person",
+"engineers",
+[
+"strike-1762.txt"
+]
+],
+[
+"Person",
+"financial experts",
+[
+"budget-4543.txt"
+]
+],
+[
+"Person",
+"fire crew",
+[
+"fire-1073.txt"
+]
+],
+[
+"Person",
+"firefighters [bushfire-2538.txt]",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Person",
+"firefighters",
+[
+"fire-2365.txt"
+]
+],
+[
+"Person",
+"firemen",
+[
+"fire-1989.txt"
+]
+],
+[
+"Person",
+"flood water victims",
+[
+"flood-4248.txt"
+]
+],
+[
+"Person",
+"four other Marines",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Person",
+"four people bitten nearby",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Person",
+"local residents",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Person",
+"man arrested in connection with deliberately lighting the fire",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Person",
+"more than 2,000 people",
+[
+"flood-1639.txt"
+]
+],
+[
+"Person",
+"motorists",
+[
+"flood-4248.txt"
+]
+],
+[
+"Person",
+"passengers and crew",
+[
+"fire-1011.txt"
+]
+],
+[
+"Person",
+"passengers",
+[
+"strike-1926.txt"
+]
+],
+[
+"Person",
+"pensioners",
+[
+"budget-4543.txt"
+]
+],
+[
+"Person",
+"people evacuated",
+[
+"flood-4092.txt"
+]
+],
+[
+"Person",
+"people on Henleaze Road",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Person",
+"resident of Kinglake",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Person",
+"resident questioned about a fire outside of the city",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Person",
+"residents [cyclone-4176.txt]",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Person",
+"residents [flood-4092.txt]",
+[
+"flood-4092.txt"
+]
+],
+[
+"Person",
+"residents [flood-4248.txt]",
+[
+"flood-4248.txt"
+]
+],
+[
+"Person",
+"residents of Karratha and Dampier",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Person",
+"residents",
+[
+"flood-2663.txt"
+]
+],
+[
+"Person",
+"savers",
+[
+"budget-4543.txt"
+]
+],
+[
+"Person",
+"several communities",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Person",
+"six people traveling in a car",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Person",
+"specialist firefighters",
+[
+"fire-1011.txt"
+]
+],
+[
+"Person",
+"spokesperson for the police",
+[
+"fire-1073.txt"
+]
+],
+[
+"Person",
+"tax workers",
+[
+"strike-1517.txt"
+]
+],
+[
+"Person",
+"the 19-year-old man",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Person",
+"the Wikinews reporter",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Person",
+"the populace",
+[
+"budget-4543.txt"
+]
+],
+[
+"Person",
+"three other children and two adults",
+[
+"fire-1989.txt"
+]
+],
+[
+"Person",
+"two Green Party MSPs",
+[
+"budget-2139.txt"
+]
+],
+[
+"Person",
+"two suicide bombers",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Person",
+"volunteers",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Person",
+"workers",
+[
+"strike-1926.txt"
+]
+],
+[
+"Person",
+"wounded people",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Place",
+"Brigham and Women's Hospital",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Place",
+"A496",
+[
+"fire-1708.txt"
+]
+],
+[
+"Place",
+"Aberdeen",
+[
+"flood-2663.txt"
+]
+],
+[
+"Place",
+"Aberdeenshire",
+[
+"flood-2663.txt"
+]
+],
+[
+"Place",
+"Adelaide",
+[
+"flood-4248.txt"
+]
+],
+[
+"Place",
+"Afghanistan",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Place",
+"Arbroath",
+[
+"flood-2663.txt"
+]
+],
+[
+"Place",
+"Auburn",
+[
+"fire-2365.txt"
+]
+],
+[
+"Place",
+"Auckland",
+[
+"strike-1926.txt"
+]
+],
+[
+"Place",
+"Australia",
+[
+"bushfire-2538.txt",
+"bushfire-4316.txt",
+"cyclone-1116.txt",
+"cyclone-4471.txt",
+"final-1448.txt",
+"final-4160.txt",
+"final-4752.txt",
+"fire-2351.txt",
+"flood-1639.txt",
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Australian waters",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Place",
+"Ballymore Stadium",
+[
+"final-2048.txt"
+]
+],
+[
+"Place",
+"Bath Spa railway station",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Place",
+"Bath",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Place",
+"Beeliar Regional Park",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Place",
+"Beford",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Beverly",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Place",
+"Bidyadanga",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Place",
+"Billingham",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Place",
+"Bokarina",
+[
+"final-1448.txt"
+]
+],
+[
+"Place",
+"Bontddu Hall",
+[
+"fire-1708.txt"
+]
+],
+[
+"Place",
+"Boston",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Place",
+"Bradley Stoke",
+[
+"fire-1989.txt"
+]
+],
+[
+"Place",
+"Branxton",
+[
+"flood-4092.txt"
+]
+],
+[
+"Place",
+"Brisbane",
+[
+"budget-3026.txt",
+"final-2048.txt"
+]
+],
+[
+"Place",
+"Bristol",
+[
+"explosion-3705.txt",
+"explosion-3878.txt",
+"fire-1989.txt"
+]
+],
+[
+"Place",
+"Broome",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Place",
+"Burmantoffs area",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Place",
+"Cairns",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Place",
+"Canberra",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Place",
+"Canowindra",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Cape Leveque",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Place",
+"Castlereagh Highway",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Castlereagh River",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Casuarina",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Place",
+"Charleville",
+[
+"flood-1639.txt"
+]
+],
+[
+"Place",
+"Coonamble",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Cootamundra",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Cowra",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Croydon",
+[
+"fire-1073.txt"
+]
+],
+[
+"Place",
+"Dampier",
+[
+"cyclone-1205.txt",
+"cyclone-4176.txt",
+"cyclone-4216.txt"
+]
+],
+[
+"Place",
+"Darwin",
+[
+"cyclone-1116.txt",
+"cyclone-4471.txt"
+]
+],
+[
+"Place",
+"Dolgellau",
+[
+"fire-1708.txt"
+]
+],
+[
+"Place",
+"Dolphin Oval",
+[
+"final-1448.txt"
+]
+],
+[
+"Place",
+"Drouin",
+[
+"final-4010.txt"
+]
+],
+[
+"Place",
+"Dubbo",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Dwellingup",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Place",
+"East Kilbride",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Edinburgh",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Place",
+"Ely Road",
+[
+"fire-1073.txt"
+]
+],
+[
+"Place",
+"Emerald",
+[
+"flood-1639.txt"
+]
+],
+[
+"Place",
+"EnergyAustralia Stadium",
+[
+"final-2048.txt"
+]
+],
+[
+"Place",
+"England",
+[
+"explosion-4677.txt",
+"fire-1011.txt",
+"fire-1073.txt",
+"fire-1989.txt"
+]
+],
+[
+"Place",
+"Eugowra",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Exmouth",
+[
+"cyclone-3622.txt"
+]
+],
+[
+"Place",
+"Far North Queensland Coast",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Place",
+"Fife",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Place",
+"Fitzroy Crossing",
+[
+"flood-2464.txt"
+]
+],
+[
+"Place",
+"Fitzroy River",
+[
+"flood-2464.txt"
+]
+],
+[
+"Place",
+"Forrestdale",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Place",
+"France",
+[
+"fire-1011.txt"
+]
+],
+[
+"Place",
+"Gascoyne",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Place",
+"Gawler River",
+[
+"flood-4248.txt"
+]
+],
+[
+"Place",
+"Gilgandra",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Gippsland region",
+[
+"final-4010.txt"
+]
+],
+[
+"Place",
+"Gippsland",
+[
+"fire-2351.txt"
+]
+],
+[
+"Place",
+"Gooloogong",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Grampian",
+[
+"flood-2663.txt"
+]
+],
+[
+"Place",
+"Great Northern Highway",
+[
+"flood-2464.txt"
+]
+],
+[
+"Place",
+"Greenfields",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Place",
+"Gwynedd",
+[
+"fire-1708.txt"
+]
+],
+[
+"Place",
+"Harden",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Helmand province",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Place",
+"Henleaze Road",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Place",
+"Hexham",
+[
+"flood-4092.txt"
+]
+],
+[
+"Place",
+"Holyrood",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"House of Commons",
+[
+"budget-3398.txt",
+"strike-2052.txt"
+]
+],
+[
+"Place",
+"Hume Highway",
+[
+"budget-4079.txt"
+]
+],
+[
+"Place",
+"Hunter River",
+[
+"flood-4092.txt"
+]
+],
+[
+"Place",
+"Hunter region",
+[
+"flood-4092.txt"
+]
+],
+[
+"Place",
+"Innisfail",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Place",
+"Ireland",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Islamic centre",
+[
+"fire-2365.txt"
+]
+],
+[
+"Place",
+"Jakarta",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Place",
+"Jarrah forests and farmland",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Place",
+"Karratha",
+[
+"cyclone-1205.txt",
+"cyclone-4216.txt"
+]
+],
+[
+"Place",
+"Kimberley coastline",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Place",
+"Kimberley",
+[
+"flood-2464.txt"
+]
+],
+[
+"Place",
+"Kinglake West",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Place",
+"Kinglake",
+[
+"bushfire-2538.txt",
+"bushfire-4316.txt"
+]
+],
+[
+"Place",
+"Kwinana Council buildings",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Place",
+"Kwinana Freeway and Thomas Road intersection",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Place",
+"Lachlan Valley Way",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Lawrence",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Place",
+"Leeds",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Place",
+"Leicester South",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Leicester",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Lindsey Oil Refinery",
+[
+"strike-2052.txt"
+]
+],
+[
+"Place",
+"Llandeilo",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"London City Airport",
+[
+"strike-2118.txt"
+]
+],
+[
+"Place",
+"London Gatwick Airport",
+[
+"strike-2118.txt"
+]
+],
+[
+"Place",
+"London Heathrow Airport",
+[
+"strike-2118.txt"
+]
+],
+[
+"Place",
+"London",
+[
+"strike-2118.txt"
+]
+],
+[
+"Place",
+"Maffra",
+[
+"final-4010.txt"
+]
+],
+[
+"Place",
+"Maitland",
+[
+"flood-4092.txt"
+]
+],
+[
+"Place",
+"Maningrida",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Place",
+"Mansfield",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Marangaroo Golf Course",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Place",
+"Mardie",
+[
+"cyclone-1205.txt",
+"cyclone-3622.txt"
+]
+],
+[
+"Place",
+"Marriott",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Place",
+"Marysville",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Place",
+"Mawddach Estuary",
+[
+"fire-1708.txt"
+]
+],
+[
+"Place",
+"Melbourne Cricket Ground",
+[
+"final-4819.txt"
+]
+],
+[
+"Place",
+"Melbourne",
+[
+"budget-3026.txt",
+"bushfire-4316.txt"
+]
+],
+[
+"Place",
+"Merryweather Close",
+[
+"fire-1989.txt"
+]
+],
+[
+"Place",
+"Mid-Western Region",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Middlesbrough",
+[
+"explosion-4677.txt",
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Mirrool Bridge",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Moe",
+[
+"final-4010.txt"
+]
+],
+[
+"Place",
+"Morwell [final-4160.txt]",
+[
+"final-4160.txt"
+]
+],
+[
+"Place",
+"Muara Angke",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Place",
+"Mudgee",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Murray River system",
+[
+"budget-4079.txt"
+]
+],
+[
+"Place",
+"Murrumbidgee River",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Namoi River",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Narbethong",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Place",
+"New South Wales",
+[
+"final-2048.txt",
+"flood-3638.txt",
+"flood-4092.txt"
+]
+],
+[
+"Place",
+"Newell Highway",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"North Jakarta",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Place",
+"North Parade Road",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Place",
+"North Shore Medical Center",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Place",
+"North West Cape",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Place",
+"North Yunderup",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Place",
+"North-south rail corridor",
+[
+"budget-4079.txt"
+]
+],
+[
+"Place",
+"Northern Territory",
+[
+"flood-2464.txt"
+]
+],
+[
+"Place",
+"Nottinghamshire",
+[
+"strike-2052.txt"
+]
+],
+[
+"Place",
+"Oombulgurri Aboriginal community",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Place",
+"Orelia",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Place",
+"Oxley Highway",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Palmer Barracks",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Place",
+"Pannawonica",
+[
+"cyclone-1205.txt",
+"cyclone-4216.txt"
+]
+],
+[
+"Place",
+"Pardoo",
+[
+"cyclone-3622.txt"
+]
+],
+[
+"Place",
+"Parkland",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Place",
+"Peabody",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Place",
+"Perth Airport",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Place",
+"Perth",
+[
+"bushfire-2207.txt",
+"bushfire-3214.txt",
+"flood-2464.txt"
+]
+],
+[
+"Place",
+"Pilbara coast",
+[
+"cyclone-3622.txt"
+]
+],
+[
+"Place",
+"Pilbara region",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Place",
+"Pilbara",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Place",
+"Point Samson",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Place",
+"Port Hedland",
+[
+"cyclone-1205.txt",
+"cyclone-4176.txt"
+]
+],
+[
+"Place",
+"Queensland",
+[
+"cyclone-1116.txt",
+"final-1448.txt",
+"flood-1639.txt"
+]
+],
+[
+"Place",
+"Recreation Reserve",
+[
+"final-4160.txt"
+]
+],
+[
+"Place",
+"Richmond, Virginia",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Place",
+"Ritz-Carlton",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Place",
+"Roebourne",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Place",
+"Romania",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Place",
+"Rutherglen",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Salem Harbor Power Station",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Place",
+"Salem, Massachusetts",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Place",
+"Scotland",
+[
+"budget-2139.txt",
+"flood-2663.txt",
+"referendum-2873.txt",
+"referendum-3293.txt",
+"referendum-3586.txt",
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Singleton",
+[
+"flood-4092.txt"
+]
+],
+[
+"Place",
+"Snowdonia National Park",
+[
+"fire-1708.txt"
+]
+],
+[
+"Place",
+"South Australia",
+[
+"flood-4248.txt"
+]
+],
+[
+"Place",
+"South Guildford",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Place",
+"SouthGate building site",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Place",
+"Southampton",
+[
+"fire-1011.txt"
+]
+],
+[
+"Place",
+"Staythorpe Power Station",
+[
+"strike-2052.txt"
+]
+],
+[
+"Place",
+"Stockport",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Sulphur Road",
+[
+"bushfire-3214.txt"
+]
+],
+[
+"Place",
+"Sunderland",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Sunshine Beach",
+[
+"final-1448.txt",
+"final-4752.txt"
+]
+],
+[
+"Place",
+"Sunshine Coast Stadium",
+[
+"final-1448.txt"
+]
+],
+[
+"Place",
+"Sunshine Coast, Australia",
+[
+"final-2105.txt"
+]
+],
+[
+"Place",
+"Sydney",
+[
+"fire-2365.txt"
+]
+],
+[
+"Place",
+"Tayside",
+[
+"flood-2663.txt"
+]
+],
+[
+"Place",
+"Teesside",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Place",
+"Toodyay",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Place",
+"Toongabbie",
+[
+"fire-2351.txt"
+]
+],
+[
+"Place",
+"Torbay",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Torrens River",
+[
+"flood-4248.txt"
+]
+],
+[
+"Place",
+"Traralgon",
+[
+"final-4010.txt"
+]
+],
+[
+"Place",
+"United Kingdom",
+[
+"budget-4543.txt",
+"explosion-1085.txt",
+"explosion-3257.txt",
+"explosion-3705.txt",
+"explosion-3878.txt",
+"flood-1223.txt",
+"referendum-2873.txt",
+"referendum-3293.txt",
+"referendum-3862.txt",
+"referendum-4170.txt",
+"strike-1517.txt",
+"strike-2118.txt"
+]
+],
+[
+"Place",
+"United States",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Place",
+"Uniting Church at Auburn",
+[
+"fire-2365.txt"
+]
+],
+[
+"Place",
+"University of the Sunshine Coast",
+[
+"final-4752.txt"
+]
+],
+[
+"Place",
+"Victoria",
+[
+"bushfire-2538.txt",
+"bushfire-4316.txt"
+]
+],
+[
+"Place",
+"WA coast",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Place",
+"Wagga Wagga",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Wales",
+[
+"fire-1708.txt",
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"Walgett",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Warren",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Warrumbungle",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Weddin",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Wellington",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Westbury on Trym",
+[
+"explosion-3878.txt"
+]
+],
+[
+"Place",
+"Western Australia",
+[
+"bushfire-2207.txt",
+"bushfire-3214.txt",
+"cyclone-1205.txt",
+"cyclone-4176.txt",
+"cyclone-4471.txt",
+"flood-2464.txt"
+]
+],
+[
+"Place",
+"Western Australian coastline",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Place",
+"Western districts of New South Wales",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"Westminster",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Place",
+"Wickham",
+[
+"cyclone-1205.txt"
+]
+],
+[
+"Place",
+"Williams",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Place",
+"Wonthaggi",
+[
+"final-4010.txt"
+]
+],
+[
+"Place",
+"Wyndham",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Place",
+"Yallourn North",
+[
+"final-4010.txt"
+]
+],
+[
+"Place",
+"Young",
+[
+"flood-3638.txt"
+]
+],
+[
+"Place",
+"airstrip",
+[
+"flood-2464.txt"
+]
+],
+[
+"Place",
+"bridge at Fitzroy Crossing",
+[
+"flood-2464.txt"
+]
+],
+[
+"Place",
+"city centre of Bath",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Place",
+"engine-room",
+[
+"fire-1011.txt"
+]
+],
+[
+"Place",
+"four-bedroom property",
+[
+"fire-1073.txt"
+]
+],
+[
+"Place",
+"hospital",
+[
+"fire-1073.txt"
+]
+],
+[
+"Place",
+"metropolitan roads",
+[
+"flood-4248.txt"
+]
+],
+[
+"Place",
+"nearby airbases",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Place",
+"new shopping centre",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Place",
+"north of England",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Place",
+"north-western Australia",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Place",
+"pub",
+[
+"explosion-3257.txt"
+]
+],
+[
+"Place",
+"south London",
+[
+"fire-1073.txt"
+]
+],
+[
+"Place",
+"southeast coast of England",
+[
+"fire-1011.txt"
+]
+],
+[
+"Place",
+"the Daly Mouth River",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Place",
+"the Gulf of Carpentaria",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Place",
+"the Kimberley",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Place",
+"the NT/WA border",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Place",
+"the Northern Territory",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Place",
+"the Pavilion",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Place",
+"the United Kingdom",
+[
+"budget-1925.txt",
+"referendum-3586.txt"
+]
+],
+[
+"Place",
+"the area between Humphrey and Eagle Hawk roads",
+[
+"fire-2351.txt"
+]
+],
+[
+"Place",
+"the building",
+[
+"fire-1989.txt"
+]
+],
+[
+"Place",
+"the leisure centre",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Place",
+"the local police station",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Thing",
+"Adelaide's water reservoirs",
+[
+"flood-4248.txt"
+]
+],
+[
+"Thing",
+"Australia's long term drought",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Thing",
+"Graham Robbins' comments about the grand final",
+[
+"final-4160.txt"
+]
+],
+[
+"Thing",
+"Scottish government's proposed \u00a333 billion budget",
+[
+"budget-2139.txt"
+]
+],
+[
+"Thing",
+"Simon Chubb's statement about the investigation",
+[
+"fire-1989.txt"
+]
+],
+[
+"Thing",
+"Steve Hazelman's comments about team performance and preparation",
+[
+"final-4160.txt"
+]
+],
+[
+"Thing",
+"William Roberts's statement about the fire",
+[
+"fire-1989.txt"
+]
+],
+[
+"Thing",
+"$10 million in immediate assistance",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Thing",
+"10.7 billion dollars allocated to the Australian Defence Force",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"10.8 billion dollar forecast surplus",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"125 million dollars for increased ASIO operations",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"13\u20130",
+[
+"final-4752.txt"
+]
+],
+[
+"Thing",
+"2.2 billion dollars for C-17 heavy lift aircraft",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"2.3 billion dollars in additional AusLink funding",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"200 kilometre per hour (124 miles per hour) winds",
+[
+"cyclone-3622.txt"
+]
+],
+[
+"Thing",
+"2002 record of 13.95 meters",
+[
+"flood-2464.txt"
+]
+],
+[
+"Thing",
+"270 million dollars for RailTrack",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"3,000 kilograms of food and supplies",
+[
+"flood-2464.txt"
+]
+],
+[
+"Thing",
+"389 million dollars over four years to combat illegal fishing",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"5% damage to the property",
+[
+"fire-1073.txt"
+]
+],
+[
+"Thing",
+"50 kilometers wide inland sea",
+[
+"flood-2464.txt"
+]
+],
+[
+"Thing",
+"500 million dollar funding injection for the Murray-Darling Basin Commission",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"560 millimetres of rain",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Thing",
+"700 million dollars a year in NHMRC base funding",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"740,000 homes",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Thing",
+"800 million dollars for duplication of the Hume Highway",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"96 billion dollars of net debt",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"A$12.9 million for connecting local governments to the national broadband network",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"A$18 billion deficit in 2013/2014",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"A$40 on other local government infrastructure",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"A$60 billion write down over four years",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"AU$3 million distress fund",
+[
+"flood-2464.txt"
+]
+],
+[
+"Thing",
+"AUD$40,000 income limit for Family Tax Benefit eligibility",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"Alternative Vote (AV) system",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Thing",
+"Anglican Monarch",
+[
+"fire-1011.txt"
+]
+],
+[
+"Thing",
+"Approximately 100 power poles destroyed",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Thing",
+"AusLink program",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"Australian Budget (Appropriation Bill No. 1) for 2006-2007",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"Australian rules football",
+[
+"final-4819.txt"
+]
+],
+[
+"Thing",
+"Baby Bonus",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"C-17 heavy lift aircraft",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"Calypso",
+[
+"fire-1011.txt"
+]
+],
+[
+"Thing",
+"Carer payment",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"Channel Tunnel Rail Link",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"Christmas decorations",
+[
+"flood-4248.txt"
+]
+],
+[
+"Thing",
+"Cross river rail",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"Environment Agency capital expenditure increased from \u00a3600m to \u00a3800m by 2010/11",
+[
+"flood-1223.txt"
+]
+],
+[
+"Thing",
+"Family Tax Benefit Part A",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"Family Tax Benefit payment",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"Floodline 0845 988 1188",
+[
+"flood-2663.txt"
+]
+],
+[
+"Thing",
+"Fourteen houses destroyed and another three damaged",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Thing",
+"GDP growth forecasts",
+[
+"budget-4543.txt"
+]
+],
+[
+"Thing",
+"Help to Buy",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"Hotel staffing issues",
+[
+"fire-1708.txt"
+]
+],
+[
+"Thing",
+"ISA contribution limit increase from \u00a37,200 to \u00a310,200, with \u00a35,100 available in cash",
+[
+"budget-4543.txt"
+]
+],
+[
+"Thing",
+"Individual Savings Account (ISA)",
+[
+"budget-4543.txt"
+]
+],
+[
+"Thing",
+"Islam",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Thing",
+"La Ni\u00f1a",
+[
+"flood-2464.txt"
+]
+],
+[
+"Thing",
+"Labour Party financial ties with Unite",
+[
+"strike-2118.txt"
+]
+],
+[
+"Thing",
+"Legislation to enable the promised changes",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Thing",
+"Metro rail system",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"Mixed gases",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Thing",
+"Mobile generators",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Thing",
+"Mortgage Guarantee",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"National broadband network",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"Nearby roads",
+[
+"explosion-4677.txt"
+]
+],
+[
+"Thing",
+"New comprehensive tax reform plan",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"Newstart Allowance",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"Package of greater devolved powers for Scotland",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Thing",
+"Paid employment",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"Plan to simplify and streamline superannuation",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"Political independence",
+[
+"referendum-2873.txt"
+]
+],
+[
+"Thing",
+"Proposal to exempt Australians aged 60 or over from tax on particular superannuation arrangements",
+[
+"budget-4079.txt"
+]
+],
+[
+"Thing",
+"Restore the hall to its former glory",
+[
+"fire-1708.txt"
+]
+],
+[
+"Thing",
+"Revenue write down",
+[
+"budget-3026.txt"
+]
+],
+[
+"Thing",
+"Sandbags",
+[
+"flood-4248.txt"
+]
+],
+[
+"Thing",
+"Scaffolding",
+[
+"fire-1708.txt"
+]
+],
+[
+"Thing",
+"Scottish independence",
+[
+"referendum-3586.txt",
+"referendum-4170.txt"
+]
+],
+[
+"Thing",
+"September 18, 2014",
+[
+"referendum-2873.txt"
+]
+],
+[
+"Thing",
+"Telecommunication services to Dwellingup",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Thing",
+"Terrorism Act 2000",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Thing",
+"The Last Days of Dolwyn",
+[
+"fire-1708.txt"
+]
+],
+[
+"Thing",
+"Transmission lines supplying power to approximately 56,000 properties",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Thing",
+"UK economy",
+[
+"budget-2419.txt"
+]
+],
+[
+"Thing",
+"VAT cut",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"Voting age lowered to 16",
+[
+"referendum-2873.txt"
+]
+],
+[
+"Thing",
+"W-League",
+[
+"final-2048.txt"
+]
+],
+[
+"Thing",
+"Water supplies to Dwellingup",
+[
+"bushfire-2207.txt"
+]
+],
+[
+"Thing",
+"a damage bill expected to top A$1bn",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Thing",
+"a large police van",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Thing",
+"a shelter",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Thing",
+"age of austerity",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"aircraft maintenance in Australia",
+[
+"strike-1762.txt"
+]
+],
+[
+"Thing",
+"alcohol tax",
+[
+"budget-2419.txt"
+]
+],
+[
+"Thing",
+"arson",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Thing",
+"ban on working overtime",
+[
+"strike-1517.txt"
+]
+],
+[
+"Thing",
+"bicameral parliamentary structure",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Thing",
+"blockages",
+[
+"strike-1517.txt"
+]
+],
+[
+"Thing",
+"boiler tube",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Thing",
+"breathing apparatus",
+[
+"fire-1073.txt"
+]
+],
+[
+"Thing",
+"budget deficit",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"budget report",
+[
+"budget-2419.txt"
+]
+],
+[
+"Thing",
+"car",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Thing",
+"cash ISA limit increase for people over 50",
+[
+"budget-4543.txt"
+]
+],
+[
+"Thing",
+"category 5 storm",
+[
+"cyclone-3622.txt"
+]
+],
+[
+"Thing",
+"chemicals and water",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Thing",
+"coal-fired generator",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Thing",
+"coalition agreement",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Thing",
+"corporation tax",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"credit adjudicator",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"current budget",
+[
+"budget-2139.txt"
+]
+],
+[
+"Thing",
+"damage predicted to be as high as $A1 billion",
+[
+"flood-1639.txt"
+]
+],
+[
+"Thing",
+"daycare centers",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Thing",
+"degree of preparedness",
+[
+"flood-1223.txt"
+]
+],
+[
+"Thing",
+"devo-max",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Thing",
+"devolution",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Thing",
+"disruption",
+[
+"strike-1762.txt"
+]
+],
+[
+"Thing",
+"electricity and water shortages",
+[
+"flood-1223.txt"
+]
+],
+[
+"Thing",
+"electricity lines",
+[
+"flood-4092.txt"
+]
+],
+[
+"Thing",
+"electricity supply",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Thing",
+"emergency supplies",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Thing",
+"escaped dogs",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Thing",
+"federal assistance",
+[
+"flood-2464.txt"
+]
+],
+[
+"Thing",
+"financial forecasts",
+[
+"budget-2419.txt"
+]
+],
+[
+"Thing",
+"first past the post voting system",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Thing",
+"five new helicopters",
+[
+"flood-2464.txt"
+]
+],
+[
+"Thing",
+"flights and ships",
+[
+"cyclone-1116.txt"
+]
+],
+[
+"Thing",
+"flood defenses",
+[
+"flood-1223.txt"
+]
+],
+[
+"Thing",
+"flood helpline 01224 665400",
+[
+"flood-2663.txt"
+]
+],
+[
+"Thing",
+"flood risk was known about before it happened",
+[
+"flood-1223.txt"
+]
+],
+[
+"Thing",
+"four offers or proposals to reach a settlement and avert industrial action",
+[
+"strike-1926.txt"
+]
+],
+[
+"Thing",
+"fuel duty [budget-2419.txt]",
+[
+"budget-2419.txt"
+]
+],
+[
+"Thing",
+"fuel duty [budget-3398.txt]",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"fuel duty",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"gale force winds",
+[
+"cyclone-3622.txt"
+]
+],
+[
+"Thing",
+"gas canister",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Thing",
+"gas cylinders",
+[
+"explosion-1085.txt"
+]
+],
+[
+"Thing",
+"government assets",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"government borrowing",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"government debt reduction programme",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"government debt",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"government expenditure",
+[
+"budget-2419.txt"
+]
+],
+[
+"Thing",
+"government spending plans",
+[
+"budget-4543.txt"
+]
+],
+[
+"Thing",
+"green investment bank",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"helicopter",
+[
+"fire-1011.txt"
+]
+],
+[
+"Thing",
+"helicopters and aircraft",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Thing",
+"high winds",
+[
+"bushfire-4316.txt"
+]
+],
+[
+"Thing",
+"high-pressure steam",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Thing",
+"homes",
+[
+"flood-4248.txt"
+]
+],
+[
+"Thing",
+"houses",
+[
+"flood-4248.txt"
+]
+],
+[
+"Thing",
+"housing market",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"human error",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Thing",
+"increased budget of around \u00a31 billion a year",
+[
+"flood-1223.txt"
+]
+],
+[
+"Thing",
+"inheritance tax threshold",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"invalid votes",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Thing",
+"job security",
+[
+"strike-1762.txt"
+]
+],
+[
+"Thing",
+"lack of clarity in the command of clean up operations",
+[
+"flood-1223.txt"
+]
+],
+[
+"Thing",
+"laws governing foreign workers",
+[
+"strike-2052.txt"
+]
+],
+[
+"Thing",
+"less regular aircraft maintenance checks",
+[
+"strike-1762.txt"
+]
+],
+[
+"Thing",
+"levee walls",
+[
+"flood-4092.txt"
+]
+],
+[
+"Thing",
+"lighting tires on fire",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Thing",
+"main railway line to Aberdeen",
+[
+"flood-2663.txt"
+]
+],
+[
+"Thing",
+"manpower to help out and relieve firefighters",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Thing",
+"mass murder",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Thing",
+"minimal disruption",
+[
+"strike-1762.txt"
+]
+],
+[
+"Thing",
+"more money for flood defenses",
+[
+"flood-1223.txt"
+]
+],
+[
+"Thing",
+"national minimum wage",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"offshore oil and gas industry",
+[
+"cyclone-4176.txt"
+]
+],
+[
+"Thing",
+"outsourcing more work overseas",
+[
+"strike-1762.txt"
+]
+],
+[
+"Thing",
+"phone and mobile services",
+[
+"flood-4248.txt"
+]
+],
+[
+"Thing",
+"plummeting base rate",
+[
+"budget-4543.txt"
+]
+],
+[
+"Thing",
+"private investment",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"proportional representation",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Thing",
+"public sector debt",
+[
+"budget-1925.txt"
+]
+],
+[
+"Thing",
+"reduction in the overall number of parliamentarians",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Thing",
+"reductions to redundancy terms",
+[
+"strike-1517.txt"
+]
+],
+[
+"Thing",
+"renewable energy and low-carbon industries",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"roadside bomb",
+[
+"explosion-1940.txt"
+]
+],
+[
+"Thing",
+"rough seas",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Thing",
+"safety programs",
+[
+"explosion-4087.txt"
+]
+],
+[
+"Thing",
+"sandbags",
+[
+"flood-2663.txt"
+]
+],
+[
+"Thing",
+"savings rates",
+[
+"budget-4543.txt"
+]
+],
+[
+"Thing",
+"second suspicious object",
+[
+"explosion-3878.txt"
+]
+],
+[
+"Thing",
+"smaller pilot scheme",
+[
+"budget-2139.txt"
+]
+],
+[
+"Thing",
+"smoke alarms",
+[
+"fire-1989.txt"
+]
+],
+[
+"Thing",
+"smoke inhalation",
+[
+"fire-1073.txt"
+]
+],
+[
+"Thing",
+"some fires started by hand, not natural causes",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Thing",
+"someone is lighting fires in this community",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Thing",
+"spending cuts",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"stamp duty plans",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"statement about the strike being unavoidable",
+[
+"strike-1926.txt"
+]
+],
+[
+"Thing",
+"statement that the cuts were more about crude politicking than making savings",
+[
+"strike-1517.txt"
+]
+],
+[
+"Thing",
+"statement that the offers represented the same amount of money",
+[
+"strike-1926.txt"
+]
+],
+[
+"Thing",
+"systematic dismantling of the industry",
+[
+"strike-1762.txt"
+]
+],
+[
+"Thing",
+"tax on cider",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"team going onboard to assess the situation",
+[
+"fire-1011.txt"
+]
+],
+[
+"Thing",
+"telephone services",
+[
+"cyclone-4216.txt"
+]
+],
+[
+"Thing",
+"temporary floodbanks",
+[
+"flood-1639.txt"
+]
+],
+[
+"Thing",
+"terrorism",
+[
+"explosion-3878.txt"
+]
+],
+[
+"Thing",
+"the deal",
+[
+"referendum-3586.txt"
+]
+],
+[
+"Thing",
+"the demands put forward",
+[
+"strike-1762.txt"
+]
+],
+[
+"Thing",
+"the free transfer of labour within the European Union",
+[
+"strike-2052.txt"
+]
+],
+[
+"Thing",
+"the statement released at the press conference",
+[
+"explosion-3705.txt"
+]
+],
+[
+"Thing",
+"three Indonesian fishing boats",
+[
+"cyclone-4471.txt"
+]
+],
+[
+"Thing",
+"tire burst and engine short circuit",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Thing",
+"tobacco duty",
+[
+"budget-2419.txt"
+]
+],
+[
+"Thing",
+"total government funds",
+[
+"budget-2419.txt"
+]
+],
+[
+"Thing",
+"two-year pay freeze from 2010",
+[
+"strike-2118.txt"
+]
+],
+[
+"Thing",
+"underground tunnel",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Thing",
+"unexploded bomb",
+[
+"explosion-2280.txt"
+]
+],
+[
+"Thing",
+"unicameral house",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Thing",
+"unicameral parliament plan",
+[
+"referendum-3862.txt"
+]
+],
+[
+"Thing",
+"winds over 100km/h",
+[
+"bushfire-2538.txt"
+]
+],
+[
+"Thing",
+"winter fuel allowance",
+[
+"budget-2419.txt"
+]
+],
+[
+"Thing",
+"winter fuel payments",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"wrong ballot papers",
+[
+"referendum-4170.txt"
+]
+],
+[
+"Thing",
+"\u00a3100 million, 10-year home insulation scheme",
+[
+"budget-2139.txt"
+]
+],
+[
+"Thing",
+"\u00a3167 billion",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"\u00a3178 billion",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"\u00a32 billion",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"\u00a3500 million in savings",
+[
+"strike-1517.txt"
+]
+],
+[
+"Thing",
+"\u00a394 billion in loans",
+[
+"budget-3398.txt"
+]
+],
+[
+"Thing",
+"\u201cThank you to Scotland for 1.6 million votes for Scottish independence\u201d",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Thing",
+"\u201cThe people of Scotland have spoken and it is a clear result. They have kept our country of four nations together\u201d",
+[
+"referendum-3293.txt"
+]
+],
+[
+"Thing",
+"\u201cWe had alot to lose and they had alot to gain\u201d",
+[
+"final-2105.txt"
+]
+],
+[
+"Thing",
+"\u201cYou represent the majority of opinion and your voices have been heard. We have taken on the argument and we have won, the silent have spoken.\u201d",
+[
+"referendum-3293.txt"
+]
+]
+],
+"called": [
+[
+"Event",
+"flooding",
+"cyclone-4216.txt",
+"flooding [cyclone-4216.txt]"
+],
+[
+"Event",
+"flooding",
+"flood-1223.txt",
+"flooding"
+],
+[
+"Event",
+"flooding",
+"flood-3638.txt",
+"flooding [flood-3638.txt]"
+],
+[
+"Event",
+"flooding",
+"flood-4092.txt",
+"flooding [flood-4092.txt]"
+],
+[
+"Event",
+"flooding",
+"flood-4248.txt",
+"flooding [flood-4248.txt]"
+],
+[
+"Event",
+"heavy rains",
+"flood-2663.txt",
+"heavy rains"
+],
+[
+"Event",
+"heavy rains",
+"flood-3638.txt",
+"heavy rains [flood-3638.txt]"
+],
+[
+"Event",
+"preliminary final",
+"final-4010.txt",
+"preliminary final"
+],
+[
+"Event",
+"preliminary final",
+"final-4752.txt",
+"preliminary final [final-4752.txt]"
+],
+[
+"Event",
+"strike",
+"strike-1517.txt",
+"strike"
+],
+[
+"Event",
+"strike",
+"strike-1762.txt",
+"strike [strike-1762.txt]"
+],
+[
+"Event",
+"the evacuation",
+"explosion-1085.txt",
+"the evacuation"
+],
+[
+"Event",
+"the evacuation",
+"explosion-3705.txt",
+"the evacuation [explosion-3705.txt]"
+],
+[
+"Event",
+"the fire",
+"fire-2351.txt",
+"the fire [fire-2351.txt]"
+],
+[
+"Event",
+"the fire",
+"fire-2365.txt",
+"the fire"
+],
+[
+"Organisation",
+"Australian Bureau of Meteorology",
+"bushfire-4316.txt",
+"Australian Bureau of Meteorology"
+],
+[
+"Organisation",
+"Australian Bureau of Meteorology",
+"cyclone-3622.txt",
+"Australian Bureau of Meteorology"
+],
+[
+"Organisation",
+"Australian Bureau of Meteorology",
+"flood-3638.txt",
+"Australian Bureau of Meteorology"
+],
+[
+"Organisation",
+"Australian Defence Force",
+"budget-4079.txt",
+"Australian Defence Force"
+],
+[
+"Organisation",
+"Australian Defence Force",
+"flood-2464.txt",
+"Australian Defence Force"
+],
+[
+"Organisation",
+"Authorities",
+"bushfire-2538.txt",
+"Authorities [bushfire-2538.txt]"
+],
+[
+"Organisation",
+"Authorities",
+"flood-4092.txt",
+"Authorities"
+],
+[
+"Organisation",
+"Avon and Somerset Constabulary",
+"explosion-3705.txt",
+"Avon and Somerset Constabulary"
+],
+[
+"Organisation",
+"Avon and Somerset Constabulary",
+"fire-1989.txt",
+"Avon and Somerset Constabulary"
+],
+[
+"Organisation",
+"BBC",
+"budget-1925.txt",
+"BBC"
+],
+[
+"Organisation",
+"BBC",
+"explosion-3257.txt",
+"BBC"
+],
+[
+"Organisation",
+"BBC",
+"referendum-2873.txt",
+"BBC"
+],
+[
+"Organisation",
+"BBC",
+"referendum-4170.txt",
+"BBC"
+],
+[
+"Organisation",
+"Bank of England",
+"budget-1925.txt",
+"Bank of England"
+],
+[
+"Organisation",
+"Bank of England",
+"budget-2419.txt",
+"Bank of England"
+],
+[
+"Organisation",
+"Bureau of Meteorology",
+"cyclone-1205.txt",
+"Bureau of Meteorology"
+],
+[
+"Organisation",
+"Bureau of Meteorology",
+"cyclone-4176.txt",
+"Bureau of Meteorology"
+],
+[
+"Organisation",
+"Bureau of Meteorology",
+"cyclone-4216.txt",
+"Bureau of Meteorology"
+],
+[
+"Organisation",
+"Bureau of Meteorology",
+"flood-2464.txt",
+"Bureau of Meteorology"
+],
+[
+"Organisation",
+"Caloundra",
+"final-1448.txt",
+"Caloundra [final-1448.txt]"
+],
+[
+"Organisation",
+"Caloundra",
+"final-2105.txt",
+"Caloundra"
+],
+[
+"Organisation",
+"European Union",
+"referendum-3862.txt",
+"European Union"
+],
+[
+"Organisation",
+"European Union",
+"strike-2052.txt",
+"European Union"
+],
+[
+"Organisation",
+"Fire and Emergency Services Authority of Western Australia (FESA)",
+"bushfire-3214.txt",
+"Fire and Emergency Services Authority of Western Australia (FESA)"
+],
+[
+"Organisation",
+"Fire and Emergency Services Authority of Western Australia (FESA)",
+"cyclone-4176.txt",
+"Fire and Emergency Services Authority of Western Australia (FESA)"
+],
+[
+"Organisation",
+"Leongatha",
+"final-4010.txt",
+"Leongatha"
+],
+[
+"Organisation",
+"Leongatha",
+"final-4160.txt",
+"Leongatha"
+],
+[
+"Organisation",
+"Maffra",
+"final-4010.txt",
+"Maffra"
+],
+[
+"Organisation",
+"Maffra",
+"final-4160.txt",
+"Maffra"
+],
+[
+"Organisation",
+"Moe",
+"final-4010.txt",
+"Moe"
+],
+[
+"Organisation",
+"Moe",
+"final-4160.txt",
+"Moe [final-4160.txt]"
+],
+[
+"Organisation",
+"Noosa",
+"final-1448.txt",
+"Noosa"
+],
+[
+"Organisation",
+"Noosa",
+"final-4752.txt",
+"Noosa"
+],
+[
+"Organisation",
+"Scottish National Party (SNP)",
+"referendum-2873.txt",
+"Scottish National Party (SNP)"
+],
+[
+"Organisation",
+"Scottish National Party (SNP)",
+"referendum-4170.txt",
+"Scottish National Party (SNP)"
+],
+[
+"Organisation",
+"Scottish Parliament",
+"budget-2139.txt",
+"Scottish Parliament"
+],
+[
+"Organisation",
+"Scottish Parliament",
+"referendum-4170.txt",
+"Scottish Parliament"
+],
+[
+"Organisation",
+"State Emergency Service (SES)",
+"cyclone-1205.txt",
+"State Emergency Service (SES) [cyclone-1205.txt]"
+],
+[
+"Organisation",
+"State Emergency Service (SES)",
+"flood-3638.txt",
+"State Emergency Service (SES)"
+],
+[
+"Organisation",
+"Traralgon",
+"final-4010.txt",
+"Traralgon"
+],
+[
+"Organisation",
+"Traralgon",
+"final-4160.txt",
+"Traralgon"
+],
+[
+"Organisation",
+"UK government",
+"budget-2419.txt",
+"UK government"
+],
+[
+"Organisation",
+"UK government",
+"budget-4543.txt",
+"UK government"
+],
+[
+"Organisation",
+"Unite",
+"strike-2052.txt",
+"Unite"
+],
+[
+"Organisation",
+"Unite",
+"strike-2118.txt",
+"Unite"
+],
+[
+"Organisation",
+"Victoria Police",
+"bushfire-4316.txt",
+"Victoria Police"
+],
+[
+"Organisation",
+"Victoria Police",
+"fire-2351.txt",
+"Victoria Police"
+],
+[
+"Organisation",
+"Victorian Country Football League",
+"final-4010.txt",
+"Victorian Country Football League"
+],
+[
+"Organisation",
+"Victorian Country Football League",
+"final-4160.txt",
+"Victorian Country Football League"
+],
+[
+"Organisation",
+"Warragul",
+"final-4010.txt",
+"Warragul"
+],
+[
+"Organisation",
+"Warragul",
+"final-4160.txt",
+"Warragul"
+],
+[
+"Organisation",
+"local council",
+"flood-3638.txt",
+"local council"
+],
+[
+"Organisation",
+"local council",
+"referendum-4170.txt",
+"local council [referendum-4170.txt]"
+],
+[
+"Organisation",
+"police",
+"explosion-2280.txt",
+"police [explosion-2280.txt]"
+],
+[
+"Organisation",
+"police",
+"fire-1073.txt",
+"police"
+],
+[
+"Person",
+"Alex Salmond",
+"referendum-2873.txt",
+"Alex Salmond"
+],
+[
+"Person",
+"Alex Salmond",
+"referendum-3293.txt",
+"Alex Salmond"
+],
+[
+"Person",
+"Alex Salmond",
+"referendum-3586.txt",
+"Alex Salmond"
+],
+[
+"Person",
+"Alistair Darling",
+"budget-2419.txt",
+"Alistair Darling"
+],
+[
+"Person",
+"Alistair Darling",
+"budget-3398.txt",
+"Alistair Darling"
+],
+[
+"Person",
+"Alistair Darling",
+"budget-4543.txt",
+"Alistair Darling"
+],
+[
+"Person",
+"Alistair Darling",
+"referendum-3293.txt",
+"Alistair Darling"
+],
+[
+"Person",
+"Alistair Darling",
+"referendum-3586.txt",
+"Alistair Darling"
+],
+[
+"Person",
+"David Cameron",
+"budget-3398.txt",
+"David Cameron"
+],
+[
+"Person",
+"David Cameron",
+"flood-1223.txt",
+"David Cameron"
+],
+[
+"Person",
+"David Cameron",
+"referendum-3293.txt",
+"David Cameron"
+],
+[
+"Person",
+"David Cameron",
+"referendum-3586.txt",
+"David Cameron"
+],
+[
+"Person",
+"Gordon Brown",
+"explosion-1940.txt",
+"Gordon Brown"
+],
+[
+"Person",
+"Gordon Brown",
+"strike-2052.txt",
+"Gordon Brown"
+],
+[
+"Person",
+"Gordon Brown",
+"strike-2118.txt",
+"Gordon Brown"
+],
+[
+"Person",
+"Kevin Rudd",
+"bushfire-2538.txt",
+"Kevin Rudd"
+],
+[
+"Person",
+"Kevin Rudd",
+"flood-1639.txt",
+"Kevin Rudd"
+],
+[
+"Person",
+"Kieran Walshe",
+"bushfire-2538.txt",
+"Kieran Walshe"
+],
+[
+"Person",
+"Kieran Walshe",
+"bushfire-4316.txt",
+"Kieran Walshe"
+],
+[
+"Person",
+"Local residents",
+"explosion-3257.txt",
+"Local residents [explosion-3257.txt]"
+],
+[
+"Person",
+"Local residents",
+"flood-4248.txt",
+"Local residents"
+],
+[
+"Person",
+"firefighters",
+"bushfire-2538.txt",
+"firefighters [bushfire-2538.txt]"
+],
+[
+"Person",
+"firefighters",
+"fire-2365.txt",
+"firefighters"
+],
+[
+"Person",
+"residents",
+"cyclone-4176.txt",
+"residents [cyclone-4176.txt]"
+],
+[
+"Person",
+"residents",
+"flood-2663.txt",
+"residents"
+],
+[
+"Person",
+"residents",
+"flood-4092.txt",
+"residents [flood-4092.txt]"
+],
+[
+"Person",
+"residents",
+"flood-4248.txt",
+"residents [flood-4248.txt]"
+],
+[
+"Place",
+"Australia",
+"bushfire-2538.txt",
+"Australia"
+],
+[
+"Place",
+"Australia",
+"bushfire-4316.txt",
+"Australia"
+],
+[
+"Place",
+"Australia",
+"cyclone-1116.txt",
+"Australia"
+],
+[
+"Place",
+"Australia",
+"cyclone-4471.txt",
+"Australia"
+],
+[
+"Place",
+"Australia",
+"final-1448.txt",
+"Australia"
+],
+[
+"Place",
+"Australia",
+"final-4160.txt",
+"Australia"
+],
+[
+"Place",
+"Australia",
+"final-4752.txt",
+"Australia"
+],
+[
+"Place",
+"Australia",
+"fire-2351.txt",
+"Australia"
+],
+[
+"Place",
+"Australia",
+"flood-1639.txt",
+"Australia"
+],
+[
+"Place",
+"Australia",
+"flood-3638.txt",
+"Australia"
+],
+[
+"Place",
+"Brisbane",
+"budget-3026.txt",
+"Brisbane"
+],
+[
+"Place",
+"Brisbane",
+"final-2048.txt",
+"Brisbane"
+],
+[
+"Place",
+"Bristol",
+"explosion-3705.txt",
+"Bristol"
+],
+[
+"Place",
+"Bristol",
+"explosion-3878.txt",
+"Bristol"
+],
+[
+"Place",
+"Bristol",
+"fire-1989.txt",
+"Bristol"
+],
+[
+"Place",
+"Dampier",
+"cyclone-1205.txt",
+"Dampier"
+],
+[
+"Place",
+"Dampier",
+"cyclone-4176.txt",
+"Dampier"
+],
+[
+"Place",
+"Dampier",
+"cyclone-4216.txt",
+"Dampier"
+],
+[
+"Place",
+"Darwin",
+"cyclone-1116.txt",
+"Darwin"
+],
+[
+"Place",
+"Darwin",
+"cyclone-4471.txt",
+"Darwin"
+],
+[
+"Place",
+"England",
+"explosion-4677.txt",
+"England"
+],
+[
+"Place",
+"England",
+"fire-1011.txt",
+"England"
+],
+[
+"Place",
+"England",
+"fire-1073.txt",
+"England"
+],
+[
+"Place",
+"England",
+"fire-1989.txt",
+"England"
+],
+[
+"Place",
+"House of Commons",
+"budget-3398.txt",
+"House of Commons"
+],
+[
+"Place",
+"House of Commons",
+"strike-2052.txt",
+"House of Commons"
+],
+[
+"Place",
+"Karratha",
+"cyclone-1205.txt",
+"Karratha"
+],
+[
+"Place",
+"Karratha",
+"cyclone-4216.txt",
+"Karratha"
+],
+[
+"Place",
+"Kinglake",
+"bushfire-2538.txt",
+"Kinglake"
+],
+[
+"Place",
+"Kinglake",
+"bushfire-4316.txt",
+"Kinglake"
+],
+[
+"Place",
+"Mardie",
+"cyclone-1205.txt",
+"Mardie"
+],
+[
+"Place",
+"Mardie",
+"cyclone-3622.txt",
+"Mardie"
+],
+[
+"Place",
+"Melbourne",
+"budget-3026.txt",
+"Melbourne"
+],
+[
+"Place",
+"Melbourne",
+"bushfire-4316.txt",
+"Melbourne"
+],
+[
+"Place",
+"Middlesbrough",
+"explosion-4677.txt",
+"Middlesbrough"
+],
+[
+"Place",
+"Middlesbrough",
+"referendum-4170.txt",
+"Middlesbrough"
+],
+[
+"Place",
+"New South Wales",
+"final-2048.txt",
+"New South Wales"
+],
+[
+"Place",
+"New South Wales",
+"flood-3638.txt",
+"New South Wales"
+],
+[
+"Place",
+"New South Wales",
+"flood-4092.txt",
+"New South Wales"
+],
+[
+"Place",
+"Pannawonica",
+"cyclone-1205.txt",
+"Pannawonica"
+],
+[
+"Place",
+"Pannawonica",
+"cyclone-4216.txt",
+"Pannawonica"
+],
+[
+"Place",
+"Perth",
+"bushfire-2207.txt",
+"Perth"
+],
+[
+"Place",
+"Perth",
+"bushfire-3214.txt",
+"Perth"
+],
+[
+"Place",
+"Perth",
+"flood-2464.txt",
+"Perth"
+],
+[
+"Place",
+"Port Hedland",
+"cyclone-1205.txt",
+"Port Hedland"
+],
+[
+"Place",
+"Port Hedland",
+"cyclone-4176.txt",
+"Port Hedland"
+],
+[
+"Place",
+"Queensland",
+"cyclone-1116.txt",
+"Queensland"
+],
+[
+"Place",
+"Queensland",
+"final-1448.txt",
+"Queensland"
+],
+[
+"Place",
+"Queensland",
+"flood-1639.txt",
+"Queensland"
+],
+[
+"Place",
+"Scotland",
+"budget-2139.txt",
+"Scotland"
+],
+[
+"Place",
+"Scotland",
+"flood-2663.txt",
+"Scotland"
+],
+[
+"Place",
+"Scotland",
+"referendum-2873.txt",
+"Scotland"
+],
+[
+"Place",
+"Scotland",
+"referendum-3293.txt",
+"Scotland"
+],
+[
+"Place",
+"Scotland",
+"referendum-3586.txt",
+"Scotland"
+],
+[
+"Place",
+"Scotland",
+"referendum-4170.txt",
+"Scotland"
+],
+[
+"Place",
+"Sunshine Beach",
+"final-1448.txt",
+"Sunshine Beach"
+],
+[
+"Place",
+"Sunshine Beach",
+"final-4752.txt",
+"Sunshine Beach"
+],
+[
+"Place",
+"United Kingdom",
+"budget-4543.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"explosion-1085.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"explosion-3257.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"explosion-3705.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"explosion-3878.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"flood-1223.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"referendum-2873.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"referendum-3293.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"referendum-3862.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"referendum-4170.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"strike-1517.txt",
+"United Kingdom"
+],
+[
+"Place",
+"United Kingdom",
+"strike-2118.txt",
+"United Kingdom"
+],
+[
+"Place",
+"Victoria",
+"bushfire-2538.txt",
+"Victoria"
+],
+[
+"Place",
+"Victoria",
+"bushfire-4316.txt",
+"Victoria"
+],
+[
+"Place",
+"Wales",
+"fire-1708.txt",
+"Wales"
+],
+[
+"Place",
+"Wales",
+"referendum-4170.txt",
+"Wales"
+],
+[
+"Place",
+"Western Australia",
+"bushfire-2207.txt",
+"Western Australia"
+],
+[
+"Place",
+"Western Australia",
+"bushfire-3214.txt",
+"Western Australia"
+],
+[
+"Place",
+"Western Australia",
+"cyclone-1205.txt",
+"Western Australia"
+],
+[
+"Place",
+"Western Australia",
+"cyclone-4176.txt",
+"Western Australia"
+],
+[
+"Place",
+"Western Australia",
+"cyclone-4471.txt",
+"Western Australia"
+],
+[
+"Place",
+"Western Australia",
+"flood-2464.txt",
+"Western Australia"
+],
+[
+"Place",
+"the United Kingdom",
+"budget-1925.txt",
+"the United Kingdom"
+],
+[
+"Place",
+"the United Kingdom",
+"referendum-3586.txt",
+"the United Kingdom"
+],
+[
+"Thing",
+"Scottish independence",
+"referendum-3586.txt",
+"Scottish independence"
+],
+[
+"Thing",
+"Scottish independence",
+"referendum-4170.txt",
+"Scottish independence"
+],
+[
+"Thing",
+"fuel duty",
+"budget-1925.txt",
+"fuel duty"
+],
+[
+"Thing",
+"fuel duty",
+"budget-2419.txt",
+"fuel duty [budget-2419.txt]"
+],
+[
+"Thing",
+"fuel duty",
+"budget-3398.txt",
+"fuel duty [budget-3398.txt]"
+]
+],
+"seconds": 17,
+"comparisons": 136,
+"new replies": 0,
+"links without a document": 0
+}

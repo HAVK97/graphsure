@@ -1,0 +1,408 @@
+{
+ "acronyms": {
+  "HRA": {
+   "hra-habitats-1.md": "Habitats Regulations Assessment",
+   "hra-habitats-2.md": "Habitats Regulations Assessment",
+   "hra-habitats-3.md": "Habitats Regulations Assessment",
+   "hra-housing-1.md": "Housing Revenue Account",
+   "hra-housing-2.md": "Housing Revenue Account",
+   "hra-housing-3.md": "Housing Revenue Account",
+   "hra-research-1.md": "Health Research Authority",
+   "hra-research-2.md": "Health Research Authority",
+   "hra-research-3.md": "Health Research Authority",
+   "hra-rights-1.md": "Human Rights Act",
+   "hra-rights-2.md": "Human Rights Act",
+   "hra-rights-3.md": "Human Rights Act"
+  },
+  "NPS": {
+   "nps-drugs-1.md": "New Psychoactive Substances",
+   "nps-drugs-2.md": "New Psychoactive Substances",
+   "nps-drugs-3.md": "New Psychoactive Substances",
+   "nps-planning-1.md": "National Policy Statement",
+   "nps-planning-2.md": "National Policy Statement",
+   "nps-planning-3.md": "National Policy Statement",
+   "nps-probation-1.md": "National Probation Service",
+   "nps-probation-2.md": "National Probation Service",
+   "nps-probation-3.md": "National Probation Service"
+  },
+  "PCR": {
+   "pcr-contracts-1.md": "Public Contracts Regulations",
+   "pcr-contracts-2.md": "Public Contracts Regulations",
+   "pcr-contracts-3.md": "Public Contracts Regulations",
+   "pcr-tests-1.md": "Polymerase Chain Reaction",
+   "pcr-tests-2.md": "Polymerase Chain Reaction",
+   "pcr-tests-3.md": "Polymerase Chain Reaction"
+  },
+  "ESA": {
+   "esa-benefit-1.md": "Employment and Support Allowance",
+   "esa-benefit-2.md": "Employment and Support Allowance",
+   "esa-benefit-3.md": "Employment and Support Allowance",
+   "esa-space-1.md": "European Space Agency",
+   "esa-space-2.md": "European Space Agency",
+   "esa-space-3.md": "European Space Agency"
+  },
+  "MCA": {
+   "mca-capacity-1.md": "Mental Capacity Act",
+   "mca-capacity-2.md": "Mental Capacity Act",
+   "mca-capacity-3.md": "Mental Capacity Act",
+   "mca-maritime-1.md": "Maritime and Coastguard Agency",
+   "mca-maritime-2.md": "Maritime and Coastguard Agency",
+   "mca-maritime-3.md": "Maritime and Coastguard Agency"
+  },
+  "DPA": {
+   "dpa-data-1.md": "Data Protection Act",
+   "dpa-data-2.md": "Data Protection Act",
+   "dpa-data-3.md": "Data Protection Act",
+   "dpa-prosecution-1.md": "Deferred Prosecution Agreement",
+   "dpa-prosecution-2.md": "Deferred Prosecution Agreement",
+   "dpa-prosecution-3.md": "Deferred Prosecution Agreement"
+  },
+  "CPS": {
+   "cps-carbon-1.md": "Carbon Price Support",
+   "cps-carbon-2.md": "Carbon Price Support",
+   "cps-prosecutors-1.md": "Crown Prosecution Service",
+   "cps-prosecutors-2.md": "Crown Prosecution Service",
+   "cps-prosecutors-3.md": "Crown Prosecution Service"
+  },
+  "BPA": {
+   "bpa-1.md": "British Ports Association",
+   "bpa-2.md": "British Parking Association",
+   "bpa-3.md": "British Paralympic Association"
+  },
+  "SMP": {
+   "smp-1.md": "Statutory Maternity Pay",
+   "smp-2.md": "Shoreline Management Plan",
+   "smp-3.md": "Shoreline Management Plan"
+  },
+  "DPP": {
+   "cps-prosecutors-1.md": "Director of Public Prosecutions",
+   "nps-probation-3.md": "Detention for Public Protection"
+  },
+  "CRC": {
+   "cps-carbon-1.md": "CRC Energy Efficiency Scheme",
+   "nps-probation-2.md": "Community Rehabilitation Companies"
+  },
+  "CHP": {
+   "cps-carbon-1.md": "Combined Heat and Power",
+   "mca-maritime-1.md": "Civil Hydrography Programme"
+  },
+  "LPA": {
+   "lpa-1.md": "Lasting Power of Attorney",
+   "lpa-2.md": "Lasting Power of Attorney",
+   "mca-capacity-3.md": "Lasting Power of Attorney"
+  },
+  "SPA": {
+   "hra-habitats-1.md": "Special Protection Area",
+   "lpa-3.md": "Special Protection Area",
+   "smp-3.md": "Special Protection Area"
+  },
+  "SAC": {
+   "hra-habitats-1.md": "Special Area of Conservation",
+   "lpa-3.md": "Special Area of Conservation"
+  },
+  "SSSI": {
+   "hra-habitats-1.md": "Site of Special Scientific Interest",
+   "lpa-3.md": "Site of Special Scientific Interest"
+  },
+  "UK": {
+   "bpa-1.md": "United Kingdom",
+   "cps-carbon-1.md": "United Kingdom",
+   "cps-carbon-2.md": "United Kingdom",
+   "dpa-data-1.md": "United Kingdom",
+   "dpa-data-2.md": "United Kingdom",
+   "dpa-data-3.md": "United Kingdom",
+   "dpa-prosecution-2.md": "United Kingdom",
+   "esa-benefit-3.md": "United Kingdom",
+   "esa-space-1.md": "United Kingdom",
+   "esa-space-2.md": "United Kingdom",
+   "esa-space-3.md": "United Kingdom",
+   "hra-habitats-1.md": "United Kingdom",
+   "hra-habitats-2.md": "United Kingdom",
+   "hra-habitats-3.md": "United Kingdom",
+   "hra-research-1.md": "United Kingdom",
+   "hra-rights-1.md": "United Kingdom",
+   "hra-rights-2.md": "United Kingdom",
+   "hra-rights-3.md": "United Kingdom",
+   "lpa-1.md": "United Kingdom",
+   "mca-capacity-3.md": "United Kingdom",
+   "mca-maritime-1.md": "United Kingdom",
+   "mca-maritime-2.md": "United Kingdom",
+   "mca-maritime-3.md": "United Kingdom",
+   "nps-drugs-1.md": "United Kingdom",
+   "nps-drugs-2.md": "United Kingdom",
+   "nps-drugs-3.md": "United Kingdom",
+   "nps-planning-3.md": "United Kingdom",
+   "nps-probation-2.md": "United Kingdom",
+   "nps-probation-3.md": "United Kingdom",
+   "pcr-contracts-1.md": "United Kingdom",
+   "pcr-contracts-2.md": "United Kingdom",
+   "pcr-contracts-3.md": "United Kingdom",
+   "pcr-tests-1.md": "United Kingdom",
+   "pcr-tests-2.md": "United Kingdom",
+   "pcr-tests-3.md": "United Kingdom",
+   "smp-1.md": "United Kingdom",
+   "smp-2.md": "United Kingdom"
+  },
+  "EU": {
+   "bpa-1.md": "European Union",
+   "cps-carbon-1.md": "European Union",
+   "cps-carbon-2.md": "European Union",
+   "hra-habitats-2.md": "European Union",
+   "hra-research-1.md": "European Union",
+   "hra-rights-2.md": "European Union",
+   "nps-planning-3.md": "European Union"
+  },
+  "DWP": {
+   "esa-benefit-1.md": "Department for Work and Pensions",
+   "esa-benefit-2.md": "Department for Work and Pensions",
+   "esa-benefit-3.md": "Department for Work and Pensions"
+  },
+  "DECC": {
+   "cps-carbon-1.md": "Department of Energy and Climate Change",
+   "cps-carbon-2.md": "Department of Energy and Climate Change",
+   "nps-planning-1.md": "Department of Energy and Climate Change"
+  },
+  "MOD": {
+   "dpa-data-1.md": "Ministry of Defence",
+   "hra-rights-3.md": "Ministry of Defence",
+   "pcr-contracts-3.md": "Ministry of Defence"
+  },
+  "MoD": {
+   "mca-maritime-1.md": "Ministry of Defence"
+  },
+  "NRW": {
+   "hra-habitats-1.md": "Natural Resources Wales",
+   "mca-maritime-1.md": "Natural Resources Wales"
+  },
+  "OPG": {
+   "lpa-1.md": "Office of the Public Guardian",
+   "lpa-2.md": "Office of the Public Guardian",
+   "mca-capacity-3.md": "Office of the Public Guardian"
+  },
+  "SFO": {
+   "cps-prosecutors-1.md": "Serious Fraud Office",
+   "dpa-prosecution-1.md": "Serious Fraud Office",
+   "dpa-prosecution-2.md": "Serious Fraud Office"
+  },
+  "UKHSA": {
+   "pcr-tests-2.md": "UK Health Security Agency",
+   "pcr-tests-3.md": "UK Health Security Agency"
+  },
+  "NHS": {
+   "hra-research-1.md": "National Health Service",
+   "hra-research-2.md": "National Health Service",
+   "hra-research-3.md": "National Health Service",
+   "mca-capacity-3.md": "National Health Service",
+   "nps-drugs-1.md": "National Health Service",
+   "pcr-tests-1.md": "National Health Service",
+   "pcr-tests-2.md": "National Health Service",
+   "pcr-tests-3.md": "National Health Service",
+   "smp-1.md": "National Health Service"
+  },
+  "GDPR": {
+   "dpa-data-1.md": "General Data Protection Regulation",
+   "dpa-data-2.md": "General Data Protection Regulation",
+   "dpa-data-3.md": "General Data Protection Regulation"
+  },
+  "EII": {
+   "cps-carbon-1.md": "Energy Intensive Industry"
+  },
+  "ETS": {
+   "cps-carbon-1.md": "Emissions Trading System",
+   "cps-carbon-2.md": "Emissions Trading System"
+  },
+  "HMPPS": {
+   "nps-probation-2.md": "Her Majesty's Prison and Probation Service",
+   "nps-probation-3.md": "Her Majesty's Prison and Probation Service"
+  },
+  "MHRA": {
+   "hra-research-1.md": "Medicines and Healthcare products Regulatory Agency",
+   "nps-drugs-1.md": "Medicines and Healthcare products Regulatory Agency"
+  },
+  "MOU": {
+   "cps-prosecutors-1.md": "Memorandum of Understanding"
+  },
+  "MoU": {
+   "mca-maritime-1.md": "Memorandum of Understanding"
+  },
+  "ISS": {
+   "esa-space-3.md": "International Space Station"
+  },
+  "CMA": {
+   "pcr-tests-1.md": "Competition and Markets Authority"
+  },
+  "BIS": {
+   "cps-carbon-2.md": "Department for Business, Innovation and Skills"
+  },
+  "ICO": {
+   "dpa-data-3.md": "Information Commissioner's Office"
+  },
+  "ECtHR": {
+   "hra-rights-1.md": "European Court of Human Rights",
+   "hra-rights-2.md": "European Court of Human Rights"
+  },
+  "ECHR": {
+   "hra-rights-3.md": "European Convention on Human Rights"
+  },
+  "IHRAR": {
+   "hra-rights-1.md": "Independent Human Rights Act Review",
+   "hra-rights-2.md": "Independent Human Rights Act Review"
+  },
+  "DASA": {
+   "pcr-contracts-3.md": "Defence and Security Accelerator"
+  },
+  "UKHO": {
+   "mca-maritime-1.md": "UK Hydrographic Office"
+  },
+  "VOSA": {
+   "bpa-1.md": "Vehicle and Operator Services Agency"
+  },
+  "CCL": {
+   "cps-carbon-1.md": "Climate Change Levy"
+  },
+  "CPF": {
+   "cps-carbon-1.md": "Carbon Price Floor"
+  },
+  "MRL": {
+   "pcr-tests-3.md": "Mycology Reference Laboratory"
+  },
+  "PHE": {
+   "nps-drugs-1.md": "Public Health England"
+  },
+  "ONR": {
+   "hra-habitats-3.md": "Office for Nuclear Regulation"
+  },
+  "JNCC": {
+   "mca-maritime-1.md": "Joint Nature Conservation Committee"
+  },
+  "DHSC": {
+   "pcr-tests-1.md": "Department of Health and Social Care"
+  },
+  "HMCTS": {
+   "cps-prosecutors-2.md": "HM Courts and Tribunals Service"
+  },
+  "NOMS": {
+   "nps-probation-1.md": "National Offender Management Service"
+  },
+  "UKSPF": {
+   "pcr-contracts-1.md": "UK Shared Prosperity Fund"
+  },
+  "PFI": {
+   "hra-housing-2.md": "Private Finance Initiative"
+  },
+  "RO": {
+   "cps-carbon-1.md": "Renewables Obligation"
+  },
+  "ECO": {
+   "cps-carbon-1.md": "Energy Company Obligation"
+  },
+  "FIT": {
+   "cps-carbon-1.md": "Feed-in Tariff"
+  },
+  "MCZ": {
+   "lpa-3.md": "Marine Conservation Zone"
+  },
+  "PCC": {
+   "nps-probation-2.md": "Police and Crime Commissioner"
+  },
+  "SNCB": {
+   "hra-habitats-1.md": "Statutory Nature Conservation Body"
+  },
+  "MDA": {
+   "esa-space-3.md": "MacDonald Dettwiler"
+  }
+ },
+ "names": {
+  "Habitats Regulations Assessment": "Habitats Regulations Assessment",
+  "Habitats Regulation Assessment": "Habitats Regulations Assessment",
+  "Health Research Authority": "Health Research Authority",
+  "Housing Revenue Account": "Housing Revenue Account",
+  "Human Rights Act": "Human Rights Act",
+  "New Psychoactive Substances": "New Psychoactive Substances",
+  "New Psychoactive Substance": "New Psychoactive Substances",
+  "National Probation Service": "National Probation Service",
+  "National Policy Statement": "National Policy Statement",
+  "National Policy Statements": "National Policy Statement",
+  "Public Contracts Regulations": "Public Contracts Regulations",
+  "Public Contract Regulations": "Public Contracts Regulations",
+  "Polymerase Chain Reaction": "Polymerase Chain Reaction",
+  "Employment and Support Allowance": "Employment and Support Allowance",
+  "European Space Agency": "European Space Agency",
+  "Mental Capacity Act": "Mental Capacity Act",
+  "Maritime and Coastguard Agency": "Maritime and Coastguard Agency",
+  "Maritime & Coastguard Agency": "Maritime and Coastguard Agency",
+  "Deferred Prosecution Agreement": "Deferred Prosecution Agreement",
+  "Deferred Prosecution Agreements": "Deferred Prosecution Agreement",
+  "Data Protection Act": "Data Protection Act",
+  "Crown Prosecution Service": "Crown Prosecution Service",
+  "Carbon Price Support": "Carbon Price Support",
+  "British Ports Association": "British Ports Association",
+  "British Parking Association": "British Parking Association",
+  "British Paralympic Association": "British Paralympic Association",
+  "Statutory Maternity Pay": "Statutory Maternity Pay",
+  "Shoreline Management Plan": "Shoreline Management Plan",
+  "Shoreline Management Plans": "Shoreline Management Plan",
+  "Director of Public Prosecutions": "Director of Public Prosecutions",
+  "Detention for Public Protection": "Detention for Public Protection",
+  "CRC Energy Efficiency Scheme": "CRC Energy Efficiency Scheme",
+  "Community Rehabilitation Companies": "Community Rehabilitation Companies",
+  "Combined Heat and Power": "Combined Heat and Power",
+  "Civil Hydrography Programme": "Civil Hydrography Programme",
+  "Lasting Power of Attorney": "Lasting Power of Attorney",
+  "Lasting Powers of Attorney": "Lasting Power of Attorney",
+  "Special Protection Area": "Special Protection Area",
+  "Special Protection Areas": "Special Protection Area",
+  "Special Area of Conservation": "Special Area of Conservation",
+  "Special Areas of Conservation": "Special Area of Conservation",
+  "Site of Special Scientific Interest": "Site of Special Scientific Interest",
+  "Sites of Special Scientific Interest": "Site of Special Scientific Interest",
+  "United Kingdom": "United Kingdom",
+  "European Union": "European Union",
+  "Department for Work and Pensions": "Department for Work and Pensions",
+  "Department of Energy and Climate Change": "Department of Energy and Climate Change",
+  "Department of Energy & Climate Change": "Department of Energy and Climate Change",
+  "Ministry of Defence": "Ministry of Defence",
+  "Natural Resources Wales": "Natural Resources Wales",
+  "Office of the Public Guardian": "Office of the Public Guardian",
+  "Serious Fraud Office": "Serious Fraud Office",
+  "UK Health Security Agency": "UK Health Security Agency",
+  "National Health Service": "National Health Service",
+  "General Data Protection Regulation": "General Data Protection Regulation",
+  "Energy Intensive Industry": "Energy Intensive Industry",
+  "Emissions Trading System": "Emissions Trading System",
+  "Emissions Trading Scheme": "Emissions Trading System",
+  "Her Majesty's Prison and Probation Service": "Her Majesty's Prison and Probation Service",
+  "HM Prison and Probation Service": "Her Majesty's Prison and Probation Service",
+  "Medicines and Healthcare products Regulatory Agency": "Medicines and Healthcare products Regulatory Agency",
+  "Memorandum of Understanding": "Memorandum of Understanding",
+  "International Space Station": "International Space Station",
+  "Competition and Markets Authority": "Competition and Markets Authority",
+  "Department for Business, Innovation and Skills": "Department for Business, Innovation and Skills",
+  "Information Commissioner's Office": "Information Commissioner's Office",
+  "European Court of Human Rights": "European Court of Human Rights",
+  "European Convention on Human Rights": "European Convention on Human Rights",
+  "Independent Human Rights Act Review": "Independent Human Rights Act Review",
+  "Defence and Security Accelerator": "Defence and Security Accelerator",
+  "UK Hydrographic Office": "UK Hydrographic Office",
+  "Vehicle and Operator Services Agency": "Vehicle and Operator Services Agency",
+  "Climate Change Levy": "Climate Change Levy",
+  "Carbon Price Floor": "Carbon Price Floor",
+  "Mycology Reference Laboratory": "Mycology Reference Laboratory",
+  "Public Health England": "Public Health England",
+  "Office for Nuclear Regulation": "Office for Nuclear Regulation",
+  "Joint Nature Conservation Committee": "Joint Nature Conservation Committee",
+  "Department of Health and Social Care": "Department of Health and Social Care",
+  "HM Courts and Tribunals Service": "HM Courts and Tribunals Service",
+  "HM Courts & Tribunals Service": "HM Courts and Tribunals Service",
+  "National Offender Management Service": "National Offender Management Service",
+  "UK Shared Prosperity Fund": "UK Shared Prosperity Fund",
+  "Private Finance Initiative": "Private Finance Initiative",
+  "Renewables Obligation": "Renewables Obligation",
+  "Energy Company Obligation": "Energy Company Obligation",
+  "Feed-in Tariff": "Feed-in Tariff",
+  "Marine Conservation Zone": "Marine Conservation Zone",
+  "Police and Crime Commissioner": "Police and Crime Commissioner",
+  "Statutory Nature Conservation Body": "Statutory Nature Conservation Body",
+  "MacDonald Dettwiler": "MacDonald Dettwiler"
+ }
+}

@@ -1,0 +1,3 @@
+// Sends build.mjs to the stand-in AI: node --import ./fetch.mjs build.mjs ...
+const real = globalThis.fetch;
+globalThis.fetch = (url, options) => real(String(url).replace("https://api.openai.com", process.env.STAND_IN), options);

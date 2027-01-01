@@ -1,0 +1,16 @@
+id,name,type,document,passage
+t1,Anna Clarke,person,harbour-wall.md,"4 March 2025. Westhaven will spend £12 million on a new harbour wall. Anna Clarke, the civil engineer leading the work, said it would hold back the worst winter storms. David Moss, the harbour master, said boats could stay while it was built."
+t1,Anna Clarke,person,harbour-opens.md,"19 November 2025. The new harbour wall in Westhaven has opened two months early. Anna Clarke and her team of engineers handed it over on Monday, after the Regional Flood Agency passed it."
+t1,Anna Clarke,person,heart-study.md,"2 June 2025. Anna Clarke, a heart surgeon at Westhaven General since 2009, has started a study of 400 patients. It will follow them for five years after their operations."
+t2,Riverside,place,new-homes.md,"8 September 2025. Riverside, an estate of 90 new homes on the old mill site, can go ahead. The RFA approved it after the builder raised the ground by a metre."
+t2,Riverside,place,town-news.md,"Riverside, the town's only theatre, reopened on Friday after a year of repairs. Its first show sold all 220 seats."
+t3,Regional Flood Agency,organisation,harbour-wall.md,The Regional Flood Agency (RFA) will inspect the wall before it opens.
+t3,Regional Flood Agency,organisation,harbour-opens.md,"19 November 2025. The new harbour wall in Westhaven has opened two months early. Anna Clarke and her team of engineers handed it over on Monday, after the Regional Flood Agency passed it."
+t4,RFA,organisation,new-homes.md,"8 September 2025. Riverside, an estate of 90 new homes on the old mill site, can go ahead. The RFA approved it after the builder raised the ground by a metre."
+t5,David Moss,person,harbour-wall.md,"4 March 2025. Westhaven will spend £12 million on a new harbour wall. Anna Clarke, the civil engineer leading the work, said it would hold back the worst winter storms. David Moss, the harbour master, said boats could stay while it was built."
+t5,David Moss,person,town-news.md,"David Moss opened the harvest fair on Saturday and thanked the volunteers. The fair raised £2,300 for the library roof."
+t6,Westhaven,place,harbour-wall.md,"4 March 2025. Westhaven will spend £12 million on a new harbour wall. Anna Clarke, the civil engineer leading the work, said it would hold back the worst winter storms. David Moss, the harbour master, said boats could stay while it was built."
+t6,Westhaven,place,harbour-opens.md,"19 November 2025. The new harbour wall in Westhaven has opened two months early. Anna Clarke and her team of engineers handed it over on Monday, after the Regional Flood Agency passed it."
+t7,Harbour wall,project,harbour-wall.md,"4 March 2025. Westhaven will spend £12 million on a new harbour wall. Anna Clarke, the civil engineer leading the work, said it would hold back the worst winter storms. David Moss, the harbour master, said boats could stay while it was built."
+t7,Harbour wall,project,harbour-opens.md,"19 November 2025. The new harbour wall in Westhaven has opened two months early. Anna Clarke and her team of engineers handed it over on Monday, after the Regional Flood Agency passed it."
+t8,Westhaven General,hospital,heart-study.md,"2 June 2025. Anna Clarke, a heart surgeon at Westhaven General since 2009, has started a study of 400 patients. It will follow them for five years after their operations."
